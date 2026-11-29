@@ -8,7 +8,7 @@ interface SocialLink {
   name: string;
   href: string;
   color: string;
-  /* Site languages the profile is shown on. Russian and Uzbek visitors get the Russian-language accounts. */
+  /* Site languages the profile is shown on. YouTube has two channels: English for the English site, Russian for the Russian and Uzbek sites. */
   locales: string[];
   hoverText?: string;
   icon: React.ReactNode;
@@ -17,7 +17,7 @@ interface SocialLink {
 const socials: SocialLink[] = [
   {
     name: "Instagram",
-    locales: ["ru", "uz"],
+    locales: ["en", "ru", "uz"],
     href: "https://www.instagram.com/advizen_consulting/",
     color: "#E4405F",
     icon: (
@@ -28,7 +28,7 @@ const socials: SocialLink[] = [
   },
   {
     name: "Facebook",
-    locales: ["ru", "uz"],
+    locales: ["en", "ru", "uz"],
     href: "https://www.facebook.com/people/Advizen-Consulting/61577742804426/",
     color: "#1877F2",
     icon: (
@@ -83,7 +83,7 @@ const socials: SocialLink[] = [
   },
   {
     name: "LinkedIn",
-    locales: ["en"],
+    locales: ["en", "ru", "uz"],
     href: "https://www.linkedin.com/company/advizen-consulting",
     color: "#0A66C2",
     icon: (
