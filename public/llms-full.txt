@@ -120,26 +120,26 @@ Presidential Decree No. UP-61, signed on March 26, 2025, established the Creativ
 
 ### Tax and Financial Incentives
 
-The incentive package is operative from May 1, 2025 through January 1, 2031. Qualifying residents of the Creative Industry Park benefit from: a 50% reduction in personal income tax (PIT) for employees; a 50% reduction in social tax (Unified Social Payment); access to a flexible turnover tax regime; and eligibility for interest-free loans and grants from the state support fund.
+The incentives apply from May 1, 2025 to January 1, 2031. Under Article 483 of the Tax Code, added by Law No. ZRU-1104 of December 25, 2025, residents of the Creative Park (the Code's name for the park) pay personal income tax on employees' salaries and social tax at rates reduced by 50% (6% instead of the standard 12%), and are turnover tax payers regardless of their income. Residents can also receive interest-free loans and grants.
 
 ### Eligibility and Residency Requirements
 
 To qualify as a Creative Industry Park resident, an entity must operate in one of the defined creative industry sectors, be incorporated as a legal entity under Uzbekistan law, and formally register with the Park's administration. Activities must be primarily creative in nature; companies that use creative outputs as ancillary functions of a non-creative core business do not qualify.
 
-### Important Practical Caveat
+### Legal Status of the Tax Benefits
 
-As of the Decree's publication date, the Tax Code amendments required to give full legal effect to the PIT and social tax reductions had not yet been enacted. Companies intending to rely on these incentives should confirm that the relevant Tax Code provisions have been adopted before finalizing their financial models.
+The tax benefits are in force. Law No. ZRU-1104 of December 25, 2025 added them to Article 483 of the Tax Code for the period from May 1, 2025 to January 1, 2031. Decree UP-61 and Law ZRU-970 remain the basis for the park itself and for the list of eligible activities.
 
 ### Frequently Asked Questions
 
 **Q: When do the Creative Industry Park incentives become available?**
-A: The incentive period runs from May 1, 2025 to January 1, 2031, subject to Tax Code amendments being enacted to implement the PIT and social tax reductions.
+A: The incentive period runs from May 1, 2025 to January 1, 2031. The PIT and social tax reductions are set out in Article 483 of the Tax Code.
 
 **Q: Who qualifies as a Creative Industry Park resident?**
 A: Uzbek-registered legal entities operating in sectors defined under Law No. ZRU-970 (literary arts, architecture, design, film, music, performing arts, etc.) that register with the Park administration.
 
 **Q: Are the tax reductions automatically applied?**
-A: Not automatically. The 50% PIT and social tax reductions require corresponding Tax Code amendments. Companies should verify the legislative status before applying reduced rates.
+A: They apply to companies with Creative Park resident status. Article 483 of the Tax Code, added by Law No. ZRU-1104 of December 25, 2025, sets the 50% reduced PIT and social tax rates for residents, so no further legislation is needed.
 
 **Q: Can a foreign company be a Creative Industry Park resident?**
 A: A foreign company must establish a local legal entity in Uzbekistan to access the Park's benefits; a representative office or branch is insufficient for residency purposes.
