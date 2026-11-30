@@ -11,7 +11,7 @@ export default {
       },
       {
         type: "p" as const,
-        text: "References throughout are to the articles of ЗРУ-1137. The guide states the law as in force in November 2026 and is updated as practice and secondary regulation develop.",
+        text: "References throughout are to the articles of ЗРУ-1137. The article states the law as in force in November 2026 and is updated as practice and secondary regulation develop.",
       },
       { type: "h2" as const, text: "What Changed: The 2026 Law at a Glance" },
       {
@@ -145,7 +145,7 @@ export default {
       { type: "h2" as const, text: "How Advizen Can Help" },
       {
         type: "p" as const,
-        text: "Advizen supports foreign investors across the LLC life cycle in Uzbekistan — structuring and incorporation, charters and corporate agreements aligned with ЗРУ-1137, share transfers and pre-emption compliance, governance documents and director appointments, and the approval mechanics for major and related-party transactions. If your company was incorporated under the old law, we run a charter audit against the new rules and bring the documents up to date. This guide is kept current; figures and article references are stated as of November 2026.",
+        text: "Advizen supports foreign investors across the LLC life cycle in Uzbekistan — structuring and incorporation, charters and corporate agreements aligned with ЗРУ-1137, share transfers and pre-emption compliance, governance documents and director appointments, and the approval mechanics for major and related-party transactions. If your company was incorporated under the old law, we run a charter audit against the new rules and bring the documents up to date. This article is kept current; figures and article references are stated as of November 2026.",
       },
     ],
     faq: [
@@ -187,7 +187,7 @@ export default {
       },
       {
         type: "p" as const,
-        text: "Ссылки по тексту — на статьи ЗРУ-1137. Гайд излагает закон в редакции на ноябрь 2026 года и обновляется по мере развития практики и подзаконного регулирования.",
+        text: "Ссылки по тексту — на статьи ЗРУ-1137. Статья излагает закон в редакции на ноябрь 2026 года и обновляется по мере развития практики и подзаконного регулирования.",
       },
       { type: "h2" as const, text: "Что изменилось: закон 2026 года коротко" },
       {
@@ -321,7 +321,7 @@ export default {
       { type: "h2" as const, text: "Чем может помочь Advizen" },
       {
         type: "p" as const,
-        text: "Advizen сопровождает иностранных инвесторов на всём жизненном цикле ООО в Узбекистане — структурирование и регистрация, уставы и корпоративные договоры, выверенные под ЗРУ-1137, сделки с долями и соблюдение преимущественного права, документы корпоративного управления и назначение директоров, механика одобрения крупных сделок и сделок со связанными сторонами. Если ваша компания создана по старому закону, мы проведём аудит устава на соответствие новым правилам и обновим документы. Гайд поддерживается в актуальном состоянии; цифры и ссылки на статьи приведены по состоянию на ноябрь 2026 года.",
+        text: "Advizen сопровождает иностранных инвесторов на всём жизненном цикле ООО в Узбекистане — структурирование и регистрация, уставы и корпоративные договоры, выверенные под ЗРУ-1137, сделки с долями и соблюдение преимущественного права, документы корпоративного управления и назначение директоров, механика одобрения крупных сделок и сделок со связанными сторонами. Если ваша компания создана по старому закону, мы проведём аудит устава на соответствие новым правилам и обновим документы. Статья поддерживается в актуальном состоянии; цифры и ссылки на статьи приведены по состоянию на ноябрь 2026 года.",
       },
     ],
     faq: [
@@ -363,7 +363,7 @@ export default {
       },
       {
         type: "p" as const,
-        text: "Matndagi havolalar — ЗРУ-1137 moddalariga. Qo'llanma qonunni 2026 yil noyabr holatida bayon etadi va amaliyot hamda qonunosti hujjatlari rivojlanishi bilan yangilanadi.",
+        text: "Matndagi havolalar — ЗРУ-1137 moddalariga. Maqola qonunni 2026 yil noyabr holatida bayon etadi va amaliyot hamda qonunosti hujjatlari rivojlanishi bilan yangilanadi.",
       },
       { type: "h2" as const, text: "Nima o'zgardi: 2026 yilgi qonun qisqacha" },
       {
@@ -497,7 +497,7 @@ export default {
       { type: "h2" as const, text: "Advizen qanday yordam beradi" },
       {
         type: "p" as const,
-        text: "Advizen xorijiy investorlarni O'zbekistonda MChJning butun hayot sikli bo'ylab qo'llab-quvvatlaydi — tuzilmalash va ro'yxatdan o'tkazish, ЗРУ-1137 ga moslashtirilgan ustavlar va korporativ shartnomalar, ulush bitimlari va imtiyozli huquqqa rioya, korporativ boshqaruv hujjatlari va direktor tayinlash, yirik va manfaatdor bitimlarni ma'qullash mexanikasi. Kompaniyangiz eski qonun bo'yicha tashkil etilgan bo'lsa, ustavni yangi qoidalarga muvofiqligi bo'yicha tekshirib, hujjatlarni yangilaymiz. Qo'llanma dolzarb holatda saqlanadi; raqamlar va modda havolalari 2026 yil noyabr holatida keltirilgan.",
+        text: "Advizen xorijiy investorlarni O'zbekistonda MChJning butun hayot sikli bo'ylab qo'llab-quvvatlaydi — tuzilmalash va ro'yxatdan o'tkazish, ЗРУ-1137 ga moslashtirilgan ustavlar va korporativ shartnomalar, ulush bitimlari va imtiyozli huquqqa rioya, korporativ boshqaruv hujjatlari va direktor tayinlash, yirik va manfaatdor bitimlarni ma'qullash mexanikasi. Kompaniyangiz eski qonun bo'yicha tashkil etilgan bo'lsa, ustavni yangi qoidalarga muvofiqligi bo'yicha tekshirib, hujjatlarni yangilaymiz. Maqola dolzarb holatda saqlanadi; raqamlar va modda havolalari 2026 yil noyabr holatida keltirilgan.",
       },
     ],
     faq: [
