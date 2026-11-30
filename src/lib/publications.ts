@@ -143,6 +143,18 @@ export interface PublicationArticle extends Publication {
 
 export const publications: Publication[] = [
   {
+    slug: "llc-uzbekistan",
+    tag: "Legal Briefing",
+    category: "Legal",
+    title: "LLC in Uzbekistan under the new 2026 law",
+    description:
+      "What Law No. ZRU-1137 changed for owners and directors: charter capital, share sales, exit, profit, the general meeting and the deals that need approval.",
+    year: "2026",
+    date: "2026-11-30",
+    pages: 10,
+    hasRead: true,
+  },
+  {
     slug: "hybrid-fuel-electricity-accounting",
     tag: "Tax Briefing",
     category: "Tax",

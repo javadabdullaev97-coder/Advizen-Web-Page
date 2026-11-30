@@ -52,7 +52,7 @@ function Table({ b }: { b: Block<"table"> }) {
                   const cls = "px-[18px] py-[15px] max-sm:px-3 max-sm:py-[13px] text-left align-middle";
                   if (j === 0)
                     return (
-                      <th key={j} scope="row" className={`${cls} font-semibold text-foreground-hi tabular-nums sm:whitespace-nowrap`}>
+                      <th key={j} scope="row" className={`${cls} font-semibold text-foreground-hi tabular-nums ${c.length <= 24 ? "sm:whitespace-nowrap" : "sm:min-w-[12em]"}`}>
                         {c}
                       </th>
                     );
@@ -251,8 +251,16 @@ function Deadlines({ b }: { b: Block<"deadlines"> }) {
 
 function Risks({ b }: { b: Block<"risks"> }) {
   return (
-    <aside className="px-7 py-[26px] max-sm:px-5 max-sm:py-[22px] rounded-[16px] bg-surface border-l-[3px] border-primary-light">
-      {b.title && <p className="mb-3.5 text-[17px] font-semibold text-foreground-hi">{b.title}</p>}
+    <aside className="px-7 py-[26px] max-sm:px-5 max-sm:py-[22px] rounded-[16px] bg-surface border border-line">
+      {b.title && (
+        <p className="mb-4 flex items-center gap-2.5 text-[17px] font-semibold text-foreground-hi">
+          <Svg className={`size-[19px] ${PINK}`}>
+            <path d="M12 4 2.5 20h19z" />
+            <path d="M12 10v4.5M12 17.5v.01" />
+          </Svg>
+          {b.title}
+        </p>
+      )}
       <ul className="grid gap-3">
         <Labelled
           items={b.items}
