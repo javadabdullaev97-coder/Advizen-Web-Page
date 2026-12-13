@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "КоАО, ст. 175, 175-1, 271 (п. 11, 14); Налоговый кодекс, ст. 110, 220, 224; Положение о сроках финансовой отчётности (рег. 3567), п. 7",
+  "slides": [
+    {
+      "kicker": "Штрафы",
+      "title": "Опоздали **с отчётностью**",
+      "text": "Сколько стоит просрочка декларации, финансовой отчётности и уплаты налога",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain white desk calendar with blank pages and one translucent deep burgundy-red glass hourglass beside it on a pale oak desk. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Налоговая **декларация**",
+      "text": "За несвоевременную сдачу руководителю грозит штраф 10 БРВ (около $360). Малым предприятиям и микрофирмам: 3 БРВ (около $110)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale stone surface: a neat stack of blank white forms, a closed fountain pen and one translucent deep burgundy-red glass paperweight on top. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Один штраф **в месяц**",
+      "text": "Опоздали в одном месяце с отчётами по нескольким налогам? Штраф один, а не за каждый отчёт",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: three blank white folders fanned out on a pale limestone surface with one translucent deep burgundy-red glass sphere resting on them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Пять **рабочих дней**",
+      "text": "Если последние три месяца отчёты сдавались вовремя, просрочка до пяти рабочих дней обходится без штрафа",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a simple wall clock with a blank face leaning against a pale plaster wall on a light oak shelf, one translucent deep burgundy-red glass cube in front of it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Первое **нарушение**",
+      "text": "Если нарушили впервые и сами устранили нарушение в течение 30 дней после его выявления, административное дело не возбуждают",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank white sheet of paper with a soft pencil and a white eraser on a pale oak desk, one translucent deep burgundy-red glass check-mark-shaped sculpture beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Финансовая **отчётность**",
+      "text": "За нарушение законодательства о бухучёте руководителю грозит штраф от 3 до 7 БРВ (около $110 до $250)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office corner: a pale oak desk with a closed grey binder and one translucent deep burgundy-red glass bookend holding a few blank white folders. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Опоздали **с оплатой**",
+      "text": "За каждый день просрочки начисляется пеня: 1/300 ставки рефинансирования ЦБ. При ставке 14% это около 0,047% в день, или 17% годовых",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small stack of plain white envelopes on a pale stone surface and one translucent deep burgundy-red glass coin-shaped disc standing upright beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Сдадим **вовремя**",
+      "text": "Ведём налоговый календарь, готовим и сдаём отчётность за вас",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a winter morning: a pale oak desk by a large window with a soft snowy city view, a closed laptop, a ceramic cup and one translucent deep burgundy-red glass desk calendar block with blank faces. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Опоздали с отчётом или уплатой налога? Вот сколько это стоит.\n\n— налоговая декларация: руководителю 10 БРВ (около $360), малым предприятиям и микрофирмам 3 БРВ (около $110);\n— опоздали в одном месяце по нескольким налогам — штраф один;\n— если три месяца сдавали вовремя, просрочка до 5 рабочих дней без штрафа;\n— первое нарушение, устранённое за 30 дней после выявления, — без административного дела;\n— финансовая отчётность: за нарушения в бухучёте 3–7 БРВ (около $110–250);\n— просрочка уплаты: пеня 1/300 ставки ЦБ за каждый день.\n\nСдадим вовремя: налоговый календарь, подготовка и сдача отчётности.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#налоги #отчётность #штрафы #Узбекистан #Ташкент",
+    "fb": "Опоздали с отчётностью или уплатой налога? Разбираем, какие штрафы действуют.\n\n1. Налоговая декларация. За несвоевременную сдачу налоговой отчётности должностному лицу грозит штраф 10 БРВ, около $360. Для микрофирм и малых предприятий штраф 3 БРВ, около $110 (КоАО, ст. 175, ч. 2 и 3; Налоговый кодекс, ст. 220).\n\n2. Один штраф в месяц. Если в одном календарном месяце опоздали с отчётами по нескольким налогам, применяется только один штраф (КоАО, ст. 175).\n\n3. Пять рабочих дней. Дело не возбуждают, если последние три месяца отчётность сдавалась вовремя, а просрочка за следующий период не больше пяти рабочих дней (КоАО, ст. 271, п. 14).\n\n4. Первое нарушение. Если должностное лицо предприятия нарушило впервые и добровольно устранило нарушение в течение 30 дней с момента его выявления, дело также не возбуждают (КоАО, ст. 271, п. 11).\n\n5. Финансовая отчётность. Годовая отчётность сдают в установленный срок. За нарушение законодательства о бухучёте руководителю и главному бухгалтеру грозит штраф 3–7 БРВ, около $110–250, повторно в течение года 7–10 БРВ (КоАО, ст. 175-1).\n\n6. Просрочка уплаты. За каждый календарный день начисляется пеня: 1/300 действующей ставки рефинансирования ЦБ (Налоговый кодекс, ст. 110). При ставке 14% это около 0,047% в день, или 17% годовых. Если налог занижен из-за неправильного расчёта, добавляется штраф 20% от недоплаты (ст. 224).\n\nСдадим вовремя: ведём налоговый календарь, готовим и сдаём отчётность за вас.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

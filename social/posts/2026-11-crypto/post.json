@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Положение о лицензировании поставщиков услуг криптоактивов, рег. № 3380 от 15.08.2022",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 60%",
+      "kicker": "Право",
+      "title": "Крипта легальна. **Но не для всех**",
+      "text": "Кто может получить лицензию на криптобизнес в Узбекистане и сколько это стоит",
+      "prompt": "Photorealistic 3D render, minimal still life, low camera angle almost at surface level. A single thick translucent deep burgundy-red glass coin with a fine faceted geometric pattern and no symbols stands on its edge on a smooth pale travertine slab. Natural soft daylight from the side casts a long gentle shadow and a warm red glow on the stone. The coin sits in the lower half; the upper 40% is a calm, plain warm white wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 60%",
+      "title": "Только **местные компании**",
+      "text": "Лицензию НАПП дают только юрлицам-резидентам Узбекистана. Физлица и иностранные компании её не получат",
+      "prompt": "Photorealistic 3D render, minimal still life, three-quarter view from slightly above. A small translucent deep burgundy-red glass architectural model of a simple modern office building, clean lines and tiny window grid, stands on a square plinth of light warm limestone. Natural soft daylight from a high window, gentle shadow on the stone, plain pale background. The model sits in the lower half of the frame; the upper 40% is calm, empty soft wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 60%",
+      "title": "**Четыре** лицензии",
+      "text": "Криптобиржа, майнинг-пул, криптодепозитарий и криптомагазин. На каждый вид своя лицензия, бессрочная",
+      "prompt": "Photorealistic 3D render, minimal still life, straight-on view at eye level. A single translucent deep burgundy-red glass cube divided inside into four equal clear chambers by thin glass walls rests on a smooth pale beige stone surface. Natural soft daylight passes through it and throws a soft red light pattern onto the stone. The cube sits in the lower half of the frame; the upper 40% is a calm, plain light stone wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 60%",
+      "title": "Пошлина от **3 000 БРВ**",
+      "text": "Майнинг-пул 3 000 БРВ, криптобиржа 73 400 БРВ, около 2,5 млн $. И ежемесячный сбор до 10-го числа",
+      "prompt": "Photorealistic 3D render, minimal still life seen from directly above at a slight tilt. A single tall, perfectly neat stack of translucent deep burgundy-red glass coins with plain smooth faces stands on a honed pale travertine surface with soft natural pores. Soft natural daylight from one side, a delicate red-tinted shadow. The stack sits in the lower half of the frame; the upper 40% is calm, empty pale stone. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 60%",
+      "title": "Серверы **в Узбекистане**",
+      "text": "Платформа и все серверы физически в стране. Данные о сделках и клиентах хранятся пять лет",
+      "prompt": "Photorealistic 3D render, minimal still life, low side angle. A single compact translucent deep burgundy-red glass block shaped like a small server unit, with fine horizontal ribbed vents and no lights or labels, rests on a long ledge of light warm limestone. Natural soft daylight grazes the ribs and leaves a soft shadow. The object sits in the lower half of the frame; the upper 40% is calm, plain off-white wall with gentle light. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 60%",
+      "title": "Что **запрещено**",
+      "text": "Скрытый майнинг, анонимные криптоактивы и офшоры среди собственников. За это лицензию могут аннулировать",
+      "prompt": "Photorealistic 3D render, minimal still life, close three-quarter view. A single translucent deep burgundy-red glass coin lies on a smooth pale stone surface, half covered by a soft draped piece of white linen, only part of its edge and glow visible through the folds. Natural soft daylight, gentle shadows in the fabric. The coin and cloth sit in the lower half of the frame; the upper 40% is a calm, plain light stone wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%",
+      "title": "Планируете **криптобизнес?**",
+      "text": "Подберём вид лицензии, соберём документы и проверим структуру собственников",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, minimal still life, straight-on view slightly from below. A single smooth translucent deep burgundy-red glass shield with softly rounded edges stands upright on a low block of pale warm travertine. Natural soft daylight from a large unseen window gives it a calm glow and a soft shadow behind. The shield sits in the lower half of the frame; the upper 40% is a calm, plain warm white wall. No text, no logos. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Крипта в Узбекистане легальна. Но работать с ней как с бизнесом можно только по лицензии НАПП, и получит её не каждый.\n\nГлавное:\n— лицензию дают только юрлицам-резидентам Узбекистана, физлица и иностранные компании исключены;\n— четыре вида: криптобиржа, майнинг-пул, криптодепозитарий и криптомагазин;\n— пошлина от 3 000 БРВ за майнинг-пул до 73 400 БРВ за биржу, плюс ежемесячный сбор;\n— серверы только в Узбекистане, данные хранятся пять лет;\n— скрытый майнинг, анонимные криптоактивы и офшоры в структуре собственности запрещены.\n\nРешение — до 20 рабочих дней с подачи заявки.\n\nОснование: Положение о лицензировании поставщиков услуг криптоактивов, рег. № 3380 от 15.08.2022.\n\nПодробный разбор — на сайте. Поможем подготовить заявку:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#криптовалюта #крипта #НАПП #лицензия #Узбекистан #Ташкент",
+    "fb": "Крипта в Узбекистане легальна. Но работать с ней как с бизнесом можно только по лицензии Национального агентства перспективных проектов (НАПП), и получит её не каждый.\n\nЧто важно знать:\n\n1. Кто может. Только юридические лица — резиденты Узбекистана. Физические лица и иностранные компании лицензию не получат. Иностранному инвестору сначала нужно создать компанию в Узбекистане.\n\n2. Четыре лицензии. Криптобиржа, майнинг-пул, криптодепозитарий и криптомагазин. На каждый вид деятельности нужна отдельная лицензия. Лицензии бессрочные и не передаются другому юрлицу.\n\n3. Сроки. Комиссия рассматривает заявку до 15 рабочих дней, решение НАПП — в течение 4 рабочих дней после этого, всего не более 20 рабочих дней. За рассмотрение платить не нужно.\n\n4. Пошлина при выдаче лицензии. Криптобиржа — 73 400 БРВ (около 2 496 000 $), криптодепозитарий — 7 000 БРВ, криптомагазин — 3 700 БРВ, майнинг-пул — 3 000 БРВ. Если не оплатить пошлину за 30 дней, решение о выдаче могут аннулировать.\n\n5. Ежемесячный сбор. До 10-го числа каждого месяца: криптобиржа — 740 БРВ, криптомагазин — 185 БРВ, майнинг-пул — 100 БРВ, криптодепозитарий — 5 БРВ.\n\n6. Капитал биржи. Не меньше 5 000 БРВ (около 170 000 $), из них 3 000 БРВ — на резервном счёте в банке Узбекистана. Только собственные средства учредителей, без займов и залогов.\n\n7. Требования. Платформа и все серверы физически в Узбекистане. Данные о сделках, клиентах и переписка хранятся пять лет. Соблюдение правил ПОД/ФТ и защиты персональных данных. Реклама без обещаний доходности и бонусов, с предупреждением о риске потери средств.\n\n8. Запреты. Скрытый майнинг, операции с анонимными криптоактивами, офшорные компании среди собственников. За такие нарушения лицензию могут аннулировать через суд, и тогда новую не выдадут год, в том числе новой компании тех же учредителей.\n\nОснование: Положение о лицензировании поставщиков услуг криптоактивов, рег. № 3380 от 15.08.2022.\n\nПодробный разбор — на advizenco.com. Поможем подобрать вид лицензии, подготовить документы и структуру собственников:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

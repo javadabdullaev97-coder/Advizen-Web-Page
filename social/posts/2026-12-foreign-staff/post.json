@@ -1,0 +1,69 @@
+{
+  "status": "scheduled",
+  "lang": "ru",
+  "source": "ЗРУ-642, ст. 107–113; Трудовой кодекс, ст. 523; ПП-4008, п. 5; ЗРУ-1074, ст. 7",
+  "slides": [
+    {
+      "kicker": "Найм",
+      "title": "Иностранец **без разрешения**",
+      "text": "Кому в Узбекистане не нужно подтверждение права на работу и в каком порядке оформлять остальных",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass passport-shaped sculpture on a pale travertine surface, a blank white card beside it, plain warm white wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Кому **не нужно**",
+      "text": "Учредителям иностранных и совместных предприятий при приезде до 3 месяцев, инвесторам от 8 500 БРВ (около $310 000) в капитал — для работы в этой компании, обладателям ВНЖ",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern office by a window: four plain white chairs around a small pale oak table with one translucent deep burgundy-red glass sphere in the centre. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Директор — **с первого дня**",
+      "text": "Наёмному директору, который не учредитель и не инвестор, подтверждение нужно до подписания трудового договора",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Close view of a pale oak desk: a blank name plate, a pen and one translucent deep burgundy-red glass chess king. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Порядок **важнее сроков**",
+      "text": "Подтверждение, затем рабочая виза на его срок, регистрация пребывания за 3 рабочих дня, договор в ЕНСТ и НДФЛ с первой выплаты",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: four translucent deep burgundy-red glass steps of increasing height on a pale limestone surface, a soft long shadow. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**15 рабочих дней**",
+      "text": "Решение по подтверждению — до 15 рабочих дней со дня заявления. В первые 5 из них проверяют, нет ли местных кандидатов",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass stopwatch lying on a neat stack of blank white forms on a pale stone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Где **ошибаются**",
+      "text": "Договор подписан до подтверждения, регистрация просрочена, зарплата ниже порога заявленной категории",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak table: a blank contract on a clipboard, a pen and one translucent deep burgundy-red glass warning-triangle-shaped object. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Нанимаете **иностранца?**",
+      "text": "Проверим исключения, подготовим заявление и распишем шаги по срокам",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern airport arrivals hall softly out of focus behind: a pale oak bench with a cream carry-on suitcase and one translucent deep burgundy-red glass luggage tag with a blank face hanging from its handle. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Нашли сильного специалиста за рубежом? Не всем иностранцам в Узбекистане нужно подтверждение права на работу.\n\nГлавное:\n— без подтверждения: учредители иностранных и совместных предприятий при приезде до 3 месяцев, инвесторы от 8 500 БРВ (около $310 000) в капитал для работы в этой компании, обладатели ВНЖ;\n— удалённому сотруднику за рубежом оно не требуется: подтверждение нужно для работы на территории Узбекистана;\n— наёмному директору, который не учредитель и не инвестор, подтверждение нужно до подписания договора;\n— решение — до 15 рабочих дней со дня заявления.\n\nНанимаете иностранца? Проверим исключения и распишем шаги.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#найм #иностранныесотрудники #миграция #Узбекистан #Ташкент",
+    "fb": "Нашли сильного специалиста за рубежом? Не всем иностранцам в Узбекистане нужно подтверждение права на работу. Но порядок шагов важнее сроков.\n\n1. Кому подтверждение не нужно. Учредителям иностранных и совместных предприятий, если они приезжают до 3 месяцев; инвесторам, вложившим в акции или доли от 8 500 БРВ (около $310 000), для работы в этой компании; обладателям ВНЖ (ЗРУ-642, ст. 110; ПП-4008). Учредителям и инвесторам виза и регистрация по-прежнему нужны. Удалённому сотруднику за рубежом подтверждение не требуется: закон требует его для работы на территории Узбекистана.\n\n2. Директор. Наёмному директору, который не учредитель и не инвестор, подтверждение нужно до подписания трудового договора (ТК, ст. 523).\n\n3. Порядок. Подтверждение, затем рабочая виза на его срок, регистрация пребывания за 3 рабочих дня после въезда, договор с регистрацией в ЕНСТ и удержание НДФЛ с первой выплаты.\n\n4. Срок. Решение — до 15 рабочих дней со дня подачи заявления. В первые 5 из них орган по труду проверяет, нет ли местных кандидатов (ЗРУ-642, ст. 111).\n\n5. Где ошибаются. Договор подписан до подтверждения, регистрация просрочена, фактическая зарплата ниже порога заявленной категории ($30 000 или $60 000 в год). Если компания уже нанимала иностранцев без подтверждения, это одно из оснований для отказа.\n\nПодробно — в нашем гайде «Найм и миграция в Узбекистане». Проверим исключения, подготовим заявление и распишем шаги:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

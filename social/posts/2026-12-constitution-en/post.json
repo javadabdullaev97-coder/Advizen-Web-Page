@@ -1,0 +1,15 @@
+{
+  "status": "draft",
+  "lang": "en",
+  "source": "advizenco.com",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/1c.jpg",
+      "pos": "50% 50%",
+      "kicker": "8 December",
+      "title": "Happy **Constitution Day**",
+      "text": "Wishing you stability, confidence in tomorrow and new opportunities for your business"
+    }
+  ]
+}

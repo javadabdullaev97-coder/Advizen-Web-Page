@@ -54,3 +54,8 @@ docs/dbu/*.pdf
 # Social posts: local previews
 social/posts/*/preview.jpg
 social/*preview*.jpg
+social/reels/**/*.mp4
+
+# Social: raw generation sources and voice test takes (local only)
+social/posts/*/img/raw/
+social/reels/**/*.wav

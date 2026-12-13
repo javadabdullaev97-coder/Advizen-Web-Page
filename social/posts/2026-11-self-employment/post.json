@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс; Указ УП-50 от 19.03.2025",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 60%",
+      "kicker": "Налоги 2026",
+      "title": "Без ИП **и бухучёта**",
+      "text": "Кто может работать самозанятым в Узбекистане и сколько платить с 1 января 2026 года",
+      "prompt": "Vertical 4:5 photorealistic 3D render of a cosy bright home workspace: a pale oak desk under a large window, natural soft morning daylight, a linen notebook, a ceramic cup of tea and a small potted olive plant. On the desk lies one translucent deep burgundy-red glass smartphone with a blank glossy face. The upper 40% of the frame is a calm warm white wall and soft window light; the desk and phone sit in the lower half. Eye-level view, slight angle. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 60%",
+      "title": "Регистрация **за минуты**",
+      "text": "Уведомление через приложение Soliq или личный кабинет, без госпошлины. Статус подтверждает QR-код",
+      "prompt": "Vertical 4:5 photorealistic 3D render, close-up of two hands, no face visible, holding a translucent deep burgundy-red glass smartphone with a blank glowing surface just above a pale wood desk. Soft natural daylight from a big window, a cream knitted sleeve, a blurred sofa and plant far behind. The upper 40% of the frame is a calm, softly blurred bright room; the hands and phone sit in the lower half. Shallow depth of field. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 60%",
+      "title": "**1%** с оборота",
+      "text": "С 1 января 2026 года — с первого сума и до 1 млрд сумов в год. Если платит компания, она удерживает налог сама",
+      "prompt": "Vertical 4:5 photorealistic 3D render of a simple still life: one smooth translucent deep burgundy-red glass coin, plain with no engraving, standing upright on a light warm limestone surface. Natural soft daylight from the side casts a gentle red-tinted glow on the stone. The upper 40% of the frame is an empty pale stone wall in soft light; the coin sits in the lower half. Low camera angle, minimal composition. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 60%",
+      "title": "Порог **1 млрд сумов**",
+      "text": "Сверх него со дня превышения — НДС и налог на прибыль, а налоги платятся в порядке, как у ИП",
+      "prompt": "Vertical 4:5 photorealistic 3D render of a bright home kitchen windowsill in white stone: one translucent deep burgundy-red glass jug without markings, filled with clear water right up to the brim. Beside it a folded linen towel and a small pot of basil. Natural soft daylight pours through the window, sparkling through the glass. The upper 40% of the frame is calm window light and a pale wall; the jug sits in the lower half. Three-quarter side view. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 60%",
+      "title": "Перечень: **72 вида**",
+      "text": "Было 104 (Указ УП-50). Одновременно — не больше трёх видов. Проверьте свой до регистрации",
+      "prompt": "Vertical 4:5 photorealistic 3D render, 45-degree top view of a sunny home craft table in pale wood: a sketchbook, a spool of thread with scissors, a small film camera and a ceramic bowl. In the centre stands one translucent deep burgundy-red glass pencil cup holding exactly three tools: a brush, a pencil and a crochet hook. Natural soft daylight. The upper 40% of the frame is the softly blurred empty end of the table and a white wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 60%",
+      "title": "Пенсия — **по желанию**",
+      "text": "Социальный налог — от 1 БРВ в год, до 31 декабря. Он идёт в Пенсионный фонд и учитывается в пенсии",
+      "prompt": "Vertical 4:5 photorealistic 3D render of a pale wood bookshelf in a bright living room: one translucent deep burgundy-red glass piggy bank stands on the lower shelf next to a few cream linen-bound books and a small trailing plant. Natural soft daylight from a window on the side. The upper 40% of the frame is a calm warm white wall softly lit; the shelf and piggy bank sit in the lower half. Low camera angle, slightly from below. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 60%",
+      "title": "Работаете **с самозанятыми?**",
+      "text": "Проверим вид деятельности и налоги — для вас или для вашей компании",
+      "contacts": true,
+      "prompt": "Vertical 4:5 photorealistic 3D render of a person seen from behind, no face, in a soft beige sweater, sitting at a pale oak desk by a large bright window. On the desk an open translucent deep burgundy-red glass laptop faces away from the camera, its screen not visible, beside paper folders and a cup. Natural soft afternoon daylight, warm white walls. The upper 40% of the frame is calm window light and sky glow; the person and desk sit in the lower half. No text, no logos. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Самозанятость в Узбекистане — способ работать на себя без регистрации ИП и без полного бухучёта. Но с 1 января 2026 года правила изменились.\n\nГлавное:\n— регистрация — уведомление в приложении Soliq или личном кабинете, без госпошлины, статус подтверждает QR-код;\n— налог с оборота 1% с первого сума и до 1 млрд сумов в год, освобождения до 100 млн сумов больше нет;\n— если платит компания, она удерживает 1% у источника выплаты;\n— сверх 1 млрд сумов — НДС и налог на прибыль;\n— разрешены 72 вида деятельности вместо 104, одновременно не больше трёх;\n— социальный налог добровольный: от 1 БРВ в год до 31 декабря, идёт в пенсию.\n\nОснование: Налоговый кодекс, Указ УП-50 от 19.03.2025 (приложение № 2 — перечень видов деятельности).\n\nПоможем проверить, подходит ли вам статус самозанятого:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#самозанятые #налоги #Узбекистан #Ташкент #фриланс",
+    "fb": "Самозанятость в Узбекистане — способ работать на себя без регистрации ИП и без полного бухгалтерского учёта. С 1 января 2026 года правила изменились, и это касается и самих самозанятых, и компаний, которые им платят.\n\nЧто важно знать:\n\n1. Регистрация. С 1 июля 2020 года это уведомление через приложение Soliq или личный кабинет налогоплательщика. Госпошлины нет, статус подтверждает QR-код. В приложении можно принимать заказы, выставлять электронные счета юрлицам и в любой момент прекратить статус.\n\n2. Налог. С 1 января 2026 года доход от реализации товаров и услуг облагается налогом с оборота по ставке 1% — с первого сума и до 1 млрд сумов в год. Прежнее освобождение для доходов до 100 млн сумов отменено.\n\n3. Если платит компания. Юрлицо, которое платит самозанятому, — налоговый агент: оно удерживает 1% у источника выплаты на основании уведомления налоговых органов.\n\n4. Порог 1 млрд сумов. При доходе свыше 1 млрд сумов в год со дня достижения порога применяются НДС и налог на прибыль, а налоги (кроме социального) уплачиваются в порядке, установленном для индивидуальных предпринимателей.\n\n5. Виды деятельности. С 1 января 2026 года действует перечень из приложения № 2 к Указу УП-50 от 19 марта 2025 года: 72 пункта вместо 104. Часть прежних видов деятельности в него не вошла. Одновременно можно вести не более трёх видов. Проверьте свой вид до регистрации, а компании — до привлечения исполнителя.\n\n6. Пенсия. Социальный налог самозанятый платит добровольно: не менее 1 БРВ в год, до 31 декабря, по БРВ на дату уплаты. Он полностью идёт во внебюджетный Пенсионный фонд и учитывается при расчёте будущей пенсии.\n\nОснование: Налоговый кодекс, Указ УП-50 от 19.03.2025.\n\nПолный гид по самозанятости — на advizenco.com. Поможем проверить ваш вид деятельности и налоги:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

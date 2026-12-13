@@ -1,0 +1,70 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Указ Президента УП-68 от 19.04.2024; Постановление Кабинета Министров № 814 от 06.12.2024",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%",
+      "kicker": "Гемблинг",
+      "title": "Ставки онлайн: **кому можно**",
+      "text": "С 2025 года онлайн-игры и букмекерство разрешены, но только местной компании с лицензией НАПП на 5 лет",
+      "prompt": "Photorealistic 3D render, vertical 4:5. One small roulette wheel miniature made of translucent deep burgundy-red glass, with plain unnumbered pockets and a single small white ceramic ball resting in one pocket, lying flat on a honed slab of pale warm travertine, seen from a low three-quarter angle; the glass casts a soft red glow onto the stone. Pale warm travertine/limestone surfaces and a plain warm white plaster wall behind, natural soft daylight, bright and warm, not washed out, gentle long shadow. The upper 40% of the frame is calm empty space for a headline. Subject in the lower half. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%",
+      "title": "Разрешено **с 2025 года**",
+      "text": "Онлайн-игры на деньги и ставки разрешены Указом УП-68 и ПКМ № 814. Раньше они были под запретом, а лотереи нет",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern living room corner: a pale oak side table by a tall window, a linen armchair, a green plant. On the table lies one translucent deep burgundy-red glass smartphone with a blank screen. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%",
+      "title": "Лицензия **НАПП на 5 лет**",
+      "text": "Сектор регулирует и лицензирует Национальное агентство перспективных проектов. Лицензию выдают на пять лет",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: one translucent deep burgundy-red glass card holder with a single blank white card standing in it, on a pale limestone plinth. Three-quarter view from slightly above, plain warm white wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%",
+      "title": "Кого **это касается**",
+      "text": "Игрок из Узбекистана или находится здесь, узбекский IP или карта, сервис для Узбекистана. Нужны два признака из шести",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Close view across a pale oak desk: an open laptop with a blank screen, a ceramic cup, and in front one translucent deep burgundy-red glass bank card lying flat, catching the light. Shallow depth of field, bright window behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%",
+      "title": "Только **местная компания**",
+      "text": "Иностранные компании не подают заявку напрямую. Сначала нужно создать юрлицо-резидент в Узбекистане",
+      "prompt": "Photorealistic 3D render, vertical 4:5. An architectural scale model of a small modern office building made entirely of translucent deep burgundy-red glass stands on a pale wood table next to a few white paper sheets. Bright studio with a big window. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%",
+      "title": "Серверы и **капитал**",
+      "text": "Серверы только в Узбекистане. Уставный фонд от 150 000 БРВ (около $5,4 млн), резерв от 75 000 БРВ (около $2,7 млн)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A clean bright server room aisle with light grey racks and white floor, daylight from a high window at the far end. In the foreground on the floor stands one compact server unit made of translucent deep burgundy-red glass, its inner boards softly visible. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%",
+      "title": "Выходите на **рынок ставок?**",
+      "text": "Оценим требования, создадим компанию и подготовим заявку в НАПП",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a short neat stack of three translucent deep burgundy-red glass gaming chips with plain rims, and one more chip leaning against it, on a pale travertine slab. Low three-quarter view, a long gentle shadow and a red glow on the stone, plain warm white plaster wall behind, nothing else in the frame. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. No text, no logos, no numbers. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Принимать ставки от игроков из Узбекистана можно только по лицензии НАПП. Иностранной платформе для этого нужна местная компания.\n\nГлавное:\n— с 1 января 2025 года онлайн-игры на деньги и букмекерство разрешены, лицензию НАПП выдают на 5 лет;\n— получить её может только юрлицо-резидент Узбекистана;\n— платформа работает только на серверах в Узбекистане;\n— уставный фонд от 150 000 БРВ (около $5,4 млн), резерв от 75 000 БРВ (около $2,7 млн), для лотерей суммы меньше;\n— правила Узбекистана действуют, если совпали два признака из шести: например, игрок находится здесь и платит узбекской картой.\n\nОснование: Указ Президента УП-68 от 19.04.2024; Постановление Кабинета Министров № 814 от 06.12.2024.\n\nПодробный разбор — на сайте. Поможем выйти на рынок:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#гемблинг #букмекер #онлайнказино #НАПП #лицензия #Узбекистан",
+    "fb": "С 1 января 2025 года онлайн-игры на деньги и букмекерство в Узбекистане легальны. До этой даты они были запрещены. Лотереи существовали и раньше, теперь они тоже лицензируются НАПП. Теперь работать на рынке можно, но только по лицензии и при строгих условиях.\n\nЧто важно знать:\n\n1. Основа. Решение принято Указом Президента УП-68, правила установлены Постановлением Кабинета Министров № 814, которое его исполняет.\n\n2. Регулятор. Сектор регулирует и лицензирует Национальное агентство перспективных проектов (НАПП). Лицензию выдают на пять лет.\n\n3. Когда действуют правила Узбекистана. Узбекистан считается местом игры, если одновременно выполнены хотя бы два признака из шести: игрок — гражданин Узбекистана; игра организована в Узбекистане; игрок участвует отсюда; узбекский IP-адрес или номер +998; карта узбекского банка или расчёты через Узбекистан; сервис ориентирован на жителей Узбекистана, в том числе на узбекском языке или через рекламу. Иностранная платформа, подходящая под два признака, обязана соблюдать узбекские правила.\n\n4. Кто может получить лицензию. Только юридическое лицо — резидент Узбекистана. Иностранные компании напрямую не подают: сначала нужно создать местную компанию.\n\n5. Серверы. Электронная платформа должна работать на серверах, физически расположенных в Узбекистане.\n\n6. Капитал. Уставный фонд оператора онлайн-игр и букмекера — от 150 000 БРВ (около $5,4 млн), резервный фонд — от 75 000 БРВ (около $2,7 млн). Для лотерей — от 55 000 БРВ (около $2 млн) и от 40 000 БРВ (около $1,4 млн).\n\nОснование: Указ Президента УП-68 от 19.04.2024; Постановление Кабинета Министров № 814 от 06.12.2024.\n\nПодробный разбор — на advizenco.com. Поможем создать компанию, подготовить инфраструктуру и заявку в НАПП:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  },
+  "origin": "2026-12-gambling"
+}

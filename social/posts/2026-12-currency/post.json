@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Закон ЗРУ-573 «О валютном регулировании»; ПКМ № 283",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%",
+      "kicker": "Валюта",
+      "title": "180 дней или **штраф до 50%**",
+      "text": "Валютные правила для бизнеса в Узбекистане: что платить свободно, какие сроки и что проверяет банк",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass globe on a slim pale wood stand on a pale travertine surface, red-tinted light on the stone, plain warm white wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%",
+      "title": "Платить **можно свободно**",
+      "text": "Товары, услуги, дивиденды и роялти — текущие операции без разрешений. Валюту под них покупают без лимита",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Close view across a pale oak desk by a window: a closed laptop, a ceramic cup and one translucent deep burgundy-red glass paper plane resting on a blank white envelope. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%",
+      "title": "Сначала **E-kontrakt**",
+      "text": "Каждый внешнеторговый контракт, в том числе на услуги, вносят в систему до первого платежа. Иначе банк не заплатит аванс",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak table: a blank contract on a clipboard, a pen, and one translucent deep burgundy-red glass seal stamp standing on the paper. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%",
+      "title": "**180 дней** на сделку",
+      "text": "За это время товар поставляют или аванс возвращают. Потом штраф растёт ступенями: 5%, 10%, 35%, всего до 50%",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass hourglass on a pale limestone surface, a soft long shadow, a blank white desk calendar block beside it, plain warm wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%",
+      "title": "**7 дней** на купленную валюту",
+      "text": "Её тратят только по цели. Не потратили за 7 банковских дней — банк сам продаст её обратно",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a small stack of translucent deep burgundy-red glass coins next to a plain white desk calendar with blank pages, on a pale stone plinth, three-quarter view. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%",
+      "title": "Внутри страны **только сумы**",
+      "text": "Цены, расчёты и зарплата — в сумах. Привязывать цену к доллару нельзя (ЗРУ-573, ст. 9)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern shop counter of pale oak with a few neatly displayed ceramic goods and a plant. On the counter stands one translucent deep burgundy-red glass payment terminal with a blank screen. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%",
+      "title": "Платите **за рубеж?**",
+      "text": "Зарегистрируем контракты в E-kontrakt, проследим за сроками и подготовим документы для банка",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright meeting room with a long pale oak table and a big window with a soft city view. On the table lies one translucent deep burgundy-red glass folder with blank documents, a pen beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Платить за рубеж из Узбекистана можно свободно. Но у каждой внешнеторговой сделки есть срок, и за его нарушение штраф доходит до 50% суммы.\n\nГлавное:\n— товары, услуги, дивиденды и роялти — текущие операции, разрешений не нужно;\n— контракт вносят в E-kontrakt до первого платежа, в том числе по услугам;\n— на сделку 180 дней, затем штраф ступенями: 5%, 10%, 35%, всего до 50%;\n— купленную валюту тратят по цели за 7 банковских дней, иначе банк продаст её сам;\n— внутри страны цены, расчёты и зарплата только в сумах.\n\nОснование: Закон «О валютном регулировании» ЗРУ-573; Постановление Кабмина № 283.\n\nПодробно — в нашем гайде «Валютный контроль и платежи в Узбекистане». Поможем с платежами:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#валютныйконтроль #ВЭД #экспорт #импорт #Узбекистан #Ташкент",
+    "fb": "Текущие платежи из Узбекистана свободны и не требуют разрешений. Государство контролирует их через систему E-kontrakt, банк и сроки. Пропустить срок дорого: штраф доходит до 50% суммы.\n\nЧто важно знать:\n\n1. Два вида операций. Закон ЗРУ-573 делит операции на текущие и движение капитала. Товары, работы, услуги, проценты, дивиденды, роялти и зарплата — текущие операции, они свободны, включая покупку валюты под них.\n\n2. E-kontrakt. Каждый внешнеторговый контракт или инвойс, в том числе на услуги, вносят в систему до первой операции. Без записи банк не заплатит аванс, а таможня не выпустит товар. Акт об услугах вносят до 20-го числа следующего месяца.\n\n3. 180 дней. У нерезидента 180 дней, чтобы поставить товар, оказать услугу или вернуть аванс. Дальше на невозвращённую сумму начисляют штраф ступенями: 5% с 225-го дня (с 270-го для малого бизнеса), ещё 10% с 360-го и ещё 35% с 545-го, всего до 50%.\n\n4. Валюта по цели. Валюту покупают только через узбекские банки, лимита для текущих операций нет. Купленную валюту тратят только по заявленной цели. Если не потратить её за 7 банковских дней, банк сам продаст её по рыночному курсу.\n\n5. Внутри страны — сумы. Цены и расчёты внутри Узбекистана ведутся только в сумах, привязывать цену к доллару нельзя. Зарплата тоже выплачивается в сумах.\n\n6. Банк хочет знать владельцев. Банк устанавливает владельцев до каждого физлица с долей от 10%, это ниже привычных 25%. Схему владения лучше подготовить до открытия счёта.\n\nОснование: Закон «О валютном регулировании» ЗРУ-573, ст. 9 и 11-1; Постановление Кабмина № 283.\n\nПодробно — в нашем гайде «Валютный контроль и платежи в Узбекистане» на advizenco.com. Зарегистрируем контракты, проследим за сроками и подготовим документы для банка:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс РУз, ст. 483; Указ УП-61 от 26.03.2025; ЗРУ-970",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%",
+      "kicker": "Налоги",
+      "title": "НДФЛ и соцналог **вдвое ниже**",
+      "text": "Что дают резидентам Креативного парка в Узбекистане и кто может туда войти",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright creative studio with pale oak worktables, white walls, plants and a big window. On the main table stands one translucent deep burgundy-red glass vase of an elegant handmade shape next to rolls of blank paper and pencils. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%",
+      "title": "**6% вместо 12%**",
+      "text": "НДФЛ с зарплат сотрудников и социальный налог платят по ставкам, сниженным на 50% (ст. 483 НК)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a short stack of translucent deep burgundy-red glass coins next to a taller stack of plain pale stone discs twice its height, on a pale travertine surface. Plain warm white wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%",
+      "title": "До **1 января 2031**",
+      "text": "Льготы действуют с 1 мая 2025 года. Парк создан Указом УП-61 от 26 марта 2025 года",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass hourglass with pale sand stands on a pale wood shelf by a bright window, a small potted plant beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%",
+      "title": "Кто может **стать резидентом**",
+      "text": "Литература и контент, ремёсла и прикладное искусство, архитектура и дизайн, изобразительное искусство (ЗРУ-970)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A sunlit craft workshop table of pale oak with a few tools, a sketchbook with blank pages and clay pieces. In the centre one translucent deep burgundy-red glass sculpture of an abstract flowing form. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%",
+      "title": "Налог **с оборота**",
+      "text": "Резиденты платят его при любом размере дохода. Если выгоднее, можно перейти на общий режим",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio shot: one translucent deep burgundy-red glass bowl with a few blank white paper slips inside, on a pale limestone plinth, three-quarter view from above, plain warm wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%",
+      "title": "Займы и **гранты**",
+      "text": "Беспроцентные займы и гранты при выполнении условий, а ещё площадки, консультации и обучение",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern coworking hall with pale wood tables, plants and people seen from behind working on laptops with blank screens. On the nearest table stands one translucent deep burgundy-red glass desk lamp, switched off. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%",
+      "title": "Креативный **бизнес?**",
+      "text": "Проверим, подходит ли ваша деятельность, и подготовим заявку в Креативный парк",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak design desk: blank sketch sheets, a ruler, a pencil cup, and a hand in a light sleeve placing one translucent deep burgundy-red glass architectural model piece onto a sheet. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Резиденты Креативного парка платят НДФЛ с зарплат сотрудников и социальный налог по ставкам, сниженным на 50%. Льгота уже записана в Налоговом кодексе.\n\nГлавное:\n— НДФЛ и соцналог по ставкам на 50% ниже, то есть 6% вместо 12%;\n— льготы действуют с 1 мая 2025 года до 1 января 2031 года;\n— резиденты платят налог с оборота при любом размере дохода;\n— резидентами становятся компании и предприниматели из творческих индустрий: литература и контент, ремёсла, архитектура и дизайн, изобразительное искусство;\n— для резидентов есть беспроцентные займы и гранты при выполнении условий.\n\nОснование: Налоговый кодекс, ст. 483; Указ Президента УП-61 от 26.03.2025; Закон «О творческих индустриях» ЗРУ-970.\n\nПоможем проверить, подходит ли ваш бизнес:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#креативныйпарк #креативнаяиндустрия #налоги #дизайн #Узбекистан #Ташкент",
+    "fb": "Креативный парк в Узбекистане даёт резидентам заметные налоговые льготы. С конца 2025 года они записаны в Налоговом кодексе, а значит, применяются на практике.\n\nЧто важно знать:\n\n1. Что это. Креативный парк создан Указом Президента УП-61 от 26 марта 2025 года как центр поддержки творческой экономики.\n\n2. НДФЛ и социальный налог. Резиденты платят НДФЛ с зарплат сотрудников и социальный налог по ставкам, сниженным на 50%. При стандартных 12% это 6%.\n\n3. Срок. Льготы действуют с 1 мая 2025 года до 1 января 2031 года.\n\n4. Налог с оборота. Резиденты платят налог с оборота независимо от размера дохода. Если выгоднее, можно перейти на общий режим.\n\n5. Кто может стать резидентом. Компании и предприниматели из творческих индустрий по Закону «О творческих индустриях» ЗРУ-970: литература и создание контента, декоративно-прикладное искусство и ремёсла, архитектура, дизайн и градостроительство, изобразительное искусство, а также создание, производство и продвижение творческих продуктов.\n\n6. Поддержка. Беспроцентные займы и гранты при выполнении условий, доступ к инфраструктуре парка, консультации, программы и обучение.\n\nОснование: Налоговый кодекс, ст. 483; Указ Президента УП-61 от 26.03.2025; Закон ЗРУ-970 от 03.10.2024.\n\nПоможем оценить, подходит ли ваша деятельность, и подготовить заявку:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

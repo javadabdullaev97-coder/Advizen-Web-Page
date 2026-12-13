@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Налоговый кодекс, ст. 219, 237, 337, 461, 462, 483; Указ УП-100",
+  "slides": [
+    {
+      "kicker": "НДС",
+      "title": "Когда вы становитесь **плательщиком НДС**",
+      "text": "Порог, добровольный переход и что меняется после",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain white receipt roll and a blank white invoice sheet on a pale oak desk, one translucent deep burgundy-red glass geometric prism standing beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Порог: **12 000 БРВ**",
+      "text": "С 1 июня 2026 года налог с оборота можно платить при доходе за год до 12 000 БРВ (около $430 000). Если доход выше, платят НДС 12% и налог на прибыль 15%",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a simple balance scale made of pale brushed brass on a light stone surface, one pan holding a small stack of blank white cards and the other holding one translucent deep burgundy-red glass cube. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Превысили **порог**",
+      "text": "НДС и налог на прибыль платят со дня, когда доход превысил порог. За позднюю регистрацию плательщиком НДС штраф 5% дохода, но не меньше 5 млн сум (около $410)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a row of plain light wooden blocks rising like steps on a pale limestone surface, the last and tallest step made of translucent deep burgundy-red glass. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Без права на **налог с оборота**",
+      "text": "Налог с оборота недоступен импортёрам, производителям подакцизных товаров, аптекам и клиникам, аудиторам, налоговым консультантам, ювелирам",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright warehouse corner with pale wooden pallets and a few neat plain cardboard boxes, one translucent deep burgundy-red glass box in front. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Добровольно**",
+      "text": "Подайте заявление о регистрации плательщиком НДС, и налог с оборота прекратится с 1 числа следующего месяца. Вернуться можно не раньше чем через 12 месяцев",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank white application form with a fountain pen lying across it on a pale oak desk and one translucent deep burgundy-red glass key beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что **меняется**",
+      "text": "Отчёт по НДС сдают и налог платят каждый месяц. НДС, уплаченный поставщикам, можно принять к зачёту",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: an open laptop with a blank light screen on a pale stone desk, a plain white desk calendar with blank pages and one translucent deep burgundy-red glass sphere beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Льготы при **первом переходе**",
+      "text": "Нет штрафа, если встали на учёт в течение года. Следующий год без налога на прибыль, кроме дивидендов и процентов. Полгода НДС уменьшают расходы на бухгалтера",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small wrapped gift box in plain white paper with a thin linen ribbon on a pale oak desk and one translucent deep burgundy-red glass star-shaped ornament beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Перейдём на НДС **без ошибок**",
+      "text": "Посчитаем порог, зарегистрируем плательщиком НДС и наладим учёт",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a winter afternoon: a pale oak desk by a large window with a soft snowy city view, a closed laptop, a ceramic cup and one translucent deep burgundy-red glass paperweight on a blank notebook. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Когда компания становится плательщиком НДС?\n\n— порог с 1 июня 2026 года: доход за год 12 000 БРВ (около $430 000); до него можно платить налог с оборота;\n— превысили — НДС и налог на прибыль со дня, когда доход превысил порог;\n— импортёрам, аптекам и клиникам, аудиторам, ювелирам и ещё ряду бизнесов налог с оборота недоступен;\n— добровольно: налог с оборота прекращается с 1 числа месяца после заявления, вернуться можно через 12 месяцев;\n— после перехода: НДС 12%, отчёт и уплата каждый месяц до 20 числа, входящий НДС к зачёту;\n— при первом переходе: год без налога на прибыль и вычет расходов на бухгалтера из НДС на полгода.\n\nПерейдём на НДС без ошибок: посчитаем порог, зарегистрируем и наладим учёт.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#НДС #налоги #налогсоборота #Узбекистан #Ташкент",
+    "fb": "Когда компания становится плательщиком НДС? Коротко о пороге и о том, что меняется после.\n\n1. Порог. С 1 июня 2026 года налог с оборота могут платить компании, у которых доход за год не больше 12 000 БРВ, около $430 000 (Указ УП-100, п. 2; порядок — Налоговый кодекс, ст. 461). Все остальные платят НДС по ставке 12% и налог на прибыль 15% (ст. 237, 258, 337).\n\n2. Превышение. Если доход в течение года превысил порог, НДС и налог на прибыль платят со дня, когда доход достиг этой суммы (ст. 462). Для компаний, созданных в течение года, порог считается пропорционально дням с регистрации до конца года. За нарушение порядка регистрации плательщиком НДС штраф 5% дохода за период просрочки, но не меньше 5 млн сум, около $410 (ст. 219).\n\n3. НДС с первого дня. Налог с оборота не применяют импортёры, производители подакцизных товаров и недропользователи, продавцы топлива, аптеки и медицинские организации, аудиторские организации, налоговые консультанты, ювелиры, рынки и торговые комплексы, некоммерческие организации и некоторые другие (ст. 461).\n\n4. Добровольный переход. Компания вправе отказаться от налога с оборота с 1 числа месяца, следующего за месяцем подачи заявления о регистрации плательщиком НДС. Вернуться на налог с оборота можно не раньше чем через 12 месяцев и только если доход за год не превысил порог (ст. 462).\n\n5. Что меняется. Налоговый период по НДС — месяц, отчёт и уплата не позднее 20 числа следующего месяца (ст. 259, 273). Отчёт по НДС формирует налоговая, расхождения исправляют в течение пяти дней (ст. 81). НДС по счетам-фактурам поставщиков принимается к зачёту (ст. 266).\n\n6. Льготы при первом переходе с налога с оборота (с 2026 года). Штраф за позднюю регистрацию не применяют, если встали на учёт в течение года (ст. 219). Один налоговый период после года перехода — без налога на прибыль, кроме дивидендов и процентов (ст. 337). Шесть месяцев НДС или налог на имущество можно уменьшать на расходы на бухгалтера, не больше 3,5 МРОТ в месяц, до 1 января 2030 года (ст. 483).\n\nПерейдём на НДС без ошибок: посчитаем порог, зарегистрируем плательщиком НДС и наладим учёт.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Регламент подтверждения резидентства (прил. 5 к ПКМ № 150 от 02.04.2022), п. 2, 4, 6, 8, 10, 12; НК, ст. 30, 33, 357, 358",
+  "slides": [
+    {
+      "kicker": "Международные налоги",
+      "title": "Сертификат **налогового резидентства**",
+      "text": "Как компании или физлицу из Узбекистана подтвердить резидентство для иностранного партнёра",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank white certificate-style sheet on a pale oak desk with one translucent deep burgundy-red glass globe resting beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Зачем **он нужен**",
+      "text": "Чтобы за рубежом применить соглашение об избежании двойного налогообложения: иностранный плательщик удержит налог по ставке соглашения, а не по полной ставке своей страны",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two plain white ceramic blocks of different heights linked by one translucent deep burgundy-red glass bridge-shaped sculpture on a pale limestone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Кто **резидент**",
+      "text": "Компании Узбекистана. Физлица: если провели в стране больше 183 дней за 12 месяцев подряд",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A pale oak desk with a plain closed booklet with a blank cover and one translucent deep burgundy-red glass house-shaped sculpture standing next to it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Как **подать**",
+      "text": "Онлайн: в кабинете на my.soliq.uz или на портале my.gov.uz. Лично: в центре госуслуг",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A pale oak desk with an open laptop showing a blank white screen and one translucent deep burgundy-red glass USB key lying beside the laptop. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**3 рабочих** дня",
+      "text": "Сертификат с QR-кодом оформляют за три рабочих дня и присылают в электронном виде",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass hourglass on a pale stone surface next to a blank white sheet with a plain square stamp outline embossed but empty. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Срок **действия**",
+      "text": "Если период в сертификате не указан, он подтверждает резидентство на календарный год выдачи. Для выплат следующего года запросите новый",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a plain white desk calendar with blank pages and one translucent deep burgundy-red glass ring-shaped sculpture resting in front of it on a pale oak desk. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Когда **вернут**",
+      "text": "Заявку возвращают при налоговом долге, аресте счетов или имущества, деле о несостоятельности или уголовном деле. Погасите долги до подачи",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a closed blank white folder on a pale limestone surface and one translucent deep burgundy-red glass padlock lying on top of it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Применим **соглашение**",
+      "text": "Проверим ставку и подготовим документы для иностранного партнёра",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a winter afternoon: a pale oak desk by a large window with a soft city view, a closed laptop, a blank folder and one translucent deep burgundy-red glass paper-plane sculpture. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Сертификат налогового резидентства: как получить.\n\n— нужен, чтобы иностранный плательщик применил ставку соглашения об избежании двойного налогообложения;\n— подают онлайн на my.soliq.uz или my.gov.uz, либо в центре госуслуг;\n— оформляют за 3 рабочих дня, с QR-кодом;\n— если период не указан, действует на календарный год выдачи;\n— при налоговом долге или аресте счетов заявку вернут.\n\nПоможем получить сертификат и применить соглашение.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#налоги #резидентство #двойноеналогообложение #Узбекистан #Ташкент",
+    "fb": "Сертификат налогового резидентства Узбекистана: кто выдаёт и как получить.\n\nЗачем. Сертификат подтверждает, что компания или физлицо — налоговый резидент Узбекистана. Его запрашивают для применения соглашения об избежании двойного налогообложения: иностранный плательщик дохода удерживает налог по ставке соглашения, а не по полной ставке своей страны (Регламент, п. 4).\n\nКто резидент. Юридические лица Узбекистана (НК, ст. 33). Физлица — если провели в Узбекистане больше 183 дней за любые 12 месяцев подряд (НК, ст. 30).\n\nКак подать. Заявку заполняют онлайн в персональном кабинете на my.soliq.uz или на Едином портале интерактивных госуслуг my.gov.uz. Можно обратиться лично в центр госуслуг. Данные компании или физлица подтягиваются из базы налоговых органов по ИНН или ПИНФЛ (Регламент, п. 6, 8). Иностранцы, ставшие резидентами, прикладывают копию паспорта и документы о сроке пребывания (п. 9).\n\nСрок. Сертификат с QR-кодом оформляют за три рабочих дня и направляют в электронном виде (п. 12). Выдаёт ГУП «Soliq-servis» при налоговом органе (п. 1).\n\nСрок действия. Если период резидентства в сертификате не указан, он подтверждает резидентство на календарный год выдачи (п. 12).\n\nКогда заявку вернут. При уголовном деле, деле о несостоятельности, аресте банковских счетов или имущества и при долге по налогам и обязательным платежам (п. 10). Погасите долги до подачи.\n\nСовет: заранее уточните у иностранного партнёра, в каком виде нужен сертификат. Некоторые страны просят апостиль или ссылку для проверки.\n\nОбратная ситуация. Если вы платите доход иностранцу, ставку соглашения можно применить, только если он передал вам свой сертификат резидентства не позднее даты выплаты (НК, ст. 357, 358).\n\nПроверим ставку по соглашению с нужной страной, подготовим заявку и документы для иностранного партнёра.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

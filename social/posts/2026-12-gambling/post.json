@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Постановление Кабинета Министров № 814",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%",
+      "kicker": "Право",
+      "title": "Онлайн-казино **легально?**",
+      "text": "С 1 января 2025 года в Узбекистане да. Но работать можно не каждому. Разбираем условия",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life at a low angle: one translucent deep burgundy-red glass die with softly rounded edges and engraved dots rests on a pale travertine slab, a long gentle shadow and a red glow on the stone. Behind it a plain warm white plaster wall. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%",
+      "title": "Разрешено **с 2025 года**",
+      "text": "Онлайн-гемблинг, лотереи и букмекерство легализованы Постановлением Кабмина № 814. До этого они были запрещены",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern living room corner: a pale oak side table by a tall window, a linen armchair, a green plant. On the table lies one translucent deep burgundy-red glass smartphone with a blank screen. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%",
+      "title": "Лицензия **НАПП на 5 лет**",
+      "text": "Сектор регулирует и лицензирует Национальное агентство перспективных проектов. Лицензию выдают на пять лет",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: one translucent deep burgundy-red glass card holder with a single blank white card standing in it, on a pale limestone plinth. Three-quarter view from slightly above, plain warm white wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%",
+      "title": "Кого **это касается**",
+      "text": "Игрок из Узбекистана или находится здесь, узбекский IP или карта, сервис для узбекской аудитории. Хватит одного признака",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Close view across a pale oak desk: an open laptop with a blank screen, a ceramic cup, and in front one translucent deep burgundy-red glass bank card lying flat, catching the light. Shallow depth of field, bright window behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%",
+      "title": "Только **местная компания**",
+      "text": "Иностранные компании не подают заявку напрямую. Сначала нужно создать юрлицо-резидент в Узбекистане",
+      "prompt": "Photorealistic 3D render, vertical 4:5. An architectural scale model of a small modern office building made entirely of translucent deep burgundy-red glass stands on a pale wood table next to a few white paper sheets. Bright studio with a big window. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%",
+      "title": "Серверы и **капитал**",
+      "text": "Платформа работает только на серверах в Узбекистане, а оператор держит установленные суммы в уставном и резервном фондах",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A clean bright server room aisle with light grey racks and white floor, daylight from a high window at the far end. In the foreground on the floor stands one compact server unit made of translucent deep burgundy-red glass, its inner boards softly visible. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%",
+      "title": "Выходите на **рынок ставок?**",
+      "text": "Оценим требования, создадим компанию и подготовим заявку в НАПП",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a short neat stack of three translucent deep burgundy-red glass gaming chips with plain rims, and one more chip leaning against it, on a pale travertine slab. Low three-quarter view, a long gentle shadow and a red glow on the stone, plain warm white plaster wall behind, nothing else in the frame. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. No text, no logos, no numbers. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "С 1 января 2025 года онлайн-гемблинг, лотереи и букмекерство в Узбекистане легальны. Но работать на этом рынке может только компания с лицензией НАПП.\n\nГлавное:\n— лицензию выдаёт Национальное агентство перспективных проектов, на 5 лет;\n— получить её может только юрлицо-резидент Узбекистана, иностранные компании напрямую не подают;\n— платформа работает только на серверах, физически расположенных в Узбекистане;\n— оператор держит установленные суммы в уставном и резервном фондах;\n— правила Узбекистана действуют, если игрок из Узбекистана или находится здесь, у него узбекский IP или карта, либо сервис ориентирован на узбекскую аудиторию.\n\nОснование: Постановление Кабинета Министров № 814.\n\nПодробный разбор — на сайте. Поможем выйти на рынок:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#гемблинг #букмекер #НАПП #лицензия #Узбекистан #Ташкент",
+    "fb": "С 1 января 2025 года онлайн-гемблинг, лотереи и букмекерство в Узбекистане легальны. До этой даты они были запрещены. Теперь работать на рынке можно, но только по лицензии и при строгих условиях.\n\nЧто важно знать:\n\n1. Основа. Правила установлены Постановлением Кабинета Министров № 814.\n\n2. Регулятор. Сектор регулирует и лицензирует Национальное агентство перспективных проектов (НАПП). Лицензию выдают на пять лет.\n\n3. Когда действуют правила Узбекистана. Узбекистан считается местом игры, если выполнен любой из признаков: игрок — гражданин Узбекистана или находится на его территории, у игрока узбекский IP-адрес, для платежей используются узбекские банковские карты, сервис ориентирован на узбекскую аудиторию. Иностранная платформа, подходящая хотя бы под один признак, обязана соблюдать узбекские правила.\n\n4. Кто может получить лицензию. Только юридическое лицо — резидент Узбекистана. Иностранные компании напрямую не подают: сначала нужно создать местную компанию.\n\n5. Серверы. Электронная платформа должна работать на серверах, физически расположенных в Узбекистане.\n\n6. Капитал. Оператор обязан держать установленные суммы в уставном и резервном фондах.\n\nОснование: Постановление Кабинета Министров № 814.\n\nПодробный разбор — на advizenco.com. Поможем создать компанию, подготовить инфраструктуру и заявку в НАПП:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс, глава 7, ст. 77",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 60%",
+      "kicker": "До 31 декабря",
+      "title": "Проверьте **учётную политику**",
+      "text": "Изменения в ней обычно вступают в силу с 1 января следующего года. Что проверить до Нового года",
+      "prompt": "Vertical 4:5 photorealistic 3D render, minimal studio still life: one translucent deep burgundy-red glass desk calendar with blank glass pages stands on a low pale travertine block. Natural soft winter daylight from a high side window casts a long gentle shadow and a red-tinted glow on the stone. The upper 40% of the frame is an empty warm white plaster wall in soft light; the calendar sits in the lower half. Frontal view at table height. Calm year-end mood. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 60%",
+      "title": "Нужна **каждому**",
+      "text": "Юрлицам и ИП: учётную политику для целей налогообложения обязан утвердить каждый (гл. 7 НК)",
+      "prompt": "Vertical 4:5 photorealistic 3D render, minimal studio shot: one translucent deep burgundy-red glass ring binder stands upright on a pale limestone surface, a few plain blank white sheets inside. Natural soft daylight from the left, clean gentle shadows. The upper 40% of the frame is an empty light warm stone wall; the binder sits in the lower half. Three-quarter side view, slightly from above. Quiet, orderly mood. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 60%",
+      "title": "В течение года **без изменений**",
+      "text": "Менять можно, только если изменилось налоговое законодательство, и только в этой части (ст. 77 НК)",
+      "prompt": "Vertical 4:5 photorealistic 3D render, minimal studio still life: one solid translucent deep burgundy-red glass paperweight cube resting on a neat stack of blank white paper sheets on a pale stone plinth. Natural soft daylight from above and behind gives the glass a warm inner glow. The upper 40% of the frame is a calm empty off-white wall with soft light falloff; the stack and cube sit in the lower half. Close three-quarter view from above. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 60%",
+      "title": "Что **обязательно** в ней",
+      "text": "Налоговые регистры, ответственные лица, раздельный учёт, методы по расходам и зачёту НДС, амортизация",
+      "prompt": "Vertical 4:5 photorealistic 3D render, minimal studio shot from a high angle: one translucent deep burgundy-red glass desktop file organizer with several blank white card dividers standing in its slots, placed on a pale honed limestone surface. Natural soft daylight from a window on the right, soft shadows. The upper 40% of the frame is empty pale stone in gentle light; the organizer sits in the lower half. Clean, precise composition. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 60%",
+      "title": "Новое: **исламские финансы**",
+      "text": "С 29 июня 2026 года — раздельный учёт доходов от исламского финансирования и исламских ценных бумаг (ЗРУ-1126)",
+      "prompt": "Vertical 4:5 photorealistic 3D render, minimal studio still life: one translucent deep burgundy-red glass tray divided into two equal compartments, each holding a few neatly folded blank white papers, on a pale travertine surface. Natural soft daylight from the side, clear refraction through the glass. The upper 40% of the frame is a calm empty warm white wall; the tray sits in the lower half. Low camera angle close to the surface. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 60%",
+      "title": "Сверх **обязательного**",
+      "text": "Перенос убытков, резервы расходов, хранение документов: в ст. 77 их нет, но описание помогает на проверке",
+      "prompt": "Vertical 4:5 photorealistic 3D render, minimal studio shot: one translucent deep burgundy-red glass archive box with a lid, plain white document folders visible inside, standing on a pale stone floor against a warm white wall. Natural soft daylight falls from a high window, a soft shadow behind the box. The upper 40% of the frame is the empty softly lit wall; the box sits in the lower half. Low frontal angle from floor level. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 60%",
+      "title": "Обновить политику **на 2027?**",
+      "text": "Проверим документ и подготовим изменения до 31 декабря",
+      "contacts": true,
+      "prompt": "Vertical 4:5 photorealistic 3D render, minimal close-up: one translucent deep burgundy-red glass fountain pen lying diagonally on a closed plain white document folder on a pale limestone surface. Natural soft winter daylight, crisp but warm, with a gentle shadow. The upper 40% of the frame is softly blurred empty pale stone and wall; the pen and folder sit in the lower half. Macro view from a low angle, shallow depth of field. Calm year-end mood. No text, no logos. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Учётную политику для целей налогообложения меняют, как правило, только с нового года. Если хотите что-то поправить на 2027 год — время до 31 декабря.\n\nГлавное:\n— политика нужна всем юрлицам и ИП (глава 7 НК);\n— утверждается приказом руководителя, в течение года не меняется, кроме изменений налогового законодательства и только в этой части;\n— выбранные способы учёта применяются с 1 января следующего года;\n— обязательно: налоговые регистры, ответственные лица, раздельный учёт, методы по расходам и зачёту НДС, хеджирование, амортизация;\n— с 29 июня 2026 года — раздельный учёт доходов от исламского финансирования (ЗРУ-1126);\n— полезно описать перенос убытков, резервы расходов и хранение документов.\n\nОснование: Налоговый кодекс, ст. 77.\n\nПоможем проверить политику до Нового года:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#учётнаяполитика #налоги #бухгалтерия #Узбекистан #Ташкент",
+    "fb": "Учётную политику для целей налогообложения меняют, как правило, только с нового года. Если на 2027 год нужно что-то поправить, время — до 31 декабря.\n\nЧто проверить:\n\n1. Политика есть и утверждена. Глава 7 Налогового кодекса обязывает всех налогоплательщиков — юрлиц и ИП — утвердить учётную политику для целей налогообложения. Она утверждается приказом или распоряжением руководителя. Единой формы нет: это может быть отдельный документ или раздел общей учётной политики.\n\n2. Когда её можно менять. В течение календарного года политика не меняется, кроме случаев изменения налогового законодательства или условий налогообложения, и только в той части, которую затронули эти изменения (ст. 77 НК). Способы учёта, выбранные при формировании политики, применяются с 1 января года, следующего за годом её утверждения.\n\n3. Обязательное содержание (ст. 77 НК): формы и порядок составления собственных налоговых регистров; ответственные должностные лица; раздельный учёт, когда его требует Кодекс; методы отнесения затрат на расходы для налога на прибыль и отнесения в зачёт НДС; политика хеджирования, если оно проводится; нормы или методы амортизации по группам и подгруппам активов.\n\n4. Новое в 2026 году. С 29 июня 2026 года в политике нужен раздельный учёт доходов от деятельности в сфере исламского финансирования и по исламским ценным бумагам (Закон ЗРУ-1126).\n\n5. Что стоит добавить. Перенос убытков, резервы расходов, хранение документов, вычитаемые и невычитаемые расходы. В ст. 77 они не названы, но подробное описание помогает при налоговой проверке.\n\n6. Бухгалтерская политика — отдельно. Изменение законодательства о бухучёте — основание менять бухгалтерскую учётную политику (п. 52 НСБУ № 1), а не налоговую. С 1 января 2027 года правила бухгалтерской учётной политики переходят в НСФО № 2.\n\nОснование: Налоговый кодекс, глава 7, ст. 77.\n\nПодробнее об учётной политике — на advizenco.com. Поможем проверить документ и подготовить изменения до 31 декабря:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

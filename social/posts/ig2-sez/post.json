@@ -1,0 +1,70 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Налоговый кодекс РУз, ст. 473–474; ПП-5243; УП-153",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 60%",
+      "title": "Льготы СЭЗ: **новые правила**",
+      "text": "С 1 апреля 2026 года новые участники получают не освобождение, а ускоренную амортизацию",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A low wall of pale limestone blocks runs across the frame on a warm travertine ground; in its centre stands an open gate whose two leaves are made of translucent deep burgundy-red glass, swung inward, with a smooth pale stone path leading through it, as if entering a special zone with its own rules. Eye-level view from slightly below, natural soft daylight from the side, red-tinted light falling through the glass onto the path, pale warm travertine/limestone surfaces, bright and warm, not washed out. The upper 40% of the frame is calm empty space: clear pale sky fading to warm white. Subject in the lower half. No text, no logos, no signage. Vertical 4:5.",
+      "kicker": "СЭЗ"
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 60%",
+      "title": "Срок зависит **от инвестиций**",
+      "text": "Статус до 1 апреля 2026: от 3 млн $ — 3 года без налога на прибыль, от 5 млн — 5, от 15 млн — 10 (ст. 473)",
+      "prompt": "Vertical 4:5 photorealistic 3D render, simple still life: one translucent deep burgundy-red glass hourglass with pale sand standing on a light warm limestone surface. Natural soft daylight from the side casts a red-tinted glow and a gentle shadow. Far behind, softly out of focus, the edge of a white architectural model. The upper 40% of the frame is an empty pale stone wall in soft light; the hourglass sits in the lower half. Low eye-level view. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 60%",
+      "title": "С апреля 2026 — **амортизация**",
+      "text": "Статус с 1 апреля 2026: вместо освобождения от налога на прибыль — ускоренная амортизация на 3, 5 или 10 лет",
+      "prompt": "Vertical 4:5 photorealistic 3D render of a sunlit modern industrial park: clean light-grey concrete factory halls, a wide empty road and young trees. One new factory hall in the middle has a facade of translucent deep burgundy-red glass reflecting the daylight. Bright natural midday sun, clear pale blue sky. The upper 40% of the frame is calm open sky; the buildings sit in the lower half. Wide eye-level view from the road. No text, no logos, no signage. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 60%",
+      "title": "Имущество и земля **без налога**",
+      "text": "Срок задаёт решение Президента. Только для деятельности из соглашения с дирекцией, при условиях по зарплатам и штату",
+      "prompt": "Vertical 4:5 photorealistic 3D render of a sunlit construction site of a new factory: in the foreground, one solid translucent deep burgundy-red glass cornerstone block is set into a smooth pale concrete foundation. Behind it, softly out of focus, light steel frames and a crane in bright natural daylight. The upper 40% of the frame is calm pale sky; the foundation and block sit in the lower half. Low angle close to the ground. No text, no logos, no signage. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 60%",
+      "title": "НДС **с отсрочкой**",
+      "text": "НДС и пошлину при импорте сырья и комплектующих можно платить до 120 дней позже, без процентов (ПП-5243)",
+      "prompt": "Vertical 4:5 photorealistic 3D render, simple studio still life: one small translucent deep burgundy-red glass model of a shipping container with plain ribbed sides, resting on a pale honed stone surface. Natural soft daylight from a window behind it creates a warm glow through the glass and a soft shadow forward. The upper 40% of the frame is an empty warm white wall in gentle backlight; the container sits in the lower half. Three-quarter view from slightly above. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 60%",
+      "title": "Ввоз **без пошлин**",
+      "text": "Оборудование без аналогов в Узбекистане. Для сырья льгота только в режиме переработки на таможенной территории (УП-153)",
+      "prompt": "Vertical 4:5 photorealistic 3D render of a bright modern warehouse loading bay: a wide open gate with daylight and blurred sunny yard outside, pale wooden crates and a light concrete floor. On a wooden pallet in the foreground stands one large industrial machine component made of translucent deep burgundy-red glass, like a precision gearbox housing. Natural soft daylight. The upper 40% of the frame is the calm bright gate opening and pale ceiling; the pallet sits in the lower half. Low wide angle. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 60%",
+      "title": "Планируете **проект в СЭЗ?**",
+      "text": "Оценим право на льготы, подготовим заявку и соглашение об инвестировании",
+      "prompt": "Vertical 4:5 photorealistic 3D render, top-down view at 60 degrees of a matte white architectural model of an industrial zone on a pale wood table. A hand in a light shirt cuff, no face visible, places one small translucent deep burgundy-red glass factory building onto an empty plot. Natural soft daylight from a big window. The upper 40% of the frame is the softly blurred empty far end of the table and a bright wall; the hand and model sit in the lower half. No text, no logos. Vertical 4:5.",
+      "contacts": true
+    }
+  ],
+  "caption": {
+    "ru": "Получили статус участника СЭЗ после 1 апреля 2026 года — освобождения от налога на прибыль не будет. Вместо него дают ускоренную амортизацию.\n\nГлавное:\n— статус до 1 апреля 2026 года: без налога на прибыль 3, 5 или 10 лет при инвестициях от 3, 5 и 15 млн $;\n— статус с 1 апреля 2026 года: ускоренная амортизация основных средств на те же сроки;\n— налог на имущество и земельный налог не платят в срок, который задаёт решение Президента;\n— НДС и пошлину при импорте сырья и комплектующих можно отсрочить до 120 дней без процентов;\n— все льготы — только для деятельности из соглашения об инвестировании с дирекцией СЭЗ.\n\nОснование: Налоговый кодекс, ст. 473–474; Постановление Президента ПП-5243; Указ УП-153.\n\nПоможем оценить, подходит ли СЭЗ вашему проекту:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#СЭЗ #инвестиции #налоги #Узбекистан #льготы #бизнес",
+    "fb": "Специальные экономические зоны (СЭЗ) в Узбекистане дают налоговые и таможенные льготы. Но с 1 апреля 2026 года для новых участников главная из них работает иначе.\n\nЧто важно знать:\n\n1. Налог на прибыль. Участники, получившие статус до 1 апреля 2026 года, освобождаются от него на срок, который зависит от объёма инвестиций и считается с ввода объекта в эксплуатацию: от 3 до 5 млн $ — 3 года, от 5 до 15 млн $ — 5 лет, от 15 млн $ и выше — 10 лет.\n\n2. Что изменилось с 1 апреля 2026 года. Тем, кто получил статус участника с этой даты, вместо освобождения от налога на прибыль дают право на ускоренную амортизацию основных средств. Срок зависит от тех же порогов инвестиций.\n\n3. Имущество и земля. Участники освобождаются от налога на имущество и земельного налога. Срок определяет решение Президента. С 2026 года для новых участников льгота действует, если зарплата каждого работника не ниже двух МРОТ, в штате не меньше трёх человек, а выручка больше суммы льготы.\n\n4. Только по соглашению. Все эти льготы действуют только для видов деятельности, указанных в соглашении об инвестировании с дирекцией СЭЗ. Другой бизнес той же компании платит налоги на общих основаниях.\n\n5. НДС при импорте. НДС и таможенную пошлину при импорте комплектующих, сырья и материалов можно отсрочить или рассрочить до 120 дней, без процентов и без обеспечения.\n\n6. Таможня. Оборудование без аналогов в Узбекистане ввозится с таможенными льготами. Для сырья, материалов и комплектующих льгота действует только в таможенном режиме «переработка на таможенной территории».\n\nОснование: Налоговый кодекс, ст. 473–474; Постановление Президента ПП-5243 от 14.09.2021; Указ Президента УП-153 от 13.06.2022.\n\nПоможем оценить, подходит ли СЭЗ вашему проекту, подготовить заявку и соглашение об инвестировании:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  },
+  "origin": "2026-11-sez"
+}

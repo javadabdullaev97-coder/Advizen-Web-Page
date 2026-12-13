@@ -1,0 +1,15 @@
+Meta (FB Advizen Consulting + IG advizen.uz), January 2027.
+
+Scheduled 13.12.2026:
+- Reels 18:00: snap 04.01, dd 05.01, corp 06.01, escrow 07.01, bigmac 08.01, license 09.01
+- Carousels 09:00: 2027-01-annual-deadlines 05.01, ig2-rep-office 07.01, 2027-01-llc-charter 08.01
+
+Left (window is 29 days ahead):
+- Reels 18:00: tm 11.01, liquidation 12.01, pepsico 13.01, outsourcing 14.01, offer 15.01, rostelecom 16.01, jobs 18.01, novartis 19.01, director 20.01, uzenergo 21.01, tinder 22.01, exit 25.01, vydelenie 26.01, twitter 27.01, preobrazovanie 28.01, penalty 29.01
+- Carousels 09:00: 2027-01-vat-threshold 12.01*, ig2-gambling 14.01, 2027-01-marketplace-vat 15.01, 2027-01-late-filing-fines 19.01*, 2027-01-business-trip 22.01*, 2027-01-pit-declaration 26.01, 2027-01-residence-cert 29.01
+  (* Tax Code slot backups, check before posting)
+
+Rules learned:
+- Owner wants batches every two weeks, not daily top-ups.
+- FB allows links in only 2 posts a month. A domain in the FB or IG caption (my.gov.uz, my.soliq.uz) counts and blocks scheduling. Domains removed from captions on 13.12.
+- Video chunks for upload: scratchpad chunks-jan (novartis re-split from the fixed 13.12 render).

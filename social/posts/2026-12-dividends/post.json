@@ -1,0 +1,69 @@
+{
+  "status": "scheduled",
+  "lang": "ru",
+  "source": "Налоговый кодекс Республики Узбекистан, ст. 353, 357, 381; Закон ЗРУ-573; Закон ЗРУ-1137, ст. 26",
+  "slides": [
+    {
+      "kicker": "Дивиденды",
+      "title": "Дивиденды **за рубеж**",
+      "text": "Сколько налога удержат, как его снизить и как перевести деньги иностранному участнику",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass globe on a slim pale wood stand on a pale travertine surface beside a small stack of blank white cards, red-tinted light on the stone, plain warm white wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**10%** нерезиденту",
+      "text": "Базовая ставка налога у источника, когда ООО в Узбекистане платит дивиденды иностранному участнику",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Close view of a pale oak desk: a blank white envelope and one translucent deep burgundy-red glass coin standing on its edge, a ceramic cup in the background. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**5%** резиденту",
+      "text": "С дивидендов резидентам Узбекистана удерживают 5%. Компания-получатель повторно этот доход не облагает",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two translucent deep burgundy-red glass coins of different sizes on a pale limestone surface, a soft long shadow. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Соглашение **снижает налог**",
+      "text": "У Узбекистана больше 50 налоговых соглашений, часть снижает ставку до 5%. Сертификат резидентства нужен не позднее дня выплаты",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak table: two blank documents side by side, a pen, and one translucent deep burgundy-red glass handshake-shaped sculpture between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Перевод **без разрешений**",
+      "text": "После уплаты налога дивиденды переводят за рубеж без специальных разрешений. Банк проверяет документы",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern office by a large window with a soft city view: one translucent deep burgundy-red glass paper plane resting on a blank white folder on a pale oak table. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**60 дней** на выплату",
+      "text": "ООО выплачивает дивиденды в срок по уставу или решению собрания, но не позднее 60 дней после решения",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a plain white desk calendar with blank pages and one translucent deep burgundy-red glass hourglass on a pale stone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Платите **дивиденды** за рубеж?",
+      "text": "Проверим соглашение, посчитаем налог и подготовим документы для банка",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright meeting room with a long pale oak table and a big window: one translucent deep burgundy-red glass globe on the table next to a closed laptop. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "ООО в Узбекистане решило выплатить дивиденды иностранному участнику. Сколько налога удержат и как перевести деньги?\n\nГлавное:\n— базовая ставка налога у источника для нерезидента 10%, для резидента 5%;\n— налоговое соглашение может снизить ставку, если сертификат резидентства получателя есть не позднее дня выплаты и он фактический владелец дохода;\n— без сертификата удерживают 10%, а разницу можно вернуть в течение 3 лет;\n— после уплаты налога дивиденды переводят за рубеж без специальных разрешений;\n— ООО выплачивает дивиденды не позднее 60 дней после решения участников.\n\nПо акциям АО до конца 2028 года действуют пониженные ставки.\n\nПлатите дивиденды за рубеж? Проверим соглашение и документы до выплаты.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#дивиденды #налоги #валютныйконтроль #Узбекистан #Ташкент",
+    "fb": "ООО в Узбекистане решило выплатить дивиденды иностранному участнику. Сколько налога удержат и как перевести деньги за рубеж?\n\n1. Налог у источника. Базовая ставка с дивидендов нерезиденту 10%, резиденту Узбекистана 5% (НК, ст. 353, 381). Компания-резидент, получившая дивиденды, повторно этот доход не облагает. По акциям АО до конца 2028 года действуют пониженные ставки.\n\n2. Налоговое соглашение. У Узбекистана больше 50 соглашений об избежании двойного налогообложения, часть из них снижает ставку на дивиденды до 5%, обычно при крупной доле. Сертификат резидентства получателя нужен не позднее дня выплаты, а сам получатель должен быть фактическим владельцем дохода. Без сертификата удерживают 10%, разницу можно вернуть в течение 3 лет (НК, ст. 357).\n\n3. Перевод. После уплаты налога дивиденды переводят за рубеж без специальных разрешений, банк проверяет документы.\n\n4. Срок. ООО выплачивает дивиденды в срок по уставу или решению собрания, но не позднее 60 дней после решения о распределении (Закон об ООО, ст. 26).\n\nПроверим соглашение, посчитаем налог и подготовим документы для банка:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

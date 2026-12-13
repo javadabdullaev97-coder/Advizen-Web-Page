@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Налоговый кодекс, ст. 19, 129, 258, 278, 279, 280, 281 в ред. Закона ЗРУ-1173 от 10.09.2026 (в силе с 12.12.2026); Закон «Об электронной коммерции» ЗРУ-792, ст. 23",
+  "slides": [
+    {
+      "kicker": "НДС",
+      "title": "Иностранцы на маркетплейсах: **теперь с НДС**",
+      "text": "С 12 декабря 2026 года: кто платит, кто удерживает и что это значит для бизнеса",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain kraft-paper parcel tied with linen string on a pale oak desk, beside it one translucent deep burgundy-red glass parcel-box sculpture of the same shape. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Кто **платит**",
+      "text": "Иностранная компания, которая продаёт товары физическим лицам через электронные торговые платформы. Раньше такие правила касались только электронных услуг",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a small plain matte white globe on a light limestone surface and one translucent deep burgundy-red glass cube standing beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Продажа **в Узбекистане**",
+      "text": "Если покупатель живёт в Узбекистане и товар доставляют сюда. Нормы касаются только продаж физическим лицам",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright minimal entrance: a pale wooden front door with a plain cardboard parcel resting on a limestone doorstep, and one translucent deep burgundy-red glass house-shaped sculpture beside the parcel. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Кто **удерживает** налог",
+      "text": "Узбекская платформа, которая ведёт расчёты в пользу иностранного продавца, становится налоговым агентом. Как и посредник, который принимает оплату от покупателей",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life on a pale oak desk: a closed slim laptop and a blank white payment card lying beside it, with one translucent deep burgundy-red glass sphere resting between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Когда **вставать на учёт**",
+      "text": "Продавец, который сам получает оплату от покупателей без посредников, подаёт заявление о постановке на налоговый учёт не позднее 30 дней с начала продаж",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank white application form with a fountain pen lying across it on a pale limestone surface, and one translucent deep burgundy-red glass seal-stamp sculpture beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Ставка **12%**",
+      "text": "Налог уже входит в цену товара. Отчёт сдают раз в квартал через персональный кабинет налогоплательщика, налог платят в тот же срок",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a simple balance scale made of pale brushed brass on a light stone surface, one pan holding a small plain kraft-paper parcel and the other holding one translucent deep burgundy-red glass cube. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что меняется **для вас**",
+      "text": "Покупателям ничего делать не нужно. Налоги узбекских продавцов закон не меняет, но расчёты в электронной торговле они ведут только через отдельные банковские счета",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright small warehouse corner with pale wooden shelves holding a few neat plain cardboard boxes, and one translucent deep burgundy-red glass box on a pale oak packing table in front. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Продаёте через **маркетплейсы**?",
+      "text": "Проверим, кто в вашей схеме платит НДС, и поможем с учётом",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a winter afternoon: a pale oak desk by a large window with a soft snowy city view, a closed laptop, a small plain kraft-paper parcel and one translucent deep burgundy-red glass paperweight on a blank notebook. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Иностранный продавец на маркетплейсе теперь платит НДС в Узбекистане?\n\nДа, с 12 декабря 2026 года. Если он продаёт товары физическим лицам в Узбекистане через электронную торговую платформу.\n\n📌 Главное:\n🔹 продажа считается сделанной в Узбекистане, если покупатель живёт здесь и товар доставляют сюда\n🔹 узбекская платформа, которая ведёт расчёты в пользу иностранного продавца, становится налоговым агентом\n🔹 налоговым агентом становится и посредник, который принимает оплату от покупателей\n🔹 продавец, который сам получает оплату без посредников, встаёт на налоговый учёт не позднее 30 дней с начала продаж\n🔹 ставка 12%, налог уже входит в цену, отчёт и уплата раз в квартал\n🔹 покупателям ничего делать не нужно\n\nОснование: Налоговый кодекс, ст. 258, 278, 279, 280, 281 в редакции Закона ЗРУ-1173 от 10.09.2026.\n\n📤 Перешлите тому, кто продаёт через маркетплейсы\n\nПроверим, кто в вашей схеме продаж платит НДС:\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#НДС #маркетплейсы #электроннаякоммерция #налоги #Узбекистан",
+    "fb": "С 12 декабря 2026 года иностранные компании, которые продают товары жителям Узбекистана через электронные торговые платформы, платят НДС в Узбекистане.\n\nРаньше такие правила касались только электронных услуг иностранцев. Закон ЗРУ-1173 распространил их на товары.\n\n📌 Что важно знать:\n\n1. Кто платит. Иностранное юридическое лицо, которое продаёт товары физическим лицам через электронные торговые платформы. Продажи компаниям под эти нормы не подпадают (ст. 278).\n\n2. Где продажа. Продажа считается сделанной в Узбекистане, если покупатель живёт в Узбекистане и товар доставляют в Узбекистан. Нужны оба условия.\n\n3. Кто удерживает налог. Налоговым агентом становится:\n🔹 оператор узбекской платформы, который ведёт расчёты в пользу иностранного продавца\n🔹 посредник, иностранный или узбекский, который принимает оплату от покупателей по агентскому, комиссионному или похожему договору\n\nАгент сам исчисляет налог и платит его в бюджет. Если посредников несколько, агентом становится тот, кто рассчитывается и с покупателями, и с продавцом.\n\n4. Налоговый учёт. Иностранный продавец, который сам получает оплату от покупателей без посредников, встаёт на учёт в налоговом органе. Заявление подают не позднее 30 календарных дней со дня начала продаж. Так же встаёт на учёт иностранный посредник, который стал налоговым агентом (ст. 279).\n\n5. Ставка и отчёт. Ставка НДС 12%. Базой считается цена товара с учётом налога, то есть налог уже внутри цены. Налоговый период квартал, отчёт сдают в электронном виде через персональный кабинет налогоплательщика, налог платят не позже срока отчёта (ст. 258, 280, 281).\n\n6. Что меняется для местного бизнеса. Покупателям ничего делать не нужно. Налоги узбекских продавцов на тех же площадках этот закон не меняет. Но по обновлённому закону об электронной коммерции продавцы и операторы ведут расчёты в электронной торговле только через отдельные банковские счета, а ИП и самозанятые также через электронные кошельки.\n\nОснование: Налоговый кодекс, ст. 258, 278, 279, 280, 281 в редакции Закона ЗРУ-1173 от 10.09.2026; Закон ЗРУ-792 «Об электронной коммерции», ст. 23.\n\n📤 Перешлите тому, кто продаёт через маркетплейсы\n\nПроверим, кто в вашей схеме продаж платит НДС, поможем с налоговым учётом и отчётностью:\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в профиле страницы\n\n#НДС #маркетплейсы"
+  }
+}

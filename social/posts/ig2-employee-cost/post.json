@@ -1,0 +1,70 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Налоговый кодекс РУз, ст. 381, 385, 390, 405, 407, 483; Указ УП-5099",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 60%",
+      "kicker": "Зарплата",
+      "title": "Сколько стоит **сотрудник**",
+      "text": "Платите 10 млн зарплаты, а тратите 11,2 млн. Разбираем, куда уходит разница",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A single translucent deep burgundy-red glass iceberg sculpture stands in a shallow round basin of pale travertine filled with perfectly still clear water: only a small faceted tip rises above the waterline, while a much larger glowing mass is clearly visible beneath the surface. The basin rests on a pale warm limestone floor, natural soft daylight from the side, bright and warm, not washed out, gentle red-tinted reflections on the stone. The upper 40% of the frame is calm empty space, a plain warm limestone wall in soft light. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 60%",
+      "title": "**1 200 000** в НДФЛ",
+      "text": "12% вы удерживаете из зарплаты и платите в день выплаты, но не позднее 15-го числа (ст. 381, 390 НК)",
+      "prompt": "Photorealistic 3D render, close three-quarter view from slightly above. A single short stack of translucent deep burgundy-red glass coins on a white oak desk, the top coin lifted and slid slightly aside, as if taken off. Beside it lie a few loose blank sheets of paper and a silver pen. Natural soft daylight from a window on the side, light warm stone wall behind, softly blurred. The stack sits in the lower half; the upper 40% is calm empty wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 60%",
+      "title": "На руки **8 800 000**",
+      "text": "Столько получает сотрудник. Пенсионный взнос 0,1% (10 000) берётся из НДФЛ, а не сверху (ст. 385 НК)",
+      "prompt": "Photorealistic 3D render, top-down flat lay on a pale wood office desk in natural soft daylight. A translucent deep burgundy-red glass wallet lies slightly open next to a folded light linen jacket sleeve, a pair of glasses and a small notebook with blank pages. Soft window shadows fall across the wood. The objects sit in the lower half of the frame; the upper 40% is calm, empty pale wood surface. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 60%",
+      "title": "Сверху **ещё 1 200 000**",
+      "text": "Социальный налог 12% платит работодатель. Из зарплаты сотрудника его не удерживают (ст. 405 НК)",
+      "prompt": "Photorealistic 3D render, low eye-level side view along a light oak desk. A neat stack of pale grey and cream document folders, and placed squarely on top of it a translucent deep burgundy-red glass cube, glowing in natural soft daylight from a big window. A ceramic cup stands nearby, a bright office with white walls is softly blurred behind. The stack sits in the lower half; the upper 40% is calm, out-of-focus window light. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 60%",
+      "title": "Итого **11 200 000**",
+      "text": "Столько стоит сотрудник с зарплатой 10 млн. Сотрудник получает 8,8 млн, налоги — 2,4 млн",
+      "prompt": "Photorealistic 3D render, wide view of a bright modern office: a person in a light shirt, seen from behind and slightly to the side, sits at a pale wood desk facing a large window with soft natural daylight. On the desk next to their hand stands a translucent deep burgundy-red glass calculator with blank keys, beside a cream folder and a plant. The desk and person sit in the lower half; the upper 40% is calm window light. No faces. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 60%",
+      "title": "Бывает **дешевле**",
+      "text": "IT Park: НДФЛ 7,5% и без соцналога до 1 января 2028 года. Текстиль: соцналог 1% до 1 сентября 2028 года (ст. 483 НК)",
+      "prompt": "Photorealistic 3D render, simple close shot on a smooth light warm limestone shelf by an office window. A single translucent deep burgundy-red glass piggy bank stands in soft natural daylight, its shadow falling gently across the stone, a small green plant softly blurred at the edge. The piggy bank sits in the lower half of the frame; the upper 40% is a calm, plain warm white wall with soft window light. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 60%",
+      "title": "Посчитаем **ваши расходы**",
+      "text": "Расчёт зарплаты, отчёты до 15-го числа и проверка льготных режимов.",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, view from slightly above a pale oak meeting table in a bright office with a big window and natural soft daylight. Two pairs of hands in light sleeves, no faces, rest near open cream folders and two ceramic cups. In the centre of the table stands a translucent deep burgundy-red glass abacus with glass beads. The table sits in the lower half; the upper 40% is a calm, softly blurred white wall. No text, no logos. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Сотрудник видит в договоре 10 миллионов, а компания тратит на него 11,2 миллиона.\n\nГлавное:\n— НДФЛ 12%, то есть 1 200 000, удерживается из зарплаты;\n— на руки сотрудник получает 8 800 000, пенсионный взнос 0,1% уже внутри НДФЛ;\n— социальный налог 12%, ещё 1 200 000, компания платит сверху;\n— отчёты и оба налога — до 15-го числа следующего месяца;\n— в IT Park НДФЛ 7,5% и без соцналога до 1 января 2028 года, в текстиле соцналог 1% до 1 сентября 2028 года.\n\nОснование: Налоговый кодекс, ст. 381, 385, 390, 405, 407, 483; Указ УП-5099.\n\nПодробный разбор — на сайте. Поможем посчитать ваш фонд оплаты труда:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#зарплата #налоги #НДФЛ #соцналог #Узбекистан #бизнес",
+    "fb": "Зарплата 10 миллионов. А сколько вы платите на самом деле? 11 200 000 сумов. Разбираем по шагам.\n\n1. НДФЛ. Ставка 12% для всех трудовых доходов, для резидентов и нерезидентов одинаково (ст. 381, 382 НК). С зарплаты 10 000 000 это 1 200 000. Работодатель удерживает налог и перечисляет его при выплате зарплаты, но не позднее 15-го числа следующего месяца (ст. 390).\n\n2. На руки. Сотрудник получает 8 800 000. Пенсионный взнос 0,1% (10 000) на индивидуальный накопительный счёт не начисляется сверху: он берётся из удержанного НДФЛ (ст. 385). Чистая зарплата и расходы работодателя от него не меняются.\n\n3. Социальный налог. Ещё 12% от фонда оплаты труда, то есть 1 200 000. Это расход работодателя, из зарплаты сотрудника его не удерживают (ст. 405). Для бюджетных организаций ставка 25%.\n\n4. Итого. Работодатель тратит 11 200 000: 8 800 000 получает сотрудник, 2 400 000 уходит на налоги (из них 10 000 — на его пенсионный счёт).\n\n5. Сроки. Ежемесячные расчёты и уплата обоих налогов — до 15-го числа следующего месяца (ст. 407), годовые расчёты — до 15 февраля. Расчёты теперь формирует налоговый орган: расхождения нужно исправить за пять дней, иначе расчёт считается представленным. За просрочку уплаты — пеня 1/300 ставки рефинансирования ЦБ за каждый день (ст. 110).\n\n6. Где дешевле. В IT Park зарплата облагается НДФЛ по ставке 7,5%, а резидент не платит социальный налог до 1 января 2028 года (Указ УП-5099). Для текстильных и швейно-трикотажных предприятий социальный налог 1% до 1 сентября 2028 года (ст. 483).\n\n7. Частые ошибки. Жильё, транспорт и питание, оплаченные за сотрудника, — его доход: НДФЛ берут с их стоимости по цене покупки. Премии облагаются по обычной ставке 12%. Если подрядчик фактически работает как сотрудник, договор подряда создаёт риск.\n\nОснование: Налоговый кодекс, ст. 81, 110, 376, 381, 382, 385, 390, 405, 407, 483; Указ УП-5099.\n\nПодробный разбор и гайд «Найм и миграция в Узбекистане» — на advizenco.com. Поможем посчитать ваш фонд оплаты труда:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  },
+  "origin": "2026-11-employee-cost"
+}

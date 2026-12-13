@@ -94,9 +94,10 @@ b { color: #f5f5f7; font-weight: 700; }
 .plist div::before { content: ""; display: inline-block; width: 26px; height: 4px; background: #940e27; vertical-align: middle; margin-right: 18px; }
 .pcontacts { margin-top: 34px; font-size: 34px; line-height: 1.32; font-weight: 700; color: #940e27; }
 .pfoot { position: absolute; left: 88px; right: 88px; bottom: ${STORY ? 250 : 64}px; display: flex; justify-content: space-between; align-items: center; gap: 30px; }
-.pmark { display: flex; align-items: center; gap: 14px; font-weight: 800; font-size: 26px; letter-spacing: 0.22em; color: #1d1d1f; padding: 14px 22px; border-radius: 999px; background: rgba(255,255,255,.82); }
+.photo .bshade { position: absolute; left: 0; right: 0; bottom: 0; height: ${STORY ? 0 : 230}px; background: linear-gradient(0deg, rgba(244,242,238,.78) 0%, rgba(244,242,238,.45) 50%, rgba(244,242,238,0) 100%); }
+.pmark { display: flex; align-items: center; gap: 14px; font-weight: 800; font-size: 26px; letter-spacing: 0.22em; color: #1d1d1f; flex: none; }
 .pmark img { width: 40px; height: 40px; object-fit: contain; }
-.pfoot span { font-size: 21px; font-weight: 600; color: #3a3a3d; padding: 10px 18px; border-radius: 999px; background: rgba(255,255,255,.82); }
+.pfoot span { font-size: 19px; font-weight: 500; line-height: 1.35; color: #55555a; text-align: right; max-width: 600px; }
 ${STORY ? `.ph { font-size: 112px; } .psub { font-size: 46px; } .plist { font-size: 44px; } .pkicker { font-size: 32px; } .pcontacts { font-size: 46px; } .pmark { font-size: 30px; } .pfoot span { font-size: 26px; } .pfoot { display: none; }` : ""}
 `;
 
@@ -117,7 +118,7 @@ function photoHTML(sl, i, total) {
   return `<section class="s photo">${lower}
 <div class="shade"></div>
 <div class="body ptext">${sl.kicker ? `<div class="pkicker">${esc(sl.kicker)}</div>` : ""}<h2 class="ph">${rich(sl.title)}</h2>${sl.text ? `<p class="psub">${rich(sl.text)}</p>` : ""}${sl.items ? `<div class="plist">${sl.items.map((x) => `<div>${rich(x)}</div>`).join("")}</div>` : ""}${contacts}</div>
-<div class="pfoot"><div class="pmark"><img src="${logo}" alt="">ADVIZEN</div><span>${esc(sl.source ?? post.source ?? "")}${last ? "" : ""}</span></div></section>`;
+<div class="bshade"></div><div class="pfoot"><div class="pmark"><img src="${logo}" alt="">ADVIZEN</div><span>${esc(sl.source ?? post.source ?? "")}${last ? "" : ""}</span></div></section>`;
 }
 
 // A story that shows a document cover (a guide) on light stone, with an empty band under it

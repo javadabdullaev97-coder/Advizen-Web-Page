@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "НК, ст. 81, 339, 393, 417, 431, 447, 470; Положение о сроках финотчётности (рег. 3567); Закон об аудиторской деятельности ЗРУ-677, ст. 35",
+  "slides": [
+    {
+      "kicker": "Отчётность 2027",
+      "title": "Годовая отчётность **за 2026**",
+      "text": "Что сдать компаниям и физлицам в начале 2027 года",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain white desk calendar with blank pages standing on a pale oak desk, a pen beside it and one translucent deep burgundy-red glass hourglass next to the calendar. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Земля и имущество**",
+      "text": "Расчёт земельного налога на 2027 год и справка по налогу на имущество для авансовых платежей. Их сдают первыми",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A small translucent deep burgundy-red glass model of a land plot with a tiny house on it, resting on a pale limestone surface beside a folded blank site plan. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Налог с оборота**",
+      "text": "Годовой расчёт по налогу с оборота за 2026 год. Налог платят в тот же срок",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak table: a simple white calculator with blank keys, a neat stack of blank receipts and one translucent deep burgundy-red glass coin-shaped paperweight. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Финотчётность **и прибыль**",
+      "text": "Годовая финотчётность по национальным стандартам. Расчёты по налогу на прибыль, налогу на имущество и налогу за пользование водой",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: three neat stacks of blank white report folders on a pale stone surface and one translucent deep burgundy-red glass cube on top of the middle stack. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Физлица**",
+      "text": "Декларация о доходах за 2026 год: у кого был доход без удержания налога, и у иностранцев, которые стали налоговыми резидентами",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright home desk by a window: a closed laptop, a ceramic cup and one translucent deep burgundy-red glass envelope-shaped object lying on a blank white form. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**МСФО и аудит**",
+      "text": "Компании, которые обязаны вести учёт по МСФО, сдают отдельную отчётность. Если аудит обязателен, копию аудиторского заключения направляют в налоговую",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass magnifying glass resting on a bound blank document with a ribbon bookmark on a pale oak desk. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Проверьте **кабинет**",
+      "text": "Расчёты по имуществу, земле и налогу с оборота налоговая формирует сама. Расхождения исправляйте сразу. Статистические формы и их сроки смотрите на hisobot.stat.uz",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A pale oak desk with a blank white clipboard holding blank sheets and one translucent deep burgundy-red glass bar-chart sculpture of three columns standing next to it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Сдадим отчётность **вовремя**",
+      "text": "Подготовим годовую отчётность за 2026 год и сверим расчёты в кабинете",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a clear winter morning: a pale oak desk by a large window with a soft city view, a closed laptop, a neat stack of blank folders and one translucent deep burgundy-red glass check-mark-shaped sculpture. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Годовая отчётность за 2026 год: что сдать в начале 2027 года.\n\n— расчёт земельного налога и справка по налогу на имущество для авансов;\n— годовой расчёт по налогу с оборота;\n— финотчётность по национальным стандартам, расчёты по налогу на прибыль, имуществу и воде;\n— декларация о доходах физлиц;\n— отчётность по МСФО, если она обязательна;\n— копия аудиторского заключения, если аудит обязателен.\n\nЧасть расчётов налоговая формирует в кабинете сама. Проверьте их: если не исправить расхождения вовремя, отчёт считается принятым в таком виде.\n\nСдадим отчётность вовремя.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#отчётность #бухучёт #налоги #Узбекистан #Ташкент",
+    "fb": "Годовая отчётность за 2026 год: что сдать компаниям и физлицам в начале 2027 года.\n\nЗемля и имущество. Расчёт земельного налога на 2027 год по несельскохозяйственным землям и справка о сумме налога на имущество, по которой считают авансовые платежи (НК, ст. 417, 431).\n\nНалог с оборота. Годовой расчёт за 2026 год, налог платят в тот же срок (НК, ст. 470).\n\nФинотчётность и прибыль. Годовая финансовая отчётность по национальным стандартам, годовые расчёты по налогу на прибыль (НК, ст. 339), налогу на имущество юрлиц (ст. 417) и налогу за пользование водными ресурсами (ст. 447).\n\nФизлица. Декларацию о совокупном годовом доходе подают те, кто получил доход без удержания налога (например, из-за рубежа или от продажи имущества), а также иностранцы — налоговые резиденты Узбекистана (НК, ст. 393).\n\nМСФО и аудит. Компании, обязанные вести учёт по МСФО, сдают отдельную годовую отчётность. Если аудит обязателен, копию аудиторского заключения направляют в налоговую (Закон об аудиторской деятельности, ст. 35).\n\nСтатистика. У каждой формы свой срок. Список форм для компании смотрите в кабинете hisobot.stat.uz.\n\nВажно: часть расчётов (имущество, земля, налог с оборота и другие) налоговая формирует в кабинете сама. Если данные расходятся с вашими, исправьте их сразу. Иначе отчёт считается принятым в том виде, в каком его сформировала налоговая (НК, ст. 81).\n\nПодготовим годовую финансовую и налоговую отчётность за 2026 год и проверим расчёты в кабинете.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

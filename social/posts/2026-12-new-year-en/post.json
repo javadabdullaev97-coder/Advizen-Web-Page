@@ -1,0 +1,15 @@
+{
+  "status": "draft",
+  "lang": "en",
+  "source": "advizenco.com",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/2c.jpg",
+      "pos": "50% 50%",
+      "kicker": null,
+      "title": "Happy New Year **2027**",
+      "text": "Thank you for being with us in 2026.\nWishing you calm reporting and bold plans"
+    }
+  ]
+}

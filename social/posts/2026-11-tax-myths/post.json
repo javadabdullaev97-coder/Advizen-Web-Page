@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс РУз; Указ УП-100",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 60%",
+      "kicker": "Налоги",
+      "title": "5 мифов, которые **стоят денег**",
+      "text": "Что бизнес в Узбекистане часто думает о налогах и что на самом деле говорит Налоговый кодекс",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A single translucent deep burgundy-red glass speech bubble with a fine crack running through it, standing on a pale warm travertine surface, seen from a low three-quarter angle. Natural soft daylight from the side casts a gentle, crisp shadow; warm, clear and bright, not washed out. The upper 40% of the frame is calm empty space: a smooth off-white plaster wall. Subject sits in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 60%",
+      "title": "Миф: **любой расход** уменьшает налог",
+      "text": "Вычитается только расход, который экономически обоснован и подтверждён документами. Споры чаще о бумагах, чем о ставке",
+      "prompt": "Photorealistic 3D render, vertical 4:5, top-down view. A translucent deep burgundy-red glass coin rests on a neat stack of blank white paper sheets on a pale limestone surface, as if the expense is held down by its documents. Natural soft daylight from a window, soft long shadows, warm light stone tones, bright and clean. The upper 40% of the frame is calm, empty pale stone with a gentle light falloff. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 60%",
+      "title": "Миф: порог — **1 млрд сумов**",
+      "text": "С 1 июня 2026 года налог с оборота доступен при годовом доходе до 12 000 БРВ (Указ УП-100)",
+      "prompt": "Photorealistic 3D render, vertical 4:5, eye-level side view. A slim translucent deep burgundy-red glass bar rests high across two tall pale stone blocks, like a raised high-jump bar, on a warm travertine floor. Natural soft daylight, gentle shadows, warm off-white and light stone palette, bright and airy. The upper 40% of the frame is calm empty space: a soft plain wall with faint window light. The bar and blocks sit in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 60%",
+      "title": "Миф: НДС **зачтут всегда**",
+      "text": "Только по электронному счёту-фактуре из госсистемы. С 2026 года по рискованному счёту — лишь после его уплаты",
+      "prompt": "Photorealistic 3D render, vertical 4:5, seen from above at a 45-degree angle. A translucent deep burgundy-red glass funnel stands on a pale warm stone surface; a few blank white paper slips lie around it and one slip passes through its neck, suggesting a strict filter. Natural soft daylight, soft shadows, light stone and white tones, clear and warm. The upper 40% of the frame is calm, empty stone fading into soft light. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 60%",
+      "title": "Миф: импорт услуг **без НДС**",
+      "text": "Узбекская компания платит НДС как налоговый агент и затем может его зачесть. Место услуги — по покупателю",
+      "prompt": "Photorealistic 3D render, vertical 4:5, very low camera angle close to the surface. A translucent deep burgundy-red glass paper airplane has just landed on a pale warm limestone surface, its long soft shadow stretching forward, as if a service arrived from abroad. Natural soft morning daylight, warm and bright, not washed out, light stone palette. The upper 40% of the frame is calm empty space: a blurred off-white wall with gentle window glow. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%",
+      "title": "Миф: ставка соглашения **применится сама**",
+      "text": "Нужен сертификат резидентства до выплаты, а получатель — фактический владелец дохода. Иначе 10% или 20% у источника",
+      "prompt": "Photorealistic 3D render, vertical 4:5, close-up three-quarter view. A translucent deep burgundy-red glass seal stamp with a smooth blank face stands upright on a single blank sheet of thick white paper, on a pale travertine surface, as if a certificate must be stamped before anything moves. Natural soft daylight, gentle shadow, warm light stone tones, crisp and bright. The upper 40% of the frame is calm, softly blurred pale wall. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 60%",
+      "title": "Проверим **ваши налоги**",
+      "text": "Посмотрим вычеты, НДС и выплаты нерезидентам раньше налоговой.",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5, wide view. A pale oak desk by a big window in a light stone-and-white office: neat blank folders, a ceramic cup, a small green plant, and a smooth intact translucent deep burgundy-red glass speech bubble standing on the desk as the single accent. Natural soft daylight, warm and clear, not gloomy. The upper 40% of the frame is calm empty space: bright soft window light and a plain wall. Desk scene in the lower half. No text, no logos. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Большинство споров с налоговой касается не ставки, а документов. Пять мифов, которые обходятся бизнесу дороже всего.\n\nГлавное:\n— расход уменьшает налог, только если он обоснован и подтверждён документами;\n— налог с оборота с 1 июня 2026 года доступен при доходе до 12 000 БРВ, а не до 1 млрд сумов;\n— входящий НДС зачитывается только по электронному счёту-фактуре;\n— за иностранную услугу НДС платит узбекская компания как налоговый агент;\n— для ставки по соглашению нужен сертификат резидентства до выплаты.\n\nОснование: Налоговый кодекс РУз, Указ УП-100.\n\nПолный налоговый гид — на сайте. Поможем проверить, где вы переплачиваете:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#налоги #Узбекистан #НДС #налогсоборота #бизнес #Ташкент",
+    "fb": "Большинство споров с налоговой в Узбекистане касается не ставки, а документов. Вот пять мифов, которые обходятся бизнесу дороже всего.\n\n1. «Любой расход уменьшает налог». Нет. Налог на прибыль считают с дохода за вычетом расходов, но вычитается только расход, который экономически обоснован и подтверждён документами. Вычет стоит столько, сколько бумаги за ним.\n\n2. «Налог с оборота — только до 1 млрд сумов». Это старое правило. С 1 июня 2026 года налог с оборота можно применять, пока годовой доход ниже 12 000 базовых расчётных величин (Указ УП-100). Он заменяет налог на прибыль и НДС, общая ставка 4%. Социальный налог и налоги на имущество, землю и воду сохраняются. Импортёрам, производителям подакцизных товаров, горнодобывающим компаниям и ряду других режим недоступен.\n\n3. «Входящий НДС зачтут всегда». Его принимают к зачёту только по электронному счёту-фактуре из государственной системы. С 2026 года каждый счёт-фактура получает оценку риска, и НДС по рискованному счёту засчитывается только после его уплаты.\n\n4. «Услуги из-за рубежа не облагаются НДС». Облагаются. Как правило, услуга считается оказанной по месту покупателя, поэтому узбекская компания платит НДС как налоговый агент и затем может его зачесть. Управленческие, технические и консультационные услуги из-за рубежа также дают доход из Узбекистана, с которого удерживают налог у источника (ст. 351 НК).\n\n5. «Ставка по соглашению применится сама». В Узбекистане действуют 55 соглашений об избежании двойного налогообложения, но для льготной ставки нужен сертификат резидентства, полученный до выплаты, а получатель должен быть фактическим владельцем дохода. Иначе — 10% с дивидендов и процентов и 20% с прочих доходов, включая услуги.\n\nОснование: Налоговый кодекс РУз, Указ УП-100.\n\nПолный налоговый гид по Узбекистану — на advizenco.com. Поможем проверить вычеты, НДС и выплаты нерезидентам:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

@@ -1,0 +1,434 @@
+<!doctype html>
+<!-- Employer of Record in Uzbekistan 2026 (EN). Service guide built from the owner's draft «EOR Guide Uzbekistan 2026»
+     (Claude Design, 6 pages) in the format of docs/hiring-guide. Unlike the other guides it carries our fee:
+     it is a service guide sent to prospects.
+     Build: NODE_PATH=$(npm root -g) node scripts/build-pdf.mjs docs/eor-guide/en.html <output.pdf> --theme guide
+     Copy rules: no em dashes, no semicolons, en dashes only in ranges.
+     Facts checked 24.11.2026: payroll maths (gross-up from net, 7.5% / 12% income tax, 12% social tax on gross),
+     work permit costs (ZRU-642 Art. 111: 1 BCV application + 1 / 2 / 30 BCV fee, BCV = UZS 440,000 from 01.09.2026),
+     categories ($30k / $60k, top-1000 university, 5 years), IT Park rates until 01.01.2028 and Art. 483 to 2040,
+     VAT place of supply (Tax Code Art. 241).
+     Owner, 24.11.2026: Advizen is not an IT Park resident. The IT route runs through the group's IT company,
+     which is a resident. Photos in img/: eor-cover, eor-cost, eor-foreign, eor-team (Gemini). -->
+<html lang="en" data-theme="guide">
+<head>
+<meta charset="utf-8">
+<title>Employer of Record in Uzbekistan 2026 · Advizen</title>
+<link rel="stylesheet" href="../company-profile/fonts.css">
+<link rel="stylesheet" href="../brochure.css">
+<style>
+  .why.three { grid-template-columns: repeat(3, 1fr); gap: 0 8mm; margin-top: 7mm; }
+  .why.three li { grid-template-columns: 1fr; padding: 4.6mm 0 0; }
+  .why.three li .n { padding: 0 0 1.6mm; }
+  .why.three li p { margin-top: 1.4mm; }
+  .why.four { grid-template-columns: repeat(4, 1fr); gap: 0 6mm; margin-top: 6mm; }
+  .why.four li { grid-template-columns: 1fr; padding: 4mm 0 0; }
+  .why.four li .n { padding: 0 0 1.4mm; }
+  .why.three li, .why.four li { align-content: start; }
+  .why.four li p { margin-top: 1.2mm; font-size: 8.6pt; }
+  .road.tight li { padding: 2.4mm 0; }
+  .road.tight li span { margin-top: .6mm; }
+  .lists .facts { margin-top: 2mm; }
+  .lists .facts li { padding: 1.5mm 0 1.5mm 5mm; font-size: 8.8pt; }
+  .lists .facts li::before { top: 2.9mm; }
+  .figs.top { margin-top: 7mm; padding-top: 5mm; }
+  .figs.end { margin-top: auto; }
+  .box.end { margin-top: auto; }
+  .box ul.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; }
+  .box ul.two li:nth-child(2) { border-top: 0; }
+  .nw { white-space: nowrap; }
+  .tnote { margin-top: 3mm; font-size: 8.2pt; color: var(--muted); line-height: 1.4; }
+  .facts.snug li { padding: 2.1mm 0 2.1mm 5mm; }
+  .facts.snug li::before { top: 3.5mm; }
+  .facts.tight li { padding: 1.5mm 0 1.5mm 5mm; }
+  .facts.tight li::before { top: 2.9mm; }
+  .facts.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 9mm; }
+
+  /* parties: three roles joined by a line */
+  .parties { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 6mm; margin-top: 8mm; position: relative; }
+  .parties::before { content: ""; position: absolute; left: 8mm; right: 8mm; top: 4mm; border-top: 1px dashed var(--muted); }
+  .party .dot { position: relative; width: 8mm; height: 8mm; border-radius: 50%; background: var(--paper); border: 1.6px solid var(--ink); }
+  .party.us .dot { background: var(--accent); border-color: var(--accent); }
+  .party h3 { margin-top: 3.4mm; }
+  .party.us h3 { color: var(--accent); }
+  .party p { margin-top: 1.4mm; color: var(--ink-2); font-size: 9pt; line-height: 1.42; }
+
+  /* comparison of models */
+  .compare.models { table-layout: fixed; margin-top: 6mm; }
+  .compare.models th:first-child, .compare.models td:first-child { width: 30mm; }
+  .compare.models td { padding: 2.2mm 3mm 2.2mm 0; font-size: 8.6pt; line-height: 1.36; }
+  .compare.models td:first-child { font-size: 7.6pt; }
+  .compare.models th.hl, .compare.models td.hl { color: var(--ink); }
+  .compare.models td.hl { font-weight: 600; }
+
+  /* fee */
+  .price { display: grid; grid-template-columns: 64mm 1fr; gap: 0 10mm; margin-top: 7mm; align-items: end; padding-bottom: 6mm; border-bottom: 1px solid var(--line); }
+  .price .big { font-family: var(--display); font-weight: var(--h-weight); font-size: 64pt; line-height: .9; letter-spacing: -0.04em; color: var(--accent); }
+  .price .big small { display: block; font-family: var(--text); font-size: 9pt; letter-spacing: 0; font-weight: 500; color: var(--muted); margin-top: 3mm; line-height: 1.35; }
+  .price dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 6mm; }
+  .price dt { font-size: 8pt; color: var(--muted); }
+  .price dd { font-family: var(--display); font-weight: var(--h-weight); font-size: 22pt; letter-spacing: -0.02em; margin-top: 1.4mm; }
+
+  /* routes 2 x 2 */
+  .routes { display: grid; grid-template-columns: 24mm 1fr 1fr; gap: 3mm 5mm; margin-top: 6mm; }
+  .routes .ch { font-size: 8pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); align-self: end; }
+  .routes .rh { font-size: 8pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); padding-top: 3mm; border-top: 1px solid var(--line); line-height: 1.35; }
+  .route { border: 1px solid var(--line); border-radius: 2.4mm; padding: 3.6mm 4.4mm 2.6mm; }
+  .route.it { border-color: var(--accent); }
+  .route h3 { font-size: 11pt; display: flex; gap: 2.6mm; align-items: baseline; }
+  .route h3 i { font-style: normal; font-size: 8pt; font-weight: 700; color: #fff; background: var(--ink); border-radius: 1mm; padding: .5mm 1.6mm; }
+  .route.it h3 i { background: var(--accent); }
+  .route table { width: 100%; border-collapse: collapse; margin-top: 2mm; font-size: 8.4pt; }
+  .route td { padding: 1.3mm 0; border-top: 1px solid var(--line); color: var(--ink-2); }
+  .route td + td { text-align: right; color: var(--ink); font-weight: 600; }
+
+  /* cost bars */
+  .bars { margin-top: 4mm; }
+  .bar { display: grid; grid-template-columns: 34mm 1fr 20mm; gap: 4mm; align-items: center; margin-top: 3.4mm; }
+  .bar .lb { font-size: 9pt; font-weight: 600; }
+  .bar .lb small { display: block; font-weight: 500; color: var(--muted); font-size: 7.8pt; margin-top: .4mm; }
+  .bar .tot { font-family: var(--display); font-weight: var(--h-weight); font-size: 15pt; text-align: right; }
+  .track { display: flex; height: 11mm; border-radius: 1.4mm; overflow: hidden; }
+  .seg { display: flex; align-items: center; justify-content: center; color: #fff; font-size: 7.6pt; font-weight: 600; white-space: nowrap; overflow: hidden; }
+  .seg.net { background: #2a2a2d; }
+  .seg.pit { background: #8d8a83; }
+  .seg.soc { background: #c9a86b; color: #2a2a2d; }
+  .seg.fe { background: var(--accent); }
+  .legend { display: flex; gap: 6mm; margin-top: 4mm; font-size: 8pt; color: var(--muted); }
+  .legend span::before { content: ""; display: inline-block; width: 2.6mm; height: 2.6mm; border-radius: .6mm; margin-right: 1.6mm; vertical-align: -.3mm; background: var(--c); }
+  .save { display: flex; gap: 5mm; align-items: baseline; margin-top: 3.5mm; padding-top: 3mm; border-top: 1px solid var(--line); }
+  .save b { font-family: var(--display); font-weight: var(--h-weight); font-size: 26pt; color: var(--accent); letter-spacing: -0.03em; }
+  .save span { color: var(--ink-2); }
+  .compare.cost { margin-top: 3mm; font-size: 8.8pt; }
+  .box.tight { padding: 5mm 7mm; }
+  .box.tight li { padding: 1.6mm 0 1.6mm 5mm; }
+  .box.tight li::before { top: 3.2mm; }
+  .compare.cost td, .compare.cost th { text-align: right; padding: 1.8mm 0 1.8mm 3mm; }
+  .compare.cost td:first-child, .compare.cost th:first-child { text-align: left; width: auto; font-size: 8.8pt; letter-spacing: 0; font-weight: 600; color: var(--ink); padding-left: 0; }
+  .compare.cost tr.it td:nth-child(2) { color: var(--accent); font-weight: 600; }
+  .compare.cost td:last-child, .compare.cost td:nth-last-child(2) { color: var(--ink); font-weight: 600; }
+
+  /* permit tiers */
+  .tiers { margin-top: 3mm; }
+  .tier { display: grid; grid-template-columns: 19mm 1fr; gap: 3mm; padding: 2.4mm 0; border-top: 1px solid var(--line); }
+  .tier b { font-family: var(--display); font-weight: var(--h-weight); font-size: 15pt; color: var(--accent); letter-spacing: -0.02em; }
+  .tier strong { font-size: 9.2pt; font-weight: 600; display: block; }
+  .tier span { display: block; font-size: 8.2pt; color: var(--ink-2); margin-top: .5mm; line-height: 1.35; }
+
+  /* checklists */
+  .lists { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 7mm; margin-top: 4mm; }
+  .lists h3 { font-size: 9pt; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+  .lists h3.acc { color: var(--accent); }
+
+  /* FAQ */
+  .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 0 9mm; margin-top: 5mm; }
+  .faq div { padding: 3.2mm 0; border-top: 1px solid var(--line); }
+  .faq h3 { font-size: 10.2pt; }
+  .faq p { margin-top: 1.3mm; color: var(--ink-2); font-size: 8.8pt; line-height: 1.42; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Cover -->
+<section class="page cover on-photo">
+  <div class="photo" style="background-image:url('img/eor-cover.jpg');background-position:50% 40%"></div>
+  <div class="inner">
+    <div class="wordmark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</div>
+    <div>
+      <p class="eyebrow">Service guide for foreign companies</p>
+      <h1 style="margin-top:4mm">Employer of Record in Uzbekistan</h1>
+      <p class="sub">Hire people in Uzbekistan without opening a company</p>
+      <p class="year">2026</p>
+    </div>
+  </div>
+  <footer class="foot"><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span>Edition of November 2026</span></footer>
+</section>
+
+<!-- 2 · How it works -->
+<section class="page">
+  <div class="inner">
+    <p class="eyebrow">How it works</p>
+    <h2>Your team, our contract</h2>
+    <p class="lede">We become the legal employer of your team member in Uzbekistan. You choose the person and direct the work. We handle the contract, payroll, taxes and compliance.</p>
+    <div class="parties">
+      <div class="party"><div class="dot"></div><h3>Your company</h3><p>Selects the person, sets the salary and duties, manages the daily work</p></div>
+      <div class="party us"><div class="dot"></div><h3>Advizen, the employer</h3><p>Signs the local contract, runs payroll, pays the taxes and keeps the hire compliant</p></div>
+      <div class="party"><div class="dot"></div><h3>Your employee</h3><p>Works for you full time, with a registered contract and social protection in Uzbekistan</p></div>
+    </div>
+    <ul class="why four" style="margin-top:10mm">
+      <li><span class="n">01</span><div><h3>Send the brief</h3><p>Role, salary, start date and citizenship</p></div></li>
+      <li><span class="n">02</span><div><h3>Get a quote</h3><p>The full monthly cost within one business day</p></div></li>
+      <li><span class="n">03</span><div><h3>Sign and onboard</h3><p>Services agreement, employment contract, registration</p></div></li>
+      <li><span class="n">04</span><div><h3>Monthly cycle</h3><p>One invoice, payroll, tax returns and a cost report</p></div></li>
+    </ul>
+    <div class="figs end">
+      <div class="fig"><b>$249</b><span>Per employee per month, whatever the salary</span></div>
+      <div class="fig"><b>$0</b><span>Setup fee. Deposit is one month's gross salary</span></div>
+      <div class="fig"><b>1–2 wk</b><span>To onboard a local hire. Foreign hires 2–6 weeks</span></div>
+      <div class="fig"><b>1 day</b><span>For a full quote once we have the brief</span></div>
+    </div>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">2</span></footer>
+</section>
+
+<!-- 3 · EOR, own company or contractor -->
+<section class="page">
+  <div class="inner">
+    <p class="eyebrow">Choosing the model</p>
+    <h2>EOR, your own company or a contractor</h2>
+    <p class="lede">Most companies start with EOR and open their own company once the team grows.</p>
+    <table class="compare models">
+      <tr><th></th><th class="hl">Advizen EOR</th><th>Your own Uzbek company</th><th>Contractor</th></tr>
+      <tr><td>Time to the first hire</td><td class="hl">1–2 weeks</td><td>Usually 2–6 weeks for a foreign founder, mostly for documents and the bank</td><td>A few days</td></tr>
+      <tr><td>Upfront work</td><td class="hl">None. One services agreement</td><td>Registration, charter capital, legal address, a director and a bank account</td><td>A civil-law contract</td></tr>
+      <tr><td>Every month</td><td class="hl">One invoice and a cost report</td><td>Payroll, tax returns, accounting and statutory reporting</td><td>Invoices and payments abroad</td></tr>
+      <tr><td>Who employs the person</td><td class="hl">Advizen, under the Labour Code</td><td>Your company, under the Labour Code</td><td>Nobody. No leave, sick pay or labour protection</td></tr>
+      <tr><td>Main limit</td><td>The employee's work must not create a taxable presence for your company</td><td>Full employer duties and annual compliance from day one</td><td>Reclassification as employment if the contract in fact governs work</td></tr>
+      <tr><td>Best for</td><td class="hl">First hires, testing the market, small teams</td><td>A large lasting team and sales in Uzbekistan</td><td>Genuine one-off work</td></tr>
+    </table>
+    <div class="box end">
+      <p class="eyebrow">When you outgrow EOR</p>
+      <p>When the team grows or you start selling in Uzbekistan, we set up your company and move your people to it without a break in their service or pay.</p>
+    </div>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">3</span></footer>
+</section>
+
+<!-- 4 · Our fee -->
+<section class="page">
+  <div class="inner">
+    <p class="eyebrow">Our fee</p>
+    <h2>One flat monthly fee</h2>
+    <div class="price">
+      <div class="big">$249<small>Per employee per month, whatever the salary level</small></div>
+      <dl><div><dt>Setup fee</dt><dd>$0</dd></div><div><dt>Deposit, gross salary</dt><dd>1 month</dd></div><div><dt>Minimum term</dt><dd>None</dd></div></dl>
+    </div>
+    <div class="cols" style="margin-top:5mm">
+      <div>
+        <h3>Included in the fee</h3>
+        <ul class="facts snug tight">
+          <li>Local employment contract under the Labour Code, registered in the national labour system</li>
+          <li>Registration with the tax and pension authorities</li>
+          <li>Monthly payroll in soums and payslips</li>
+          <li>Income tax and social tax withholding and returns</li>
+          <li>Leave, sick leave and HR records</li>
+          <li>Changes to salary, role and contract</li>
+          <li>Termination in line with the Labour Code</li>
+          <li>One dedicated contact for you and the employee</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Payment terms</h3>
+        <ul class="facts snug">
+          <li><b>One invoice in advance</b> each month: salary, taxes and our fee, with a cost report</li>
+          <li><b>Deposit</b> of one month's gross salary before the start</li>
+          <li><b>Payroll after payment.</b> Salary and taxes are paid once your payment arrives</li>
+          <li><b>Cancel any time.</b> Monthly billing, no lock-in</li>
+          <li><b>No Uzbek VAT</b> on our invoice when your company has no presence in Uzbekistan (Tax Code, Art. 241)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box end">
+      <p class="eyebrow">Passed through at cost, with no mark-up</p>
+      <p>Salary and employer taxes, severance where the law requires it, government fees and duties, consular and registration fees, translation, notarisation and apostille, medical certificates, travel and housing, health insurance and other benefits. Indicative amounts for foreign hires are on page 7.</p>
+    </div>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">4</span></footer>
+</section>
+
+<!-- 5 · Routes -->
+<section class="page">
+  <div class="inner">
+    <p class="eyebrow">Choose your route</p>
+    <h2>Two questions decide the route</h2>
+    <p class="lede">Is the employee an Uzbek citizen? Is the role IT-related? Send us the job description and we confirm the route.</p>
+    <div class="routes">
+      <div></div><div class="ch">IT or IT-enabled role</div><div class="ch">Any other role</div>
+      <div class="rh">Uzbek citizen or residence permit</div>
+      <div class="route it"><h3><i>A</i>IT route</h3><table>
+        <tr><td>Income tax, employee</td><td>7.5%</td></tr><tr><td>Social tax, employer</td><td>0%</td></tr>
+        <tr><td>Work permit and visa</td><td>Not needed</td></tr><tr><td>Time to start</td><td>1–2 weeks</td></tr></table></div>
+      <div class="route"><h3><i>B</i>Standard EOR</h3><table>
+        <tr><td>Income tax, employee</td><td>12%</td></tr><tr><td>Social tax, employer</td><td>12%</td></tr>
+        <tr><td>Work permit and visa</td><td>Not needed</td></tr><tr><td>Time to start</td><td>1–2 weeks</td></tr></table></div>
+      <div class="rh">Foreign national</div>
+      <div class="route it"><h3><i>C</i>IT route</h3><table>
+        <tr><td>Income tax, employee</td><td>7.5%</td></tr><tr><td>Social tax, employer</td><td>0%</td></tr>
+        <tr><td>Work permit</td><td>Not needed</td></tr><tr><td>Visa</td><td>IT visa, up to 3 years</td></tr><tr><td>Time to start</td><td>2–4 weeks</td></tr></table></div>
+      <div class="route"><h3><i>D</i>Standard EOR</h3><table>
+        <tr><td>Income tax, employee</td><td>12%</td></tr><tr><td>Social tax, employer</td><td>12%</td></tr>
+        <tr><td>Work permit</td><td>Required</td></tr><tr><td>Visa</td><td>Work visa</td></tr><tr><td>Time to start</td><td>4–6 weeks</td></tr></table></div>
+    </div>
+    <div class="cols" style="margin-top:5mm">
+      <div>
+        <h3>What counts as IT</h3>
+        <p style="margin-top:2mm;color:var(--ink-2);font-size:9pt;line-height:1.45">Software development and support, IT consulting and administration, data and cloud, cybersecurity, web, graphic and UI/UX design, 3D and motion, software-based back office for foreign companies, online information services and IT training.</p>
+      </div>
+      <div>
+        <h3>How the IT route works</h3>
+        <p style="margin-top:2mm;color:var(--ink-2);font-size:9pt;line-height:1.45">The employee joins our group's IT company, a resident of IT Park, which provides IT services to you. IT Park rates apply until 1 January 2028. From 2028 to 2040 the benefits continue for residents whose exports exceed 50% of income (Tax Code, Art. 483).</p>
+      </div>
+    </div>
+    <p class="tnote">Income tax is 12% for residents and non-residents alike. Salaries are paid in soums. Rates as of November 2026.</p>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">5</span></footer>
+</section>
+
+<!-- 6 · Total cost -->
+<section class="page">
+  <div class="inner">
+    <p class="eyebrow">What a hire costs</p>
+    <h2>Your full monthly cost</h2>
+    <p class="lede">Example: the employee receives USD 1,500 net a month. Taxes are set by law and passed through at cost. Our part is the fee only.</p>
+    <div class="bars">
+      <div class="bar"><div class="lb">IT route<small>7.5% income tax</small></div>
+        <div class="track" style="width:86.66%"><div class="seg net" style="flex:1500">Net salary 1,500</div><div class="seg pit" style="flex:122">122</div><div class="seg fe" style="flex:249">Fee 249</div></div>
+        <div class="tot">$1,871</div></div>
+      <div class="bar"><div class="lb">Standard EOR<small>12% and 12%</small></div>
+        <div class="track" style="width:100%"><div class="seg net" style="flex:1500">Net salary 1,500</div><div class="seg pit" style="flex:205">205</div><div class="seg soc" style="flex:205">205</div><div class="seg fe" style="flex:249">Fee 249</div></div>
+        <div class="tot">$2,159</div></div>
+    </div>
+    <div class="legend"><span style="--c:#2a2a2d">Net salary</span><span style="--c:#8d8a83">Income tax</span><span style="--c:#c9a86b">Social tax</span><span style="--c:var(--accent)">Advizen fee</span></div>
+    <div class="save"><b>−$288</b><span>a month on the IT route for the same net salary, or $3,456 a year</span></div>
+    <table class="compare cost">
+      <tr><th>Net salary</th><th>Route</th><th>Income tax</th><th>Social tax</th><th>Our fee</th><th>Total a month</th><th>Total a year</th></tr>
+      <tr class="it"><td>1,000</td><td>IT</td><td>81</td><td>0</td><td>249</td><td>1,330</td><td>15,960</td></tr>
+      <tr><td>1,000</td><td>Standard</td><td>136</td><td>136</td><td>249</td><td>1,521</td><td>18,252</td></tr>
+      <tr class="it"><td>3,000</td><td>IT</td><td>243</td><td>0</td><td>249</td><td>3,492</td><td>41,904</td></tr>
+      <tr><td>3,000</td><td>Standard</td><td>409</td><td>409</td><td>249</td><td>4,067</td><td>48,804</td></tr>
+    </table>
+    <div class="box end tight">
+      <p class="eyebrow">What moves the cost</p>
+      <ul class="two">
+        <li>Our fee stays $249 whatever the salary</li>
+        <li>Bonuses are taxed like salary</li>
+        <li>Amounts in USD, rounded. Gross pay is net grossed up for income tax</li>
+        <li>Benefits and one-time costs for foreign hires are added at cost</li>
+      </ul>
+    </div>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">6</span></footer>
+</section>
+
+<!-- 7 · Foreign hires -->
+<section class="page">
+  <div class="inner">
+    <div class="band"><div class="photo" style="background-image:url('img/eor-foreign.jpg');background-position:50% 50%"></div></div>
+    <p class="eyebrow">Foreign hires</p>
+    <h2>Hiring a foreign national</h2>
+    <p class="lede">One-time government costs per foreign hire run from nothing on the IT route to about $1,150 for a work permit in the general category.</p>
+    <div class="cols" style="margin-top:5mm">
+      <div>
+        <h3>Work permit on the standard route</h3>
+        <div class="tiers">
+          <div class="tier"><b>~$75</b><div><strong>Highly qualified</strong><span>Top 1,000 university, 5 years of experience, salary from $60,000 a year. Up to 3 years</span></div></div>
+          <div class="tier"><b>~$110</b><div><strong>Qualified</strong><span>Higher education, 5 years of experience, salary from $30,000 a year. Up to 3 years</span></div></div>
+          <div class="tier"><b>~$1,150</b><div><strong>Other specialists</strong><span>Below these thresholds. Up to 1 year</span></div></div>
+        </div>
+        <p class="tnote">Not needed on the IT route, for residence permit holders and for staff working from abroad. A decision takes up to 15 working days (Law <span class="nw">ZRU-642</span>, Art. 111).</p>
+      </div>
+      <div>
+        <h3>Visa and stay</h3>
+        <ul class="facts snug">
+          <li><b>Visa-free entry</b> for most CIS citizens, and for 30 days for citizens of the EU, the UK, the US and many others. It allows a stay, not work</li>
+          <li><b>Work visa</b> for the term of the permit, or an <b>IT visa</b> for up to 3 years on the IT route. Consular fees depend on citizenship</li>
+          <li><b>Registration of stay</b> within 3 working days of arrival</li>
+          <li><b>PINFL,</b> the personal number for payroll and banking, after registration</li>
+        </ul>
+      </div>
+    </div>
+    <p class="tnote" style="margin-top:auto">Indicative amounts as of November 2026: the application costs 1 BCV and the permit fee 1, 2 or 30 BCV, at 1 BCV = UZS 440,000 (≈ $37) and USD 1 ≈ UZS 12,000. Government fees change. Exact amounts are confirmed in each quote and passed through at cost.</p>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">7</span></footer>
+</section>
+
+<!-- 8 · Onboarding -->
+<section class="page">
+  <div class="inner">
+    <p class="eyebrow">Onboarding</p>
+    <h2>From brief to first payroll</h2>
+    <ol class="road tight" style="margin-top:5mm">
+      <li><span class="when">Day 1</span><div><b>Brief and quote</b><span>Role, salary, start date and citizenship. We confirm the route and the full monthly cost</span></div></li>
+      <li><span class="when">Week 1</span><div><b>Agreements</b><span>Our services agreement with you and the employment contract with your team member</span></div></li>
+      <li><span class="when">Foreign hires</span><div><b>Permit, visa and registration</b><span>Up to 15 working days for the permit on the standard route, then the visa and registration of stay</span></div></li>
+      <li><span class="when">First day</span><div><b>Contract registered</b><span>In the national labour system, with tax and pension registration</span></div></li>
+      <li><span class="when">Every month</span><div><b>Invoice, payroll, returns</b><span>You pay one invoice, we pay salary and taxes and send the cost report</span></div></li>
+    </ol>
+    <h3 style="margin-top:6mm">What we need to start</h3>
+    <div class="lists">
+      <div><h3 class="acc">From you</h3><ul class="facts snug"><li>Job description and title</li><li>Net or gross salary</li><li>Start date and working hours</li><li>Work location, benefits if any</li></ul></div>
+      <div><h3>From a local employee</h3><ul class="facts snug"><li>Passport or ID card</li><li>PINFL</li><li>Diploma</li><li>Bank card and home address</li></ul></div>
+      <div><h3>From a foreign employee</h3><ul class="facts snug"><li>Passport and visa, if any</li><li>Diploma, legalised and translated</li><li>CV with work history</li><li>Photo and address in Uzbekistan</li></ul></div>
+    </div>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">8</span></footer>
+</section>
+
+<!-- 9 · FAQ -->
+<section class="page">
+  <div class="inner">
+    <p class="eyebrow">Questions we hear</p>
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <div><h3>Who manages the employee?</h3><p>You do. You set the tasks, hours and goals. We hold the contract, run payroll and keep the HR records.</p></div>
+      <div><h3>How long can an assignment last?</h3><p>As long as you need. There is no minimum term, and the assignment continues until you decide to end it.</p></div>
+      <div><h3>Who owns the work results?</h3><p>Your company. The employment contract and our agreement with you assign the intellectual property to you.</p></div>
+      <div><h3>Can I end the arrangement?</h3><p>Monthly, with no lock-in. Ending the employment follows the Labour Code: grounds, notice and severance where the law requires it.</p></div>
+      <div><h3>What about probation and leave?</h3><p>Probation up to 3 months if the contract says so. Annual leave is at least 21 calendar days. The employer pays the first 5 days of sick leave a year, the Social Insurance Fund the rest.</p></div>
+      <div><h3>In which currency is the salary paid?</h3><p>In soums, as the law requires. In practice the contract can state a dollar equivalent, so the employee's pay stays stable.</p></div>
+      <div><h3>Can the employee create a tax presence for us?</h3><p>If the employee negotiates or signs contracts on your behalf, your company may create a permanent establishment. We review the role before the start.</p></div>
+      <div><h3>Can a foreign specialist work from abroad?</h3><p>Yes, on the IT route. No work permit or visa is needed while the person works from abroad. We confirm the tax treatment in the quote.</p></div>
+      <div><h3>Can we take the team over later?</h3><p>Yes. When you open your own company we move your people to it without a break in their work.</p></div>
+      <div><h3>How fast do you answer?</h3><p>A full quote within one business day. Day-to-day questions from you or the employee go to one dedicated contact.</p></div>
+    </div>
+    <div class="band-b"><div class="photo" style="background-image:url('img/eor-cost.jpg');background-position:50% 60%"></div></div>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">9</span></footer>
+</section>
+
+<!-- 10 · Extras -->
+<section class="page">
+  <div class="inner">
+    <p class="eyebrow">Extra services</p>
+    <h2>More when you need it</h2>
+    <p class="lede">Quoted separately, only when you need them.</p>
+    <ul class="why" style="margin-top:5mm">
+      <li><span class="n">01</span><div><h3>Work permits</h3><p>Exemption check, application and renewals.</p></div></li>
+      <li><span class="n">02</span><div><h3>Visas and residence</h3><p>Work and IT visas, residence permits for staff and families.</p></div></li>
+      <li><span class="n">03</span><div><h3>Arrival</h3><p>Registration of stay, PINFL and a bank card.</p></div></li>
+      <li><span class="n">04</span><div><h3>Documents</h3><p>Translation, notarisation and legalisation.</p></div></li>
+      <li><span class="n">05</span><div><h3>Benefits</h3><p>Health insurance and other benefits for your team.</p></div></li>
+      <li><span class="n">06</span><div><h3>Your own company</h3><p>Setup, IT Park residency, payroll, tax and legal advice.</p></div></li>
+    </ul>
+    <div class="band-b"><div class="photo" style="background-image:url('img/eor-team.jpg');background-position:50% 55%"></div></div>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">10</span></footer>
+</section>
+
+<!-- 11 · Contacts -->
+<section class="page contacts-page on-photo">
+  <div class="photo" style="background-image:url('../company-profile/img/khiva.jpg');background-position:50% 50%"></div>
+  <div class="inner">
+    <p class="eyebrow" style="color:rgba(255,255,255,.65)">Contacts</p>
+    <h2>Send us the role</h2>
+    <p class="lede">Get a full quote within one business day.</p>
+    <a class="cta" href="https://www.advizenco.com/contact">Request a quote</a>
+    <div class="clist">
+      <dl>
+        <dt>Website</dt><dd><a href="https://www.advizenco.com">advizenco.com</a></dd>
+        <dt>Email</dt><dd><a href="mailto:info@advizenco.com">info@advizenco.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+998334884888">+998 33 488 48 88</a></dd>
+      </dl>
+      <dl>
+        <dt>Telegram</dt><dd><a href="https://t.me/advizen">t.me/advizen</a></dd>
+        <dt>Location</dt><dd>Tashkent, Uzbekistan</dd>
+      </dl>
+      <div><div class="qr"><img src="../company-profile/qr.svg" alt=""></div><p class="qr-cap">advizenco.com</p></div>
+    </div>
+    <p class="legal">© 2026 Advizen Consulting LLC, Tashkent. This guide is for general information only and is not legal, tax or immigration advice. Rates and fees as of November 2026.</p>
+  </div>
+  <footer class="foot"><span class="mark"><img src="../company-profile/img/logo.png" alt="">ADVIZEN</span><span class="contacts">advizenco.com · info@advizenco.com · +998 33 488 48 88</span><span class="num">11</span></footer>
+</section>
+
+</body>
+</html>

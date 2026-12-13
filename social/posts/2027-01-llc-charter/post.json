@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Закон «Об обществах с ограниченной ответственностью» ЗРУ-1137 от 21.04.2026, ст. 9, 14, 21, 23, 42, 44, 67–71; ГК, ст. 358-1",
+  "slides": [
+    {
+      "kicker": "Закон об ООО",
+      "title": "Новый закон об ООО: **что проверить в уставе**",
+      "text": "Закон ЗРУ-1137 действует с 22 июля 2026 года. Разбираем, что стоит обновить в уставе действующего ООО",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak table: a blank bound document with a fountain pen and one translucent deep burgundy-red glass seal-stamp sculpture beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Срока **нет**",
+      "text": "Закон не требует переписать устав к определённой дате и не обязывает перерегистрироваться. Но нормы старого устава, которые противоречат новому закону, применять рискованно",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: an open blank notebook on a pale limestone surface and one translucent deep burgundy-red glass hourglass lying on its side next to it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Выход** участника",
+      "text": "Участник выходит без согласия остальных. Стоимость доли общество выплачивает в течение года, если устав не задаёт срок короче. Порядок выхода должен быть прописан в уставе",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright minimal hallway with a pale wooden door slightly open to soft daylight and one translucent deep burgundy-red glass door-handle-shaped sculpture on a small pale oak console in front. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Продажа **доли**",
+      "text": "Первыми долю вправе купить другие участники, пропорционально своим долям, затем само общество. На решение даётся месяц, если устав не задаёт другой срок. Нотариус нужен, только если этого требует устав",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a translucent deep burgundy-red glass pie-chart sculpture with one slice slightly pulled out, standing on a blank white document on a pale stone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Контроль **от 50%**",
+      "text": "Кто впервые стал владельцем 50% и более, в течение 15 дней обязан предложить миноритариям выкупить их доли по рыночной стоимости",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life on a pale oak desk: one large translucent deep burgundy-red glass cube beside a few small plain white cubes arranged in a loose row. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Корпоративный **договор**",
+      "text": "Участники вправе заключить его в письменной форме. Общество уведомляют в течение 15 дней, раскрывать содержание договора не нужно",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Two fountain pens crossed on a blank white document on a pale oak table, and one translucent deep burgundy-red glass ribbon-knot sculpture beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Директор**",
+      "text": "Его избирает общее собрание на срок, указанный в уставе. Закон закрепил обязанности директора: не использовать имущество и возможности общества в личных целях и не конкурировать с ним без согласия",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright minimal office: a pale oak desk with a tall empty leather chair behind it and one translucent deep burgundy-red glass chess king standing on the desk. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Обновим **устав**",
+      "text": "Проверим устав и учредительный договор на соответствие новому закону и подготовим изменения к регистрации",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright meeting room on a winter afternoon: a pale oak table by a large window with a soft city view, two closed blank folders, a pen and one translucent deep burgundy-red glass key-shaped sculpture. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "С 22 июля 2026 года действует новый закон об ООО (ЗРУ-1137). Что проверить в уставе?\n\n— срока для обновления устава закон не ставит, но противоречащие закону нормы применять рискованно;\n— выход участника: без согласия остальных, выплата доли в течение года;\n— продажа доли: сначала участники, потом общество, на решение — месяц;\n— кто впервые получил 50% и более, обязан предложить миноритариям выкуп;\n— корпоративный договор: письменно, уведомить общество за 15 дней;\n— директор: срок полномочий — по уставу, фидуциарные обязанности — по закону.\n\nОбновим устав под новый закон.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#ООО #устав #корпоративноеправо #Узбекистан #Ташкент",
+    "fb": "С 22 июля 2026 года в Узбекистане действует новый Закон «Об обществах с ограниченной ответственностью» (ЗРУ-1137 от 21.04.2026). Старый закон 2001 года утратил силу. Что стоит проверить в уставе действующего ООО?\n\n1. Срок. Закон не устанавливает срок, к которому нужно привести устав в соответствие, и не требует перерегистрации. Но положения старого устава, которые противоречат новому закону, применять рискованно. Кроме того, закон перечисляет обязательные сведения устава: порядок и последствия выхода участника, порядок перехода доли, порядок хранения документов и предоставления информации участникам (ст. 14).\n\n2. Выход участника. Участник вправе выйти из общества без согласия остальных, в порядке, установленном законом и учредительными документами (ст. 9). Общество выплачивает действительную стоимость доли в течение года, если устав не предусматривает срок короче (ст. 23).\n\n3. Продажа доли. Другим участникам долю можно продать без согласия, если устав не требует иного. Третьим лицам — если устав этого не запрещает. Преимущественное право покупки есть у участников пропорционально долям, затем у общества. Если им не воспользовались в течение месяца (иной срок может установить устав или соглашение участников), долю можно продать третьему лицу. Сделку оформляют в простой письменной форме, нотариус нужен, только если этого требует устав (ст. 21).\n\n4. Контроль от 50%. Лицо, которое впервые стало владельцем 50% и более, в течение 15 дней обязано предложить миноритарным участникам продать ему доли по рыночной стоимости (ст. 21).\n\n5. Корпоративный договор. Участники вправе его заключить (ст. 9). По Гражданскому кодексу он заключается в письменной форме, а общество уведомляют не позднее 15 дней после заключения, без раскрытия содержания (ГК, ст. 358-1).\n\n6. Директор. Его избирает общее собрание на срок, определённый уставом, директором может быть и не участник (ст. 42). Закон прямо закрепил фидуциарные обязанности: не использовать имущество и бизнес-возможности общества в личных целях, не вести конкурирующую деятельность без согласия органов общества, не разглашать конфиденциальную информацию (ст. 44).\n\nПроверим устав и учредительный договор на соответствие новому закону и подготовим изменения к регистрации.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

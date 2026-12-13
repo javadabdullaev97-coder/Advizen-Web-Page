@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "НК, ст. 30, 110, 224, 378, 381, 393, 397, 398, 399; КоАО, ст. 175",
+  "slides": [
+    {
+      "kicker": "НДФЛ",
+      "title": "Декларация физлица **за 2026**",
+      "text": "Кто подаёт её до 1 апреля 2027 года, как это сделать и что будет за опоздание",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright home desk by a window: a closed laptop, a ceramic cup, a blank white form and one translucent deep burgundy-red glass envelope-shaped object resting on the form. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Кто **подаёт**",
+      "text": "Налоговые резиденты, у которых был доход без удержания налога: из-за рубежа, от аренды, от продажи имущества, от лиц, которые не являются налоговыми агентами",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small translucent deep burgundy-red glass globe on a pale oak desk next to a blank white notebook and a pen. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Продажа **имущества**",
+      "text": "Облагается доход от продажи нежилой недвижимости, долей и ценных бумаг, а также жилья, которым владели меньше 36 месяцев. Продажа другого личного имущества налогом не облагается",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A small translucent deep burgundy-red glass model of a house standing on a blank white document on a pale limestone surface, a set of plain brass keys beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Иностранцы: **всегда**",
+      "text": "Иностранец, который стал налоговым резидентом Узбекистана, подаёт декларацию в любом случае. Резидентом считают того, кто провёл в стране больше 183 дней за 12 месяцев подряд",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a closed plain passport-like booklet with a blank cover on a pale oak desk and one translucent deep burgundy-red glass airplane figurine beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**1 апреля и 1 июня**",
+      "text": "Декларацию подают до 1 апреля 2027 года, налог по ней платят до 1 июня. Ставка 12%. Налог, уплаченный за рубежом, можно зачесть",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a plain white desk calendar with blank pages and one translucent deep burgundy-red glass bookmark on a pale stone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Как **подать**",
+      "text": "Онлайн в персональном кабинете на my.soliq.uz с ЭЦП или лично в налоговой по месту жительства",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A pale oak desk with an open laptop showing a blank white screen and one translucent deep burgundy-red glass USB key lying beside the laptop. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Если **опоздать**",
+      "text": "Штраф за несвоевременную декларацию 1 БРВ (около $36). За неуплату налога штраф 20% от его суммы и пеня за каждый день. Налоговая может и сама начислить налог по своим данным",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: one translucent deep burgundy-red glass alarm clock on a pale limestone surface next to a blank white envelope. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Подадим **декларацию**",
+      "text": "Рассчитаем налог с зарубежных доходов и подадим декларацию онлайн",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a spring morning: a pale oak desk by a large window with a soft city view, a closed laptop, a ceramic cup and one translucent deep burgundy-red glass check-mark-shaped sculpture. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Декларация о доходах за 2026 год: срок — 1 апреля 2027 года.\n\nКто подаёт:\n— налоговые резиденты с доходом без удержания налога: из-за рубежа, от аренды, от продажи имущества;\n— иностранцы — налоговые резиденты Узбекистана, в любом случае.\n\nНалог по декларации платят до 1 июня, ставка 12%. Подать можно онлайн на my.soliq.uz.\n\nЗа опоздание — штраф 1 БРВ (около $36), за неуплату — 20% и пеня.\n\nПодадим декларацию за вас.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#НДФЛ #декларация #налоги #Узбекистан #Ташкент",
+    "fb": "Декларация о совокупном годовом доходе за 2026 год: кто подаёт до 1 апреля 2027 года.\n\nКто подаёт. Налоговые резиденты Узбекистана, у которых в 2026 году был доход, с которого налог не удержал налоговый агент: доход из-за рубежа, имущественный доход (аренда, продажа имущества), доход от лиц, которые не являются налоговыми агентами, авторское вознаграждение (НК, ст. 393). Если весь доход — зарплата и налог с неё удержал работодатель, декларация не нужна. Подать её можно и добровольно (ст. 397).\n\nПродажа имущества. Доход от продажи личного имущества налогом не облагается, кроме продажи нежилых помещений, долей и ценных бумаг (кроме бумаг, проданных на фондовой бирже), а также жилья, которое было в собственности меньше 36 месяцев (ст. 378).\n\nИностранцы. Иностранец — налоговый резидент Узбекистана (или ставший им до 1 апреля) подаёт декларацию независимо от вида дохода (ст. 393). Резидентом считается тот, кто провёл в Узбекистане больше 183 дней за любые 12 месяцев подряд (ст. 30). При окончательном выезде из страны декларацию подают за месяц до выезда (ст. 397).\n\nСроки и ставка. Декларацию подают в налоговую по месту постоянного жительства не позднее 1 апреля 2027 года (ст. 397), налог платят не позднее 1 июня 2027 года (ст. 398). Ставка НДФЛ — 12%, по дивидендам и процентам — 5% (ст. 381). Налог, уплаченный за рубежом, засчитывают на основании декларации (ст. 399).\n\nКак подать. Онлайн в персональном кабинете налогоплательщика на my.soliq.uz с ЭЦП или лично в налоговой инспекции.\n\nОтветственность. Штраф за несвоевременную подачу налоговой отчётности для граждан — 1 БРВ, около $36 (КоАО, ст. 175). За неуплату налога — штраф 20% от неуплаченной суммы (НК, ст. 224) и пеня за каждый день просрочки (ст. 110). Если декларацию не подали, налоговая вправе начислить налог по имеющимся у неё данным (ст. 397).\n\nПроверим, нужна ли вам декларация, рассчитаем налог с зарубежных доходов и подадим декларацию онлайн.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Закон ЗРУ-1137 «Об обществах с ограниченной ответственностью»; Указ УП-214",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%",
+      "kicker": "Открытие компании",
+      "title": "ООО **за 30 минут**",
+      "text": "Как иностранцу открыть компанию в Узбекистане по правилам 2026 года",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern office reception with pale oak counter, white walls and plants. On the counter lies one translucent deep burgundy-red glass key on a simple ring, catching the daylight. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%",
+      "title": "Минимума **капитала нет**",
+      "text": "С 22 июля 2026 года ООО работают по Закону ЗРУ-1137. Участников от 1 до 50, любого гражданства",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: one translucent deep burgundy-red glass piggy bank, empty, on a pale travertine plinth, soft red glow on the stone, plain warm white wall behind. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%",
+      "title": "Директор — **любой**",
+      "text": "Гражданство и резидентство не важны. С 1 июля 2026 года система проверяет директора по базам судебных запретов",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright corner office: a pale oak desk by a tall window, an empty modern chair, a plant. On the desk stands one translucent deep burgundy-red glass name block with a blank face. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%",
+      "title": "Документы — **главное время**",
+      "text": "Апостиль и перевод бумаг учредителя, ПИНФЛ за 2–4 рабочих дня, узбекская ЭЦП только лично",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak table: neat stacks of blank white documents, a fountain pen, and one translucent deep burgundy-red glass wax-seal stamp standing upright. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%",
+      "title": "Одна заявка, **один QR-код**",
+      "text": "Регистрация, ключ ЭЦП, счёт в банке и свидетельство НДС заказывают сразу (УП-214). По закону 30 минут, на практике 2⁠–⁠3 дня",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Close view of hands holding one translucent deep burgundy-red glass smartphone with a blank screen over a pale wood table with a ceramic cup, bright window light behind, shallow depth of field. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%",
+      "title": "Банк — **до трёх недель**",
+      "text": "Счёт открывают за день после подачи. С проверками учредителей и бенефициаров — одна–три недели",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright modern bank hall with pale stone floor, white walls and tall windows, empty and calm. In the foreground on a low pale stone ledge stands one translucent deep burgundy-red glass bank card upright in a small stand. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%",
+      "title": "Открываете **компанию?**",
+      "text": "Подготовим документы, зарегистрируем ООО и откроем счёт",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright empty new office ready for move-in: pale wood floor, white walls, big windows, a few cardboard boxes, and on a single pale oak desk one translucent deep burgundy-red glass door key next to a closed laptop. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "В Узбекистане регистрация ООО по закону занимает 30 минут. Время уходит на то, что до и после неё: документы, ЭЦП и банк.\n\nГлавное:\n— с 22 июля 2026 года ООО работают по Закону ЗРУ-1137: минимума уставного фонда нет, участников от 1 до 50;\n— директором может быть любое дееспособное лицо, гражданство не важно;\n— документы учредителя нужно апостилировать и перевести, ЭЦП выдают только лично;\n— регистрацию, ключ ЭЦП, счёт и свидетельство НДС заказывают одной заявкой;\n— счёт в банке открывают от одного дня до трёх недель, если банк проверяет учредителей и бенефициаров.\n\nОснование: Закон «Об обществах с ограниченной ответственностью» ЗРУ-1137; Указ Президента УП-214.\n\nПодробно — в нашем гиде «Открытие компании в Узбекистане 2026». Поможем пройти все шаги:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#открытиекомпании #ООО #бизнесвУзбекистане #инвестиции #Узбекистан #Ташкент",
+    "fb": "Открыть ООО в Узбекистане по закону можно за 30 минут. На практике заложите 2–3 дня на регистрацию и больше времени на подготовку документов и банк.\n\nЧто важно знать:\n\n1. Новый закон. С 22 июля 2026 года ООО регулируются Законом ЗРУ-1137. Общего минимума уставного фонда нет, участников от 1 до 50, юридические и физические лица любого гражданства. Вклады оплачивают не позднее года после регистрации.\n\n2. Директор. Любое дееспособное физическое лицо, требований к гражданству и резидентству нет. С 1 июля 2026 года система при регистрации проверяет директора по базам судебных запретов.\n\n3. Подготовка документов. Здесь уходит больше всего времени. Выписку и устав материнской компании апостилируют и переводят у нотариуса. Учредителю-физлицу нужен ПИНФЛ, его выдают за 2–4 рабочих дня. Узбекскую ЭЦП выдают только лично её владельцу.\n\n4. Одна заявка. По Указу УП-214 регистрацию, ключ ЭЦП, счёт в банке, свидетельство НДС и другие услуги заказывают в одной заявке, пошлины оплачивают одним QR-кодом. Подать можно онлайн или в любом ЦГУ.\n\n5. Бенефициар. В заявлении указывают человека, который в конечном счёте владеет компанией или контролирует её.\n\n6. Банк. Счёт открывают за один рабочий день после подачи документов. Если банк проверяет учредителей, материнскую компанию и бенефициаров, это занимает одну–три недели.\n\nОснование: Закон ЗРУ-1137; Указ Президента УП-214.\n\nПодробно — в нашем гиде «Открытие компании в Узбекистане 2026» на advizenco.com. Подготовим документы, зарегистрируем компанию и откроем счёт:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

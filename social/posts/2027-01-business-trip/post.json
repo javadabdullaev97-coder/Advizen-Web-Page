@@ -1,0 +1,77 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Трудовой кодекс, ст. 287; Налоговый кодекс, ст. 305, 369, 373, 381, 403; Закон «О валютном регулировании», ст. 17",
+  "slides": [
+    {
+      "kicker": "Командировки",
+      "title": "Командировка **за границу**",
+      "text": "Суточные, документы и налоги",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a light grey hard-shell carry-on suitcase standing on a pale oak floor next to a large window, with one translucent deep burgundy-red glass luggage tag hanging from its handle. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что **возмещают**",
+      "text": "Работодатель обязан оплатить проезд, жильё, суточные и другие расходы, которые разрешил или согласовал",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale stone surface: a blank white boarding-pass-shaped card, a plain hotel key card and one translucent deep burgundy-red glass coin-shaped disc arranged neatly with even spacing. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Размер **суточных**",
+      "text": "Размеры возмещения компания устанавливает в коллективном договоре или локальном акте. Но не ниже норм, которые Кабинет Министров установил для бюджетных организаций",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank bound document with a fountain pen on a pale oak table and one translucent deep burgundy-red glass globe-shaped paperweight beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Положение **о командировках**",
+      "text": "Пропишите в нём суточные по странам, лимиты на жильё и как считать дни выезда и возвращения. Одни правила для всех сотрудников проще проверить",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain light paper world map without any labels spread on a pale oak desk, a small leather passport cover with no markings and one translucent deep burgundy-red glass map pin standing on the map. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Можно **в валюте**",
+      "text": "Аванс на командировку и возмещение расходов можно выдавать в иностранной валюте",
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright airport window view at morning with a soft blurred runway, a pale stone ledge in front with one translucent deep burgundy-red glass airplane model resting on it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Документы**",
+      "text": "Приказ, билеты, счета за проживание и авансовый отчёт. Для налогового учёта годятся и документы, оформленные по правилам страны, где потратили деньги",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a neat stack of blank white receipts and a plain envelope held by one translucent deep burgundy-red glass binder clip on a pale limestone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Налоги**",
+      "text": "Суточные в пределах норм не считаются доходом работника. Всё, что выплачено сверх норм, облагается НДФЛ 12% и соцналогом 12%",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a simple calculator with blank keys and a blank display on a pale oak desk, one translucent deep burgundy-red glass cube beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Положение **о командировках**",
+      "text": "Подготовим положение о командировках и проверим авансовые отчёты",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a winter afternoon: a pale oak desk by a large window with a soft snowy city view, a closed laptop, a ceramic cup and one translucent deep burgundy-red glass paper airplane on the desk. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Отправляете сотрудника в командировку за границу? Коротко о суточных и документах.\n\n— работодатель оплачивает проезд, жильё, суточные и согласованные расходы;\n— размеры компания устанавливает сама, но не ниже норм Кабмина для бюджетных организаций;\n— суточные по странам и лимиты на жильё удобно закрепить в положении о командировках;\n— аванс и возмещение можно выдавать в валюте;\n— документы: приказ, билеты, счета за жильё, авансовый отчёт;\n— суточные сверх норм облагаются НДФЛ и соцналогом.\n\nПодготовим положение о командировках и проверим авансовые отчёты.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#командировка #суточные #бухучёт #Узбекистан #Ташкент",
+    "fb": "Отправляете сотрудника в командировку за границу? Разбираем суточные, документы и налоги.\n\n1. Что возмещают. Работодатель обязан возместить расходы на проезд, наём жилья, суточные и иные расходы, произведённые с его разрешения или ведома (Трудовой кодекс, ст. 287).\n\n2. Размер. Размеры возмещения устанавливаются коллективным договором или локальным актом, но не ниже размеров, установленных Кабинетом Министров для бюджетных организаций (там же).\n\n3. Положение о командировках. Пропишите в нём суточные по странам, лимиты на жильё, как считать дни выезда и возвращения и в какой срок сдают авансовый отчёт.\n\n4. Валюта. Выдавать аванс и возмещать командировочные расходы в иностранной валюте разрешено (Закон «О валютном регулировании», ст. 17).\n\n5. Документы. Приказ о командировке, проездные документы, документы о проживании и авансовый отчёт. Для налогового учёта годятся и документы, оформленные по правилам страны, где произведены расходы (Налоговый кодекс, ст. 305).\n\n6. Налоги. Суточные в пределах норм, установленных законодательством, не являются доходом работника (Налоговый кодекс, ст. 369). Суточные сверх норм — доход в виде оплаты труда (ст. 373): НДФЛ 12% и социальный налог 12% (ст. 381, 403).\n\nПодготовим положение о командировках и проверим авансовые отчёты.\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}

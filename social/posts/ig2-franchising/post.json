@@ -1,0 +1,70 @@
+{
+  "status": "draft",
+  "lang": "ru",
+  "source": "Гражданский кодекс РУз; Налоговый кодекс РУз",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 60%",
+      "kicker": "Франчайзинг",
+      "title": "Франшиза **без регистрации**",
+      "text": "Такой договор недействителен. Где его регистрируют, что с товарным знаком и сколько налога с роялти",
+      "prompt": "Photorealistic 3D render, vertical 4:5. An open two-part casting mould made of translucent deep burgundy-red glass, its cavity shaped like a small shop with a pitched roof, lies on a pale warm travertine tabletop; beside it stand three identical small matte limestone shop-shaped casts in a neat row, as if made from the same proven pattern. Pale warm travertine and limestone surfaces, plain warm white wall behind, natural soft daylight, bright and warm, not washed out, soft gentle shadows and a faint red glow on the stone. The upper 40% of the frame is calm empty space: smooth plain wall in soft light. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 60%",
+      "title": "Это **комплексная лицензия**",
+      "text": "Владелец бренда (лицензиар) передаёт пакет исключительных прав: товарные знаки, наименование, коммерческую тайну",
+      "prompt": "Photorealistic 3D render, vertical 4:5, close three-quarter view from above. A translucent deep burgundy-red glass box with its lid slightly lifted sits on a pale oak café table, as if holding a whole package of rights; beside it a folded linen napkin and a ceramic cup. Sunlight from a shop window falls across the table, soft warm shadows, light wood and white tones. The upper 40% of the frame is calm, softly blurred bright café wall. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 60%",
+      "title": "Без регистрации **недействителен**",
+      "text": "Договор и все изменения к нему регистрируют в ЦГУ за один рабочий день. Сбор — 1/3 БРВ (около $12)",
+      "prompt": "Photorealistic 3D render, vertical 4:5, top-down view of a pale wood shop counter. Hands of a person, no face, slide a blank document into a translucent deep burgundy-red glass folder; a pen and a small potted herb nearby. Bright natural daylight from a street-level window, soft shadows, warm white and light wood palette, clean and sunny. The upper 40% of the frame is calm, empty counter surface in soft light. Main subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 60%",
+      "title": "Товарный знак — **отдельно**",
+      "text": "Если знак зарегистрирован в Узбекистане, эту часть договора ещё регистрируют в Минюсте",
+      "prompt": "Photorealistic 3D render, vertical 4:5, simple single-object shot at a low angle. A translucent deep burgundy-red glass emblem, an abstract rounded geometric mark with no letters, stands upright on a pale stone shelf by a sunny shop window, like a brand mark on display. Natural soft daylight, crisp gentle shadow, warm off-white and light stone tones, bright and not washed out. The upper 40% of the frame is calm empty space: soft blurred window light. Emblem in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 60%",
+      "title": "Стороны — **только бизнес**",
+      "text": "Договор заключают только коммерческие организации и зарегистрированные ИП. Физлицо без статуса ИП не может",
+      "prompt": "Photorealistic 3D render, vertical 4:5, view from behind and shoulders down. A shop owner in a linen apron, no face visible, places a translucent deep burgundy-red glass cup on the pale oak counter of a small bright café, ready to serve. Shelves with plain white ceramics and a sunlit street-level window softly blurred around. Natural soft daylight, warm and clear. The upper 40% of the frame is calm: a plain warm white wall in soft light. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 60%",
+      "title": "**20%** с каждого роялти",
+      "text": "Лицензиат удерживает налог с роялти иностранному лицензиару без ПУ. Соглашение может снизить ставку",
+      "prompt": "Photorealistic 3D render, vertical 4:5, close-up from slightly above. A translucent deep burgundy-red glass jar holds a small portion of plain unmarked pale coins on a sunny café counter, next to a larger loose pile of the same coins, showing a share being set aside. A ceramic cup softly blurred nearby. Natural soft daylight from a shop window, warm gentle shadows, light wood and white palette. The upper 40% of the frame is calm, softly blurred bright wall. Subject in the lower half. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 60%",
+      "title": "Запускаете **франшизу?**",
+      "text": "Проверим договор, зарегистрируем его и посчитаем налог на роялти",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5, wide view across a long pale oak table by the window of a sunny street-level shop. A neat row of small white ceramic storefront models stretches back, and at the front stands one translucent deep burgundy-red glass storefront model with a blank sign, leading a growing network. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm: bright blurred window light. Models in the lower half. No text, no logos. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Договор франшизы в Узбекистане без регистрации не действует, даже если обе стороны его подписали.\n\nГлавное:\n— франчайзинг — это комплексная лицензия: товарные знаки, фирменное наименование, коммерческая тайна;\n— договор и все изменения к нему регистрируют в ЦГУ или на my.gov.uz за один рабочий день, сбор 1/3 БРВ (около $12);\n— если товарный знак зарегистрирован в Узбекистане, эту часть договора ещё регистрируют в Минюсте;\n— стороны — только компании и зарегистрированные ИП;\n— с роялти иностранному лицензиару удерживают 20%, соглашение об избежании двойного налогообложения может снизить ставку.\n\nОснование: Гражданский кодекс РУз, Налоговый кодекс РУз.\n\nПодробная статья — на сайте. Поможем оформить и зарегистрировать договор:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#франшиза #франчайзинг #роялти #товарныйзнак #Узбекистан #бизнесвУзбекистане",
+    "fb": "Франшиза — быстрый способ выйти в Узбекистан под известным брендом. Но у договора франчайзинга в Узбекистане свои обязательные правила.\n\nЧто важно знать:\n\n1. Что это. По Гражданскому кодексу франчайзинг — комплексная лицензия: владелец бренда (лицензиар) передаёт пользователю (лицензиату) пакет исключительных прав за вознаграждение — фирменное наименование, товарные знаки, коммерческую тайну. Вознаграждение может быть фиксированным, периодическим роялти, отчислением от выручки или наценкой на товары.\n\n2. Регистрация. Договор и все изменения к нему оформляют письменно и регистрируют в Центре государственных услуг или на my.gov.uz за один рабочий день при полном комплекте документов. Сбор — 1/3 БРВ (около $12), при онлайн-заявке на 10% меньше. Незарегистрированный договор недействителен.\n\n3. Товарный знак. Часть договора, которая передаёт права на интеллектуальную собственность, если знак зарегистрирован в Узбекистане, дополнительно регистрируют в Министерстве юстиции. Иначе передача прав или весь договор могут быть недействительны. Если договор связан с внешней торговлей, соблюдают и правила внешнеторговых сделок.\n\n4. Стороны. Только коммерческие организации и зарегистрированные индивидуальные предприниматели.\n\n5. Конкуренция и ответственность. Закон допускает условие о неконкуренции для лицензиата, но не позволяет лицензиару диктовать ему цены. Лицензиар несёт субсидиарную ответственность за качество товаров и услуг лицензиата.\n\n6. Валюта и налоги. Для иностранного лицензиара договор — внешнеторговый контракт, роялти можно платить в иностранной валюте. С каждой выплаты нерезиденту без постоянного учреждения лицензиат удерживает 20%. Соглашение об избежании двойного налогообложения может снизить ставку или освободить от налога; для этого нужен сертификат резидентства, полученный до выплаты. Кроме того, с роялти иностранцу лицензиат как налоговый агент обычно платит НДС 12%.\n\nОснование: Гражданский кодекс РУз, Налоговый кодекс РУз.\n\nПодробная статья о франчайзинге — на advizenco.com. Поможем подготовить, зарегистрировать договор и посчитать налог на роялти:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  },
+  "origin": "2026-11-franchising"
+}

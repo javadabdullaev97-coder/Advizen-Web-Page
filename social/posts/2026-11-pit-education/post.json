@@ -1,0 +1,69 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс РУз, льготы по НДФЛ",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 60%",
+      "kicker": "Простыми словами",
+      "title": "Верните **12% за учёбу**",
+      "text": "Плата за вуз освобождается от НДФЛ. Налог, удержанный с этих денег, можно вернуть на карту",
+      "prompt": "Photorealistic 3D render of a bright university library: a long pale oak reading table by tall arched windows in natural soft daylight, warm white walls and light wooden shelves softly blurred behind. On the table a neat stack of cloth-bound books, and on top of it a translucent deep burgundy-red glass graduation cap catching the light. The table sits in the lower half; the upper 40% is calm, out-of-focus window light. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 60%",
+      "title": "За кого **можно**",
+      "text": "За себя, супруга или детей до 26 лет. Вузы Узбекистана, включая образовательный кредит и проценты",
+      "prompt": "Photorealistic 3D render, view from behind and slightly above: a young person in a light knit sweater, seen from the back, no face, stands at a bright library shelf of pale wood. On the reading table in the foreground lies a translucent deep burgundy-red glass diploma scroll tied with a thin ribbon, beside an open notebook with blank pages. Natural soft daylight from tall windows. The table sits in the lower half; the upper 40% is a calm, softly blurred bright wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 60%",
+      "title": "До **3 млн** на ребёнка",
+      "text": "В месяц, за частный детский сад или школу. Льгота для родителей и усыновителей",
+      "prompt": "Photorealistic 3D render, close three-quarter view of a small child's study desk of pale birch by a sunny window, natural soft daylight. A few coloured pencils in a ceramic cup, a closed exercise book with a plain cover and a small wooden ruler, and in front of them a translucent deep burgundy-red glass apple glowing in the light. The desk sits in the lower half of the frame; the upper 40% is a calm, plain warm white wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 60%",
+      "title": "**Два** способа",
+      "text": "Сразу через трёхстороннее соглашение с работодателем или раз в год через возврат переплаты НДФЛ",
+      "prompt": "Photorealistic 3D render, simple still life seen from directly above. A single translucent deep burgundy-red glass compass with a slim needle and no markings lies on a smooth light warm limestone surface next to the edge of a closed linen notebook. Natural soft daylight from a window casts gentle long shadows across the stone. The compass sits in the lower half of the frame; the upper 40% is calm, empty pale stone. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 60%",
+      "title": "Декларация **до 1 апреля**",
+      "text": "На my3.soliq.uz с ЭЦП. Приложите справки о доходах, договор с вузом и платёжные документы",
+      "prompt": "Photorealistic 3D render, low side view along a home study desk of pale oak beside a big bright window, natural soft daylight. A closed laptop, a ceramic tea cup and a small plant, and in front a translucent deep burgundy-red glass document folder holding a few blank white sheets. Light warm stone wall behind, softly blurred. The desk and folder sit in the lower half of the frame; the upper 40% is calm window light on the wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 60%",
+      "title": "На карту **за 15 дней**",
+      "text": "После декларации подайте заявление на возврат с реквизитами карты. Обычно деньги приходят за 15 дней",
+      "prompt": "Photorealistic 3D render, close view from slightly above. Two hands in light sleeves, no face visible, hold a translucent deep burgundy-red glass bank card with smooth blank surfaces over a pale wood study desk with an open book and a pencil. Bright library or study room behind, softly blurred, in natural soft daylight. The hands and card sit in the lower half of the frame; the upper 40% is a calm, out-of-focus bright wall. No text, no logos. Vertical 4:5."
+    },
+    {
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 60%",
+      "title": "Поможем **с декларацией**",
+      "text": "Проверим право на льготу, соберём документы и подготовим декларацию",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, wide view of a quiet bright reading room: a person seen from behind, no face, sits writing at a long pale oak table under tall windows with natural soft daylight. On the table beside them stands a translucent deep burgundy-red glass desk lamp, switched off, next to neat stacks of books and papers. The table and person sit in the lower half; the upper 40% is calm, softly lit wall and window. No text, no logos. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "Оплатили контракт в вузе? Эти деньги освобождаются от НДФЛ, а налог, уже удержанный с них, можно вернуть.\n\nГлавное:\n— обучение за себя, супруга или детей до 26 лет в вузах Узбекистана, включая образовательный кредит и проценты;\n— частный детский сад или школа: до 3 млн сум в месяц на ребёнка;\n— два способа: через работодателя по трёхстороннему соглашению или возврат раз в год;\n— декларация на my3.soliq.uz с ЭЦП до 1 апреля следующего года;\n— деньги обычно приходят на карту за 15 дней после заявления.\n\nЗа 2026 год декларацию подают до 1 апреля 2027 года.\n\nОснование: Налоговый кодекс, льготы по НДФЛ.\n\nПодробный разбор — на сайте. Поможем с декларацией:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen\n\n#НДФЛ #возвратналога #налоги #образование #Узбекистан #Ташкент",
+    "fb": "Оплатили контракт в вузе? Эти деньги освобождаются от НДФЛ, а налог 12%, уже удержанный с них из зарплаты, можно вернуть.\n\nЧто важно знать:\n\n1. За чью учёбу. За себя, супруга или детей до 26 лет. Учёба в высших учебных заведениях Узбекистана. Сюда же входят образовательные кредиты и проценты по ним.\n\n2. Частные сады и школы. Родители и усыновители могут получить освобождение до 3 млн сум в месяц на ребёнка за негосударственный детский сад или школу.\n\n3. Два способа. Либо сразу, через трёхстороннее соглашение с работодателем. Либо раз в год, через возврат переплаты НДФЛ. Второй путь полностью проходит онлайн.\n\n4. Декларация. До 1 апреля года, следующего за отчётным: за 2026 год — до 1 апреля 2027 года. Подаётся на my3.soliq.uz с ЭЦП. Нужны справки о доходах со всех мест работы, договор с вузом, школой или садом и платёжные документы. В разделе «Налоговые льготы» выберите категорию, система сама рассчитает сумму возврата.\n\n5. Заявление на возврат. После обработки декларации — на my3.soliq.uz или my.soliq.uz. Укажите номер карты, транзитный счёт и МФО банка. Деньги обычно приходят за 15 дней.\n\n6. Не только учёба. Есть похожие льготы по ипотеке с бюджетной субсидией (до 80 МРОТ в год), по добровольным взносам на накопительный пенсионный счёт и по индивидуальным инвестиционным счетам (до 100 МРОТ в год).\n\nОснование: Налоговый кодекс, льготы по НДФЛ.\n\nПодробный разбор — на advizenco.com. Проверим право на льготу и подготовим декларацию:\nadvizenco.com · +998 33 488 48 88 · info@advizenco.com · Telegram @advizen"
+  }
+}
