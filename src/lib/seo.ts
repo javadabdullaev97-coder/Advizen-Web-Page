@@ -242,7 +242,7 @@ const BREADCRUMB_LABELS: Record<Locale, { home: string; expertise: string; insig
     expertise: "Услуги",
     contact: "Контакты",
     insights: "Аналитика",
-    guides: "Гиды",
+    guides: "Гайды",
   },
   uz: {
     home: "Bosh sahifa",
@@ -466,9 +466,9 @@ const PAGE_CONTENT: Record<PageKey, Record<Locale, { title: string; description:
         "Free PDF guides for foreign investors: Doing Business in Uzbekistan 2026 and topic guides on company setup, hiring and migration, tax and IT business.",
     },
     ru: {
-      title: "Гиды по бизнесу в Узбекистане: налоги, открытие компании, найм | Advizen",
+      title: "Гайды по бизнесу в Узбекистане: налоги, открытие компании, найм | Advizen",
       description:
-        "Бесплатные PDF-гиды для иностранных инвесторов: Doing Business in Uzbekistan 2026 и тематические гиды по открытию компании, найму и миграции, налогам и IT.",
+        "Бесплатные PDF-гайды для иностранных инвесторов: Doing Business in Uzbekistan 2026 и тематические гайды по открытию компании, найму и миграции, налогам и IT.",
     },
     uz: {
       title: "Oʻzbekistonda biznes boʻyicha qoʻllanmalar: soliqlar, kompaniya ochish, xodim yollash | Advizen",
