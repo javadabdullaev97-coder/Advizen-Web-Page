@@ -94,11 +94,11 @@ const article: Record<string, LocalizedArticle> = {
       { type: "h2" as const, text: "Notification procedure" },
       {
         type: "p" as const,
-        text: "For notification-track activities, no advance approval is required — the business simply files a notification and can begin operating. The notification is auto-accepted if all conditions are met and a confirmation is issued instantly. A fee of up to 50% of the base calculation value (BCV) is charged for most notification filings, with retail alcohol sales being one of the exceptions.",
+        text: "For notification-track activities, no advance approval is required — the business simply files a notification and can begin operating. The notification is auto-accepted if all conditions are met and a confirmation is issued instantly. A fee of up to 50% of the base calculation value (BCV), that is up to 220,000 soums (about $18), is charged for most notification filings, with retail alcohol sales being one of the exceptions.",
       },
       {
         type: "p" as const,
-        text: "The authority can reject a notification only in five specific circumstances: false information; non-payment of the fee; non-confirmation of compliance with requirements; a current suspension order; or a court-imposed prohibition. The authority may suspend notified activities for up to 10 working days where violations are found; court involvement is required for longer periods.",
+        text: "The authority can reject a notification only in six circumstances listed in Article 39 of the Law: false or inaccurate information detected by the electronic system; non-payment of the fee; non-confirmation of compliance with requirements; the notifier is already in the register for the same activity and that activity is current; a suspension of the activity by the authority or a court; or a court-imposed prohibition. The authority may suspend notified activities for up to 10 working days where violations are found; court involvement is required for longer periods.",
       },
       { type: "h2" as const, text: "Branches and representative offices" },
       {
@@ -129,7 +129,7 @@ const article: Record<string, LocalizedArticle> = {
         items: [
           "Entry into business without a licence. Article 28¹ of the Law, added by Law ZRU-1164 (August 2026) and in force from 14 August 2026, lets a company start a licensable activity free of charge by notifying the competent authority through the License system or my.gov.uz. The regime lasts three months, during which the company cannot be held liable for operating without a licence; by the end of that period it must obtain the licence or stop the activity. Which activities qualify is decided by the Cabinet of Ministers, so check that your activity is covered before relying on this route.",
           "Voluntary preliminary assessment. From 1 March 2026, under Presidential Decree UP-214 of 14 November 2025, an applicant can ask through the License system for its premises, equipment and staff to be checked against the licensing requirements before filing; results are provided within 20 days.",
-          "\"Business in 15 minutes\". From 1 January 2026 (UP-214), a licence application can be ordered together with the state registration of a new company.",
+          "\"Business in 15 minutes\". From 1 January 2026 (UP-214), an application for a licence, permit or notification for certain activities can be filed together with the state registration of a new company.",
           "Automatic data updates. From 1 January 2026 (UP-214), changes to the holder's name, address or legal form are reflected in its licence automatically and free of charge.",
           "Other amendments by Law ZRU-1099 (from 1 March 2026): a licence is cancelled automatically on liquidation or reorganisation of the holder, and installation and servicing of automatic fire suppression and fire alarm systems moved from the notification track to licensing.",
           "New and excluded sectors. Islamic banking was added to the licensed activities by Law ZRU-1126 of 27 March 2026 (in force from 29 June 2026), with licences issued by the Central Bank. The Tashkent International Financial Centre has its own licensing regime that operates outside Law ZRU-701 (Law ZRU-1158, in force from 25 July 2026).",
@@ -257,11 +257,11 @@ const article: Record<string, LocalizedArticle> = {
       { type: "h2" as const, text: "Уведомительный порядок" },
       {
         type: "p" as const,
-        text: "Для видов деятельности, осуществляемых в уведомительном порядке, предварительное одобрение не требуется — субъект просто подаёт уведомление и может приступить к работе. Уведомление принимается автоматически при соблюдении всех условий, а подтверждение выдаётся мгновенно. За большинство уведомлений взимается сбор в размере до 50% базовой расчётной величины (БРВ); одним из исключений является розничная продажа алкоголя.",
+        text: "Для видов деятельности, осуществляемых в уведомительном порядке, предварительное одобрение не требуется — субъект просто подаёт уведомление и может приступить к работе. Уведомление принимается автоматически при соблюдении всех условий, а подтверждение выдаётся мгновенно. За большинство уведомлений взимается сбор в размере до 50% базовой расчётной величины (БРВ), то есть до 220 000 сумов (около $18); одним из исключений является розничная продажа алкоголя.",
       },
       {
         type: "p" as const,
-        text: "Орган вправе отклонить уведомление лишь в пяти конкретных случаях: ложные сведения; неуплата сбора; неподтверждение соответствия требованиям; действующее предписание о приостановлении; судебный запрет. Орган может приостановить уведомленную деятельность на срок до 10 рабочих дней при выявлении нарушений; для более длительных периодов требуется участие суда.",
+        text: "Орган вправе не принять уведомление лишь в шести случаях, перечисленных в статье 39 Закона: недостоверные или ложные сведения, выявленные электронной системой; неуплата сбора; неподтверждение соответствия требованиям; уведомитель уже внесён в реестр по той же деятельности и она действует; приостановление деятельности органом или судом; судебный запрет. Орган может приостановить уведомленную деятельность на срок до 10 рабочих дней при выявлении нарушений; для более длительных периодов требуется участие суда.",
       },
       { type: "h2" as const, text: "Филиалы и представительства" },
       {
@@ -292,7 +292,7 @@ const article: Record<string, LocalizedArticle> = {
         items: [
           "Начало деятельности без лицензии. Статья 28¹ Закона, введённая Законом № ЗРУ-1164 (август 2026 года) и действующая с 14 августа 2026 года, позволяет компании бесплатно начать лицензируемый вид деятельности, уведомив компетентный орган через систему «Лицензия» или my.gov.uz. Режим действует три месяца, в течение которых компания не может быть привлечена к ответственности за деятельность без лицензии; к концу этого срока она должна получить лицензию или прекратить деятельность. Виды деятельности, к которым применяется этот режим, определяет Кабинет Министров, поэтому перед использованием этого пути следует убедиться, что ваш вид деятельности к ним относится.",
           "Добровольная предварительная оценка. С 1 марта 2026 года в соответствии с Указом Президента № УП-214 от 14 ноября 2025 года заявитель может до подачи заявки запросить в системе «Лицензия» проверку помещений, оборудования и персонала на соответствие лицензионным требованиям; результаты предоставляются в течение 20 дней.",
-          "«Бизнес за 15 минут». С 1 января 2026 года (УП-214) заявку на лицензию можно оформить одновременно с государственной регистрацией новой компании.",
+          "«Бизнес за 15 минут». С 1 января 2026 года (УП-214) заявление на лицензию, разрешение или уведомление по некоторым видам деятельности можно направить одновременно с государственной регистрацией новой компании.",
           "Автоматическое обновление данных. С 1 января 2026 года (УП-214) изменения наименования, адреса или организационно-правовой формы владельца лицензии отражаются в лицензии автоматически и бесплатно.",
           "Другие изменения, внесённые Законом № ЗРУ-1099 (с 1 марта 2026 года): лицензия аннулируется автоматически при ликвидации или реорганизации владельца, а монтаж и обслуживание автоматических систем пожаротушения и пожарной сигнализации переведены из уведомительного порядка в лицензируемые виды деятельности.",
           "Новые и исключённые сферы. Исламская банковская деятельность включена в перечень лицензируемых видов деятельности Законом № ЗРУ-1126 от 27 марта 2026 года (вступил в силу 29 июня 2026 года); лицензию выдаёт Центральный банк. Ташкентский международный финансовый центр имеет собственный режим лицензирования вне рамок Закона № ЗРУ-701 (Закон № ЗРУ-1158, действует с 25 июля 2026 года).",
@@ -420,11 +420,11 @@ const article: Record<string, LocalizedArticle> = {
       { type: "h2" as const, text: "Xabardor qilish tartibi" },
       {
         type: "p" as const,
-        text: "Xabardor qilish tartibidagi faoliyat turlari uchun oldindan tasdiqlash talab etilmaydi — tadbirkor shunchaki xabarnoma topshiradi va faoliyatni boshlashi mumkin. Barcha shartlar bajarilgan taqdirda xabarnoma avtomatik qabul qilinadi va darhol tasdiqlash beriladi. Koʻpgina xabarnomalar uchun bazaviy hisoblash miqdorining (BHM) 50 foizigacha yigʻim undiriladi; chakana spirtli ichimliklarni sotish bundan mustasnodir.",
+        text: "Xabardor qilish tartibidagi faoliyat turlari uchun oldindan tasdiqlash talab etilmaydi — tadbirkor shunchaki xabarnoma topshiradi va faoliyatni boshlashi mumkin. Barcha shartlar bajarilgan taqdirda xabarnoma avtomatik qabul qilinadi va darhol tasdiqlash beriladi. Koʻpgina xabarnomalar uchun bazaviy hisoblash miqdorining (BHM) 50 foizigacha, yaʼni 220 000 soʻmgacha (taxminan $18) yigʻim undiriladi; chakana spirtli ichimliklarni sotish bundan mustasnodir.",
       },
       {
         type: "p" as const,
-        text: "Organ xabarnomani faqat beshta aniq holatda rad etishi mumkin: notoʻgʻri maʼlumotlar; yigʻim toʻlanmaganligi; talablarga muvofiqlik tasdiqlanmaganligi; amaldagi toʻxtatib qoʻyish koʻrsatmasi; yoki sud taqiqi. Organ buzilishlar aniqlangan taqdirda xabardor qilingan faoliyatni 10 ish kunigacha toʻxtatib qoʻyishi mumkin; uzoqroq muddatlar uchun sud ishtiroki talab etiladi.",
+        text: "Organ xabarnomani faqat Qonunning 39-moddasida sanab oʻtilgan oltita holatda qabul qilmasligi mumkin: elektron tizim aniqlagan notoʻgʻri yoki yolgʻon maʼlumotlar; yigʻim toʻlanmaganligi; talablarga muvofiqlik tasdiqlanmaganligi; xabardor qiluvchi ayni shu faoliyat boʻyicha reyestrga kiritilgan va bu faoliyat amalda boʻlsa; faoliyatning organ yoki sud tomonidan toʻxtatib qoʻyilganligi; yoki sud taqiqi. Organ buzilishlar aniqlangan taqdirda xabardor qilingan faoliyatni 10 ish kunigacha toʻxtatib qoʻyishi mumkin; uzoqroq muddatlar uchun sud ishtiroki talab etiladi.",
       },
       { type: "h2" as const, text: "Filiallar va vakolatxonalar" },
       {
@@ -455,7 +455,7 @@ const article: Record<string, LocalizedArticle> = {
         items: [
           "Litsenziyasiz tadbirkorlikka kirish. OʻRQ-1164-sonli Qonun (2026-yil avgust) bilan qoʻshilgan va 2026-yil 14-avgustdan kuchga kirgan Qonunning 28¹-moddasi kompaniyaga «Litsenziya» tizimi yoki my.gov.uz orqali vakolatli organni xabardor qilib, litsenziyalanadigan faoliyatni bepul boshlash imkonini beradi. Bu tartib uch oy amal qiladi va shu davrda kompaniya litsenziyasiz faoliyat uchun javobgarlikka tortilmaydi; muddat oxirigacha u litsenziya olishi yoki faoliyatni toʻxtatishi kerak. Qaysi faoliyat turlariga bu tartib qoʻllanilishini Vazirlar Mahkamasi belgilaydi, shu sababli unga tayanishdan oldin faoliyatingiz shular jumlasiga kirishini tekshiring.",
           "Ixtiyoriy dastlabki baholash. 2026-yil 1-martdan Prezidentning 2025-yil 14-noyabrdagi PF-214-son Farmoniga muvofiq ariza beruvchi ariza topshirishdan oldin «Litsenziya» tizimida binolar, uskunalar va xodimlarning litsenziya talablariga muvofiqligini tekshirishni soʻrashi mumkin; natijalar 20 kun ichida taqdim etiladi.",
-          "«Biznes 15 daqiqada». 2026-yil 1-yanvardan (PF-214) litsenziyaga ariza yangi kompaniyani davlat roʻyxatidan oʻtkazish bilan birga rasmiylashtirilishi mumkin.",
+          "«Biznes 15 daqiqada». 2026-yil 1-yanvardan (PF-214) ayrim faoliyat turlari boʻyicha litsenziya, ruxsatnoma yoki xabarnomaga ariza yangi kompaniyani davlat roʻyxatidan oʻtkazish bilan birga yuborilishi mumkin.",
           "Maʼlumotlarning avtomatik yangilanishi. 2026-yil 1-yanvardan (PF-214) litsenziya egasining nomi, manzili yoki tashkiliy-huquqiy shakli oʻzgarganda bu oʻzgarishlar litsenziyada avtomatik va bepul aks ettiriladi.",
           "OʻRQ-1099-sonli Qonun bilan kiritilgan boshqa oʻzgartirishlar (2026-yil 1-martdan): litsenziya egasi tugatilganda yoki qayta tashkil etilganda litsenziya avtomatik ravishda bekor qilinadi, avtomatik oʻt oʻchirish va yongʻin signalizatsiyasi tizimlarini oʻrnatish hamda ularga xizmat koʻrsatish xabardor qilish tartibidan litsenziyalanadigan faoliyatga oʻtkazildi.",
           "Yangi va istisno etilgan sohalar. Islom bankchiligi 2026-yil 27-martdagi OʻRQ-1126-sonli Qonun bilan (2026-yil 29-iyundan kuchga kirgan) litsenziyalanadigan faoliyat turlariga qoʻshildi; litsenziyani Markaziy bank beradi. Toshkent xalqaro moliya markazi OʻRQ-701-sonli Qonundan tashqarida oʻz litsenziyalash tartibiga ega (OʻRQ-1158-sonli Qonun, 2026-yil 25-iyuldan).",

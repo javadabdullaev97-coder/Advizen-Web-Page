@@ -41,7 +41,7 @@ const article: Record<string, LocalizedArticle> = {
           "Access to Elite Expertise and Quality Assurance: Immediate access to highly qualified specialists — accounting, tax law, labour legislation — who continuously upgrade their skills and adhere to best practices.",
           "Enhanced Focus on Core Business Operations: Free your internal teams from complex administrative tasks so employees can concentrate on core duties, driving productivity and innovation.",
           "Optimised Resource Allocation and Cost Savings: Eliminate overheads associated with internal departments — salaries, social contributions, office space, software licences, and training.",
-          "Uninterrupted Service and Reliability: Unlike internal staff, outsourced professionals do not take sick leave or vacation that could disrupt critical operations.",
+          "Uninterrupted Service and Reliability: The provider arranges cover for its own specialists, so sick leave or holidays need not disrupt critical operations.",
           "Mitigated Risk and Robust Compliance: An experienced partner keeps track of Uzbekistan's constantly evolving regulatory landscape and reduces the risk of errors. Legal responsibility stays with your company and its head; the partner answers to you under the contract, which should therefore set quality standards, deadlines, liability and insurance.",
           "Scalability and Flexibility: Outsourced services can be easily scaled up or down to match your business's fluctuating needs without the complexities of internal hiring or downsizing.",
         ],
@@ -49,11 +49,23 @@ const article: Record<string, LocalizedArticle> = {
       { type: "h2", text: "Choosing your strategic outsourcing partner" },
       {
         type: "p",
+        text: "Check the provider's charter before signing: under Law No. ZRU-404 \"On Accounting\" (Art. 11), bookkeeping can be delegated to an organisation only if its charter provides for bookkeeping services.",
+      },
+      {
+        type: "p",
         text: "At Advizen, we offer professional, high-level services in tax and legal consulting, accounting, customs, financial, and HR services. Our seasoned experts are dedicated to helping you optimise your operations, uncover hidden reserves, and elevate your company's success through our integrated 'one-stop shop' approach.",
       },
       {
         type: "blockquote",
         text: "By partnering with Advizen, you can leverage our comprehensive expertise to save resources and empower your company to develop faster and more dynamically in the promising Uzbek market.",
+      },
+      { type: "h2", text: "Sources" },
+      {
+        type: "sources",
+        items: [
+          { title: "Law No. ZRU-404 \"On Accounting\"", meta: "13.04.2016, Art. 11–12", href: "https://lex.uz/ru/docs/2931251" },
+          { title: "Tax Code of the Republic of Uzbekistan", meta: "Art. 81–82", href: "https://lex.uz/en/docs/4674893" },
+        ],
       },
     ],
     faq: [
@@ -63,11 +75,11 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "Does outsourcing compliance functions transfer legal liability to the provider in Uzbekistan?",
-        answer: "No. Outsourcing transfers the work, not the legal responsibility. Under Law No. ZRU-404 \"On Accounting\" (Art. 11), the head of the company organises the accounting and must ensure that it is complete and reliable; the law allows the bookkeeping to be delegated under a contract to a specialised organisation or to an engaged accountant, and no licence is required for this. Under the Tax Code (Art. 81), the taxpayer is responsible for the accuracy of its tax returns. The company and its head therefore remain responsible to the state, while the provider is liable to the company only under the contract, for example by compensating for its errors as agreed. The contract should define quality standards, deadlines, liability and insurance. If the company is subject to mandatory audit, the provider's employee who keeps its books must meet the chief accountant's higher education and experience requirements and complete annual professional training (Art. 12 of the Law; banks and credit organisations follow Central Bank rules).",
+        answer: "No. Outsourcing transfers the work, not the legal responsibility. Under Law No. ZRU-404 \"On Accounting\" (Art. 11), the head of the company organises the accounting and must ensure the accounting policy, internal control, complete and reliable records, safekeeping of documents and the preparation of tax reporting. The law allows the bookkeeping to be delegated under a contract to an engaged accountant or to a specialised organisation, such as an audit firm or a tax consultants' organisation, whose charter provides for bookkeeping services. Under the Tax Code (Art. 81), the taxpayer is responsible for the accuracy of its tax returns. A tax consultants' organisation may file returns electronically on the taxpayer's behalf through the taxpayer's personal cabinet, but the returns are signed by the taxpayer or its authorised representative (Art. 82). The company and its head therefore remain responsible to the state, while the provider is liable to the company only under the contract, for example by compensating for its errors as agreed. The contract should define quality standards, deadlines, liability and insurance. If the company is subject to mandatory audit, the provider's employee who keeps its books must meet the chief accountant's higher education and experience requirements and complete annual professional training (Art. 12 of the Law; this rule does not cover banks and other credit organisations).",
       },
       {
         question: "How does outsourcing compare to hiring in-house staff in Uzbekistan?",
-        answer: "Outsourcing eliminates costs associated with employment contracts, social contributions, office space, software, and training. Unlike in-house staff, outsourced teams do not take sick leave or vacation that disrupts operations. It also offers scalability — services can be adjusted to match business needs without the complexities of hiring or redundancy.",
+        answer: "Outsourcing eliminates costs associated with employment contracts, social contributions, office space, software, and training. The provider covers absences of its own specialists, so sick leave or holidays do not stop the work. It also offers scalability — services can be adjusted to match business needs without the complexities of hiring or redundancy.",
       },
       {
         question: "What types of companies benefit most from outsourcing in Uzbekistan?",
@@ -115,7 +127,7 @@ const article: Record<string, LocalizedArticle> = {
           "Доступ к элитной экспертизе и контролю качества: моментальный доступ к высококвалифицированным специалистам — в бухгалтерии, налоговом праве, трудовом законодательстве, — которые постоянно повышают квалификацию и следуют лучшим практикам.",
           "Усиленный фокус на основной деятельности: освободите внутренние команды от сложных административных задач, чтобы сотрудники сосредоточились на ключевых обязанностях, что повышает продуктивность и инновационность.",
           "Оптимизация ресурсов и экономия: устраните накладные расходы на внутренние отделы — зарплаты, социальные взносы, офисные площади, лицензии на ПО и обучение.",
-          "Бесперебойность и надёжность: в отличие от штатных сотрудников, аутсорсинговые специалисты не уходят на больничный или в отпуск, что могло бы прервать критические процессы.",
+          "Бесперебойность и надёжность: замену своих специалистов на время больничного или отпуска обеспечивает провайдер, поэтому критические процессы не прерываются.",
           "Снижение рисков и надёжный комплаенс: опытный партнёр отслеживает постоянно меняющиеся нормативные требования Узбекистана и снижает риск ошибок. Юридическая ответственность остаётся за вашей компанией и её руководителем, а партнёр отвечает перед вами по договору, поэтому в нём стоит закрепить стандарты качества, сроки, ответственность и страхование.",
           "Масштабируемость и гибкость: объёмы аутсорсинговых услуг легко увеличиваются или сокращаются под колеблющиеся потребности бизнеса без сложностей с наймом и сокращением штата.",
         ],
@@ -123,11 +135,23 @@ const article: Record<string, LocalizedArticle> = {
       { type: "h2", text: "Выбор стратегического партнёра по аутсорсингу" },
       {
         type: "p",
+        text: "Перед подписанием договора проверьте устав провайдера: по Закону № ЗРУ-404 «О бухгалтерском учёте» (ст. 11) передать ведение учёта можно только организации, в уставе которой предусмотрена услуга по ведению бухгалтерского учёта.",
+      },
+      {
+        type: "p",
         text: "В Advizen мы предлагаем профессиональные услуги высокого уровня по налоговому и юридическому консультированию, бухгалтерии, таможенным, финансовым и кадровым вопросам. Наши опытные эксперты помогают оптимизировать операционную деятельность, выявлять скрытые резервы и способствовать успеху вашей компании через интегрированный подход «единого окна».",
       },
       {
         type: "blockquote",
         text: "Сотрудничая с Advizen, вы получаете доступ к комплексной экспертизе, экономите ресурсы и обеспечиваете компании более быстрое и динамичное развитие на перспективном узбекском рынке.",
+      },
+      { type: "h2", text: "Источники" },
+      {
+        type: "sources",
+        items: [
+          { title: "Закон «О бухгалтерском учёте» № ЗРУ-404", meta: "13.04.2016, ст. 11–12", href: "https://lex.uz/ru/docs/2931251" },
+          { title: "Налоговый кодекс Республики Узбекистан", meta: "ст. 81–82", href: "https://lex.uz/ru/docs/4674893" },
+        ],
       },
     ],
     faq: [
@@ -137,11 +161,11 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "Переходит ли юридическая ответственность на аутсорсингового провайдера в Узбекистане?",
-        answer: "Нет. Аутсорсинг передаёт работу, а не юридическую ответственность. По Закону № ЗРУ-404 «О бухгалтерском учёте» (ст. 11) организацию бухгалтерского учёта осуществляет руководитель компании, и он обязан обеспечить полный и достоверный учёт; закон позволяет на договорной основе поручить ведение учёта специализированной организации или привлечённому бухгалтеру, лицензия для этого не требуется. По Налоговому кодексу (ст. 81) ответственность за достоверность налоговой отчётности несёт налогоплательщик. Поэтому перед государством отвечают компания и её руководитель, а провайдер отвечает перед компанией только по договору, например возмещает ущерб от своих ошибок в согласованном порядке. В договоре следует закрепить стандарты качества, сроки, ответственность и страхование. Если компания подлежит обязательному аудиту, работник провайдера, ведущий её учёт, должен соответствовать требованиям к высшему образованию и стажу главного бухгалтера и ежегодно повышать квалификацию (ст. 12 Закона; для банков и кредитных организаций требования устанавливает Центральный банк).",
+        answer: "Нет. Аутсорсинг передаёт работу, а не юридическую ответственность. По Закону № ЗРУ-404 «О бухгалтерском учёте» (ст. 11) организацию бухгалтерского учёта осуществляет руководитель компании, и он обязан обеспечить учётную политику, внутренний контроль, полный и достоверный учёт, сохранность учётных документов и подготовку налоговой отчётности. Закон позволяет на договорной основе поручить ведение учёта привлечённому бухгалтеру или специализированной организации (аудиторской организации, организации налоговых консультантов и другой организации), в уставе которой предусмотрена услуга по ведению бухгалтерского учёта. По Налоговому кодексу (ст. 81) ответственность за достоверность налоговой отчётности несёт налогоплательщик. Организация налоговых консультантов вправе сдавать отчётность в электронном виде от имени налогоплательщика через его персональный кабинет, но подписывают отчётность налогоплательщик или его уполномоченный представитель (ст. 82). Поэтому перед государством отвечают компания и её руководитель, а провайдер отвечает перед компанией только по договору, например возмещает ущерб от своих ошибок в согласованном порядке. В договоре следует закрепить стандарты качества, сроки, ответственность и страхование. Если компания подлежит обязательному аудиту, работник провайдера, ведущий её учёт, должен соответствовать требованиям к высшему образованию и стажу главного бухгалтера и ежегодно повышать квалификацию (ст. 12 Закона; на банки и иные кредитные организации это правило не распространяется).",
       },
       {
         question: "В чём разница между аутсорсингом и наймом штатных сотрудников в Узбекистане?",
-        answer: "Аутсорсинг исключает расходы на трудовые договоры, социальные взносы, аренду офиса, программное обеспечение и обучение. В отличие от штатных сотрудников, аутсорсинговые специалисты не уходят на больничный или в отпуск, что могло бы прервать деятельность компании. Кроме того, аутсорсинг масштабируем — объём услуг легко регулируется без сложностей с наймом или сокращением.",
+        answer: "Аутсорсинг исключает расходы на трудовые договоры, социальные взносы, аренду офиса, программное обеспечение и обучение. Замену своих специалистов на время больничного или отпуска обеспечивает провайдер, поэтому работа не останавливается. Кроме того, аутсорсинг масштабируем — объём услуг легко регулируется без сложностей с наймом или сокращением.",
       },
       {
         question: "Какие компании в Узбекистане выигрывают больше всего от аутсорсинга?",
@@ -189,7 +213,7 @@ const article: Record<string, LocalizedArticle> = {
           "Yuqori darajadagi ekspertiza va sifat kafolati: malakasini doimo oshirib turadigan va eng yaxshi amaliyotlarga rioya qiladigan yuqori malakali mutaxassislar — buxgalteriya, soliq qonunchiligi, mehnat qonunchiligi boʻyicha — xizmatidan bevosita foydalanish.",
           "Asosiy biznesga eʼtibor: ichki jamoangizni murakkab maʼmuriy vazifalardan ozod qilib, xodimlar asosiy majburiyatlariga eʼtibor qaratishi, mahsuldorlik va innovatsiyani oshirishi mumkin.",
           "Resurslarni optimallashtirish va xarajatlarni tejash: ichki boʻlimlar bilan bogʻliq qoʻshimcha xarajatlarni — oylik, ijtimoiy badallar, ofis joyi, dasturiy taʼminot litsenziyalari va oʻqitishni — bartaraf etadi.",
-          "Uzluksizlik va ishonchlilik: ichki xodimlardan farqli oʻlaroq, autsorsing mutaxassislari kasallik yoki taʼtilga chiqib, muhim operatsiyalarni toʻxtatib qoʻyishmaydi.",
+          "Uzluksizlik va ishonchlilik: oʻz mutaxassislari kasal boʻlganda yoki taʼtilga chiqqanda ularning oʻrnini provayder taʼminlaydi, shuning uchun muhim operatsiyalar toʻxtab qolmaydi.",
           "Xatarlarni kamaytirish va ishonchli muvofiqlik: tajribali hamkor Oʻzbekistonning doimiy oʻzgarib turuvchi tartibga solish talablarini kuzatib boradi va xatolar xavfini kamaytiradi. Yuridik javobgarlik kompaniyangiz va uning rahbarida qoladi, hamkor esa sizning oldingizda shartnoma boʻyicha javob beradi, shuning uchun shartnomada sifat standartlari, muddatlar, javobgarlik va sugʻurta belgilanishi lozim.",
           "Masshtablilik va moslashuvchanlik: autsorsing xizmatlarini biznesning oʻzgaruvchan ehtiyojlariga moslashtirib, ichki ishga olish yoki qisqartirish murakkabliklarisiz oson kengaytirish yoki kamaytirish mumkin.",
         ],
@@ -197,11 +221,23 @@ const article: Record<string, LocalizedArticle> = {
       { type: "h2", text: "Strategik autsorsing hamkorini tanlash" },
       {
         type: "p",
+        text: "Shartnomani imzolashdan oldin provayderning ustavini tekshiring: «Buxgalteriya hisobi toʻgʻrisida»gi OʻRQ-404-sonli Qonunning 11-moddasiga koʻra, hisob yuritishni faqat ustavida buxgalteriya hisobini yuritish xizmati nazarda tutilgan tashkilotga topshirish mumkin.",
+      },
+      {
+        type: "p",
         text: "Advizenda biz soliq va yuridik konsalting, buxgalteriya, bojxona, moliyaviy va HR sohalarida professional, yuqori darajadagi xizmatlar taklif qilamiz. Tajribali ekspertlarimiz operatsiyalarni optimallashtirish, yashirin zaxiralarni aniqlash va integratsiyalashgan «yagona deraza» yondashuvi orqali kompaniyangiz muvaffaqiyatini oshirishga bagʻishlangan.",
       },
       {
         type: "blockquote",
         text: "Advizen bilan hamkorlik qilib, siz keng qamrovli ekspertiza yordamida resurslarni tejaysiz va kompaniyangizni istiqbolli oʻzbek bozorida yanada tez va dinamik rivojlanishga undaysiz.",
+      },
+      { type: "h2", text: "Manbalar" },
+      {
+        type: "sources",
+        items: [
+          { title: "«Buxgalteriya hisobi toʻgʻrisida»gi Qonun, OʻRQ-404", meta: "13.04.2016, 11–12-moddalar", href: "https://lex.uz/docs/2931251" },
+          { title: "Oʻzbekiston Respublikasi Soliq kodeksi", meta: "81–82-moddalar", href: "https://lex.uz/docs/4674893" },
+        ],
       },
     ],
     faq: [
@@ -211,11 +247,11 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "Oʻzbekistonda autsorsing muvofiqlik funksiyalari uchun yuridik masʼuliyatni provayderga oʻtkazadimi?",
-        answer: "Yoʻq. Autsorsing ishni oʻtkazadi, yuridik masʼuliyatni emas. «Buxgalteriya hisobi toʻgʻrisida»gi OʻRQ-404-sonli Qonunning 11-moddasiga koʻra, buxgalteriya hisobini kompaniya rahbari tashkil etadi va hisobning toʻliq va ishonchli yuritilishini taʼminlashi shart; qonun hisob yuritishni shartnoma asosida ixtisoslashgan tashkilotga yoki jalb qilingan buxgalterga topshirishga ruxsat beradi, buning uchun litsenziya talab qilinmaydi. Soliq kodeksining 81-moddasiga koʻra, soliq hisobotidagi maʼlumotlarning ishonchliligi uchun soliq toʻlovchi javobgardir. Shu sababli davlat oldida kompaniya va uning rahbari javob beradi, provayder esa kompaniya oldida faqat shartnoma boʻyicha javobgar boʻladi, masalan, oʻz xatolari uchun zararni kelishilgan tartibda qoplaydi. Shartnomada sifat standartlari, muddatlar, javobgarlik va sugʻurta belgilanishi lozim. Agar kompaniya majburiy auditga tortiladigan boʻlsa, uning hisobini yurituvchi provayder xodimi bosh buxgalterga qoʻyiladigan oliy maʼlumot va ish staji talablariga javob berishi hamda har yili malakasini oshirishi kerak (Qonunning 12-moddasi; banklar va kredit tashkilotlari uchun talablarni Markaziy bank belgilaydi).",
+        answer: "Yoʻq. Autsorsing ishni oʻtkazadi, yuridik masʼuliyatni emas. «Buxgalteriya hisobi toʻgʻrisida»gi OʻRQ-404-sonli Qonunning 11-moddasiga koʻra, buxgalteriya hisobini kompaniya rahbari tashkil etadi va hisob siyosati, ichki nazorat, toʻliq va ishonchli hisob, hisob hujjatlarining saqlanishi hamda soliq hisobotining tayyorlanishini taʼminlashi shart. Qonun hisob yuritishni shartnoma asosida jalb qilingan buxgalterga yoki ustavida buxgalteriya hisobini yuritish xizmati nazarda tutilgan ixtisoslashgan tashkilotga (auditorlik tashkiloti, soliq maslahatchilari tashkiloti va boshqalar) topshirishga ruxsat beradi. Soliq kodeksining 81-moddasiga koʻra, soliq hisobotidagi maʼlumotlarning ishonchliligi uchun soliq toʻlovchi javobgardir. Soliq maslahatchilari tashkiloti soliq hisobotini soliq toʻlovchi nomidan uning shaxsiy kabineti orqali elektron shaklda taqdim etishi mumkin, biroq hisobotni soliq toʻlovchi yoki uning vakolatli vakili imzolaydi (82-modda). Shu sababli davlat oldida kompaniya va uning rahbari javob beradi, provayder esa kompaniya oldida faqat shartnoma boʻyicha javobgar boʻladi, masalan, oʻz xatolari uchun zararni kelishilgan tartibda qoplaydi. Shartnomada sifat standartlari, muddatlar, javobgarlik va sugʻurta belgilanishi lozim. Agar kompaniya majburiy auditga tortiladigan boʻlsa, uning hisobini yurituvchi provayder xodimi bosh buxgalterga qoʻyiladigan oliy maʼlumot va ish staji talablariga javob berishi hamda har yili malakasini oshirishi kerak (Qonunning 12-moddasi; bu qoida banklar va boshqa kredit tashkilotlariga taalluqli emas).",
       },
       {
         question: "Oʻzbekistonda autsorsing va shtatdagi xodim yollash oʻrtasidagi farq nima?",
-        answer: "Autsorsing mehnat shartnomalari, ijtimoiy toʻlovlar, ofis joyi, dasturiy taʼminot va oʻqitish xarajatlarini bartaraf etadi. Shtatdagi xodimlardan farqli oʻlaroq, autsorsing mutaxassislari kasallik yoki taʼtil sababli operatsiyalarni toʻxtatib qoʻymaydi. Bundan tashqari, autsorsing masshtablanadigan — xizmatlar ishga olish yoki qisqartirish murakkabliklarisiz biznes ehtiyojlariga muvofiq sozlanishi mumkin.",
+        answer: "Autsorsing mehnat shartnomalari, ijtimoiy toʻlovlar, ofis joyi, dasturiy taʼminot va oʻqitish xarajatlarini bartaraf etadi. Oʻz mutaxassislari kasal boʻlganda yoki taʼtilga chiqqanda ularning oʻrnini provayder taʼminlaydi, shuning uchun ish toʻxtab qolmaydi. Bundan tashqari, autsorsing masshtablanadigan — xizmatlar ishga olish yoki qisqartirish murakkabliklarisiz biznes ehtiyojlariga muvofiq sozlanishi mumkin.",
       },
       {
         question: "Oʻzbekistonda qaysi kompaniyalar autsorsingdan koʻproq foyda oladi?",

@@ -12,7 +12,7 @@ const article: Record<string, LocalizedArticle> = {
       ],
       points: [
         "All taxpayers in Uzbekistan, both legal entities and individual entrepreneurs, must approve an accounting policy for tax purposes.",
-        "The policy is approved by an order or directive of the company's head and stays unchanged for the calendar year, except when tax legislation or taxation conditions change, and then only in the part affected (Tax Code, Art. 77).",
+        "The policy is approved in free form and stays unchanged for the calendar year, except when tax legislation or taxation conditions change, and then only in the part affected (Tax Code, Art. 77).",
         "Article 77 lists what the policy must contain, including tax registers, responsible officials, separate accounting, cost allocation and VAT offset methods, hedging and depreciation; loss carryforward, expense reserves and document storage are useful additions.",
         "There is no single approved form: the policy can be a standalone document or a separate section of the financial accounting policy.",
       ],
@@ -82,9 +82,9 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul",
         items: [
-          "Approval and Changes: Your Policy is approved by an order or directive from the company's head. It may not be changed within a calendar year, except when tax legislation or taxation conditions change, and then only in the part caused by those changes (Tax Code, Art. 77). The methods chosen when the policy is formed apply from 1 January of the year following its approval. A change in accounting legislation is a ground for changing the financial accounting policy (NSBU No. 1, para 52), not the tax policy.",
+          "Approval and Changes: The Tax Code sets no particular form: the policy is approved in free form (Art. 77), and the Accounting Law makes the head responsible for ensuring that an accounting policy is developed (Art. 11). In practice it is usually adopted by the head's order. It may not be changed within a calendar year, except when tax legislation or taxation conditions change, and then only in the part caused by those changes (Tax Code, Art. 77). The methods chosen when the policy is formed apply from 1 January of the year following its approval. The financial accounting policy follows its own rule: under NSFO No. 2 (para 15), it may be changed only if a standard requires it or the change gives more relevant and reliable information in the financial statements.",
           "New Entities: A newly created legal entity, or a permanent establishment of a foreign legal entity, decides on its tax accounting methods within its first reporting period after creation (Tax Code, Art. 77).",
-          "Integration with Financial Accounting Policy: The Policy can be a standalone document or integrated as a separate section within your overall financial accounting policy. There is no single approved form. The financial accounting policy has its own rules: a new company adopts it within 90 days of state registration (NSBU No. 1, para 51), and from 1 January 2027 these rules move to NSFO No. 2.",
+          "Integration with Financial Accounting Policy: The Policy can be a standalone document or integrated as a separate section within your overall financial accounting policy. There is no single approved form. The financial accounting policy has its own rules: from 1 January 2027 they are set by NSFO No. 2; NSBU No. 1 loses force on the same date (Order of the Ministry of Economy and Finance No. 392, which approved NSFO No. 1). NSFO No. 2 does not apply to public interest entities and budget organisations.",
           "Fiscal Focus in Uzbekistan: Uzbekistan's accounting standards often have a strong fiscal orientation. Many organisations incorporate methods that bring accounting and tax data closer — a practice generally supported by tax authorities.",
         ],
       },
@@ -124,7 +124,7 @@ const article: Record<string, LocalizedArticle> = {
       ],
       points: [
         "Все налогоплательщики Узбекистана — юридические лица и индивидуальные предприниматели — обязаны утвердить учётную политику для целей налогообложения.",
-        "Политика утверждается приказом или распоряжением руководителя и не меняется в течение календарного года, кроме случаев изменения налогового законодательства или условий налогообложения, и только в затронутой части (ст. 77 НК).",
+        "Политика утверждается в произвольной форме и не меняется в течение календарного года, кроме случаев изменения налогового законодательства или условий налогообложения, и только в затронутой части (ст. 77 НК).",
         "Статья 77 перечисляет обязательное содержание политики, в том числе налоговые регистры, ответственных лиц, раздельный учёт, методы отнесения затрат и зачёта НДС, хеджирование и амортизацию; перенос убытков, резервы расходов и хранение документов полезно описать дополнительно.",
         "Единой утверждённой формы нет: политика может быть отдельным документом или разделом общей учётной политики.",
       ],
@@ -194,9 +194,9 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul",
         items: [
-          "Утверждение и изменения: политика утверждается приказом или распоряжением руководителя. В течение календарного года она не меняется, кроме случаев изменения налогового законодательства или условий налогообложения, и только в той части, которая обусловлена этими изменениями (ст. 77 НК). Способы учёта, выбранные при формировании политики, применяются с 1 января года, следующего за годом её утверждения. Изменение законодательства о бухгалтерском учёте — основание для изменения бухгалтерской учётной политики (п. 52 НСБУ № 1), а не налоговой.",
+          "Утверждение и изменения: особой формы Налоговый кодекс не требует — политика утверждается в произвольной форме (ст. 77 НК), а разработку учётной политики обязан обеспечить руководитель (ст. 11 Закона «О бухгалтерском учёте»). На практике её обычно вводят приказом руководителя. В течение календарного года она не меняется, кроме случаев изменения налогового законодательства или условий налогообложения, и только в той части, которая обусловлена этими изменениями (ст. 77 НК). Способы учёта, выбранные при формировании политики, применяются с 1 января года, следующего за годом её утверждения. Для бухгалтерской учётной политики действует своё правило: по НСФО № 2 (п. 15) её меняют, только если этого требует стандарт или изменение даёт более уместную и надёжную информацию в финансовой отчётности.",
           "Новые организации: вновь созданное юридическое лицо или постоянное учреждение иностранного юридического лица принимает решение о способах налогового учёта в течение первого отчётного периода после создания (ст. 77 НК).",
-          "Интеграция с учётной политикой по бухучёту: политика может быть отдельным документом или входить отдельным разделом в общую учётную политику. Единой утверждённой формы не существует. Для бухгалтерской учётной политики действуют свои правила: новая компания утверждает её не позднее 90 дней со дня государственной регистрации (п. 51 НСБУ № 1), а с 1 января 2027 года эти правила переходят в НСФО № 2.",
+          "Интеграция с учётной политикой по бухучёту: политика может быть отдельным документом или входить отдельным разделом в общую учётную политику. Единой утверждённой формы не существует. Для бухгалтерской учётной политики действуют свои правила: с 1 января 2027 года их устанавливает НСФО № 2, а НСБУ № 1 с этой даты утрачивает силу (приказ Министерства экономики и финансов № 392 об утверждении НСФО № 1). Организации общественного значения и бюджетные организации НСФО № 2 не применяют.",
           "Фискальная направленность в Узбекистане: стандарты бухгалтерского учёта Узбекистана часто имеют выраженную фискальную ориентацию. Многие организации внедряют методы, сближающие данные бухгалтерского и налогового учёта — практика, в целом поддерживаемая налоговыми органами.",
         ],
       },
@@ -236,7 +236,7 @@ const article: Record<string, LocalizedArticle> = {
       ],
       points: [
         "Oʻzbekistondagi barcha soliq toʻlovchilar — yuridik shaxslar ham, yakka tartibdagi tadbirkorlar ham — soliq maqsadlaridagi hisob siyosatini tasdiqlashi shart.",
-        "Siyosat kompaniya rahbarining buyrugʻi yoki koʻrsatmasi bilan tasdiqlanadi va kalendar yili davomida oʻzgartirilmaydi; soliq qonunchiligi yoki soliq solish shartlari oʻzgargan hollar bundan mustasno va bunda faqat tegishli qismi oʻzgartiriladi (Soliq kodeksi, 77-modda).",
+        "Siyosat erkin shaklda tasdiqlanadi va kalendar yili davomida oʻzgartirilmaydi; soliq qonunchiligi yoki soliq solish shartlari oʻzgargan hollar bundan mustasno va bunda faqat tegishli qismi oʻzgartiriladi (Soliq kodeksi, 77-modda).",
         "77-modda siyosatning majburiy mazmunini belgilaydi, jumladan soliq registrlari, masʼul shaxslar, alohida hisob, xarajatlarni taqsimlash va QQSni hisobga olish usullari, xedjlash va amortizatsiya; zararlarni oʻtkazish, xarajat zaxiralari va hujjatlarni saqlashni qoʻshimcha ravishda yoritish foydali.",
         "Yagona tasdiqlangan shakl yoʻq: siyosat alohida hujjat yoki umumiy moliyaviy hisob siyosatining alohida boʻlimi boʻlishi mumkin.",
       ],
@@ -306,9 +306,9 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul",
         items: [
-          "Tasdiqlash va oʻzgartirishlar: siyosat kompaniya rahbarining buyrugʻi yoki koʻrsatmasi bilan tasdiqlanadi. Kalendar yili davomida u oʻzgartirilmaydi; istisno faqat soliq qonunchiligi yoki soliq solish shartlari oʻzgarganda va faqat shu oʻzgarishlar taqozo etgan qismda qilinadi (Soliq kodeksi, 77-modda). Siyosatni shakllantirishda tanlangan hisob usullari u tasdiqlangan yildan keyingi yilning 1-yanvaridan qoʻllaniladi. Buxgalteriya hisobi toʻgʻrisidagi qonunchilikning oʻzgarishi soliq siyosatini emas, buxgalteriya hisob siyosatini oʻzgartirish uchun asos boʻladi (BHMS № 1, 52-band).",
+          "Tasdiqlash va oʻzgartirishlar: Soliq kodeksi maxsus shakl talab qilmaydi — siyosat erkin shaklda tasdiqlanadi (77-modda), hisob siyosatini ishlab chiqishni esa rahbar taʼminlashi shart (“Buxgalteriya hisobi toʻgʻrisida”gi Qonun, 11-modda). Amalda u odatda rahbar buyrugʻi bilan joriy etiladi. Kalendar yili davomida u oʻzgartirilmaydi; istisno faqat soliq qonunchiligi yoki soliq solish shartlari oʻzgarganda va faqat shu oʻzgarishlar taqozo etgan qismda qilinadi (Soliq kodeksi, 77-modda). Siyosatni shakllantirishda tanlangan hisob usullari u tasdiqlangan yildan keyingi yilning 1-yanvaridan qoʻllaniladi. Buxgalteriya hisob siyosati uchun oʻz qoidasi bor: Moliyaviy hisobotning milliy standarti (MHMS) № 2 ga (15-band) koʻra u faqat biror standart talab qilsa yoki oʻzgarish moliyaviy hisobotlarda yanada oʻrinli va ishonchli maʼlumot bersa oʻzgartiriladi.",
           "Yangi tashkilotlar: yangi tashkil etilgan yuridik shaxs yoki chet el yuridik shaxsining doimiy muassasasi soliq hisobini yuritish usullari toʻgʻrisida tashkil etilganidan keyingi birinchi hisobot davri mobaynida qaror qabul qiladi (Soliq kodeksi, 77-modda).",
-          "Moliyaviy hisob siyosati bilan integratsiya: siyosat alohida hujjat yoki umumiy moliyaviy hisob siyosatining alohida boʻlimi sifatida boʻlishi mumkin. Yagona tasdiqlangan shakl mavjud emas. Buxgalteriya hisob siyosati uchun oʻz qoidalari bor: yangi kompaniya uni davlat roʻyxatidan oʻtgan kundan boshlab 90 kundan kechiktirmay tasdiqlaydi (BHMS № 1, 51-band), 2027-yil 1-yanvardan esa bu qoidalar Moliyaviy hisobotning milliy standarti № 2 ga oʻtadi.",
+          "Moliyaviy hisob siyosati bilan integratsiya: siyosat alohida hujjat yoki umumiy moliyaviy hisob siyosatining alohida boʻlimi sifatida boʻlishi mumkin. Yagona tasdiqlangan shakl mavjud emas. Buxgalteriya hisob siyosati uchun oʻz qoidalari bor: 2027-yil 1-yanvardan ularni MHMS № 2 belgilaydi, BHMS № 1 esa shu sanadan oʻz kuchini yoʻqotadi (Iqtisodiyot va moliya vazirligining MHMS № 1 ni tasdiqlash haqidagi 392-son buyrugʻi). Jamoat ahamiyatiga ega tashkilotlar va budjet tashkilotlari MHMS № 2 ni qoʻllamaydi.",
           "Oʻzbekistonda fiskal yoʻnaltirilganlik: Oʻzbekistonning buxgalteriya standartlari koʻpincha kuchli fiskal yoʻnalishga ega. Koʻplab tashkilotlar buxgalteriya va soliq maʼlumotlarini yaqinlashtiradigan usullarni qoʻllaydi — bu amaliyot odatda soliq organlari tomonidan qoʻllab-quvvatlanadi.",
         ],
       },

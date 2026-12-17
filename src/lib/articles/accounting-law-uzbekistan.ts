@@ -10,7 +10,7 @@ const article: Record<string, LocalizedArticle> = {
         { value: "ZRU-404", label: "Law of 13 April 2016 \"On Accounting\"" },
         { value: "31 December", label: "Reporting date; the reporting period is the calendar year" },
         { value: "1 March", label: "Deadline for annual statements under national standards; IFRS statements are due by 1 May" },
-        { value: "3–7 BCV", label: "Fine on officials for a first accounting offence, rising to 7–10 BCV for a repeat within one year" },
+        { value: "3–7 BCV", label: "Fine on officials for a first accounting offence (about $110–260), rising to 7–10 BCV (about $260–370) for a repeat within one year" },
       ],
       points: [
         "Every legal entity registered in Uzbekistan must keep accounting records, including its subsidiaries, representative offices, branches and other structural subdivisions inside or outside Uzbekistan.",
@@ -41,7 +41,7 @@ const article: Record<string, LocalizedArticle> = {
           "Presidential Resolution No. PP-419 of 10 November 2022 \"On measures to optimise reporting and archival document storage procedures\"",
           "Presidential Resolution No. PP-282 of 15 September 2025 on improving the financial accounting system in line with international requirements and standards",
           "Regulation on the deadlines for submission, structure and content of financial statements (Order No. 181 of the Minister of Economy and Finance of 8 October 2024, reg. No. 3567)",
-          "National accounting standards (NSBU) No. 1, No. 19, No. 21 (chart of accounts, Order No. 191 of 14 November 2024) and No. 22",
+          "National accounting standards (NSBU) No. 19, No. 21 (chart of accounts, Order No. 191 of 14 November 2024) and No. 22; NSBU No. 1 lost force on 1 January 2027 and is replaced by NSFO No. 1",
           "National financial reporting standards (NSFO) No. 1 and No. 2, in force from 1 January 2027",
         ],
       },
@@ -164,7 +164,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "p" as const,
-        text: "Since 17 December 2025, full IFRS is mandatory for public-interest entities: listed companies, banks and other financial organisations, investment funds, exchanges, large enterprises with a state share and large private companies, all entered in a register kept by the Ministry of Economy and Finance (PP-282). Joint-stock companies outside the register must still publish IFRS statements audited under International Standards on Auditing under Art. 102 of the JSC Law, until that law is amended. Any company may move to IFRS voluntarily. From 1 January 2027, other companies apply national financial reporting standards (NSFO) No. 1 and No. 2, based on IFRS for SMEs, together with the remaining NSBU. Companies subject to mandatory audit file a copy of the audit report with the tax authority no later than 15 June (Art. 35 of Law No. ZRU-677).",
+        text: "Under PP-282, in force since 17 December 2025, full IFRS is mandatory for public-interest entities. These are businesses with high social and economic impact because of their type of activity and/or the size of their assets; the Ministry of Economy and Finance and the Central Bank set the criteria. Qualifying entities are entered in a register each year by 1 July: by the Ministry, or by the Central Bank for the organisations it supervises. A public-interest entity keeps its accounts under IFRS from 1 January of the year after it enters the register, and publishes its first IFRS statements with the audit report for the second year, unless other legislation set an earlier transition. Joint-stock companies outside the register must still publish IFRS statements audited under International Standards on Auditing under Art. 102 of the JSC Law, until that law is amended. Any company may move to IFRS voluntarily. From 1 January 2027, other companies apply national financial reporting standards (NSFO) No. 1 and No. 2, based on IFRS for SMEs, together with the remaining NSBU. Companies subject to mandatory audit file a copy of the audit report with the tax authority no later than 15 June (Art. 35 of Law No. ZRU-677).",
       },
       { type: "h2" as const, text: "Regulation" },
       {
@@ -173,7 +173,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "p" as const,
-        text: "Accounting for budget organisations and state-targeted funds is regulated by budget legislation and supervised by the Ministry of Economy and Finance. Accounting for banks and other credit organisations is regulated by the Central Bank of the Republic of Uzbekistan, which sets the applicable rules. Commercial banks are public-interest entities and must apply IFRS (PP-282).",
+        text: "Accounting for budget organisations and state-targeted funds is regulated by budget legislation and supervised by the Ministry of Economy and Finance. Accounting for banks and other credit organisations is regulated by the Central Bank of the Republic of Uzbekistan, which sets the applicable rules. Organisations supervised by the Central Bank that meet the public-interest criteria are entered in the register by the Central Bank itself (PP-282).",
       },
       { type: "h2" as const, text: "Recent reform: reduced reporting obligations" },
       {
@@ -187,7 +187,7 @@ const article: Record<string, LocalizedArticle> = {
           "Financial, tax, and statistical reports submitted electronically from 1 January 2022 onwards, and documents processed electronically through tax authority systems, no longer need to be archived.",
           "From 1 January 2023, entities no longer submit quarterly financial statements to the tax and statistics authorities. Art. 25 of ZRU-404 was not amended, but Regulation reg. No. 3567 sets only annual deadlines.",
           "Turnover tax payers at a fixed rate were exempt from submitting annual financial statements to the tax authorities from 2023 until 1 January 2026 (PP-419 as amended by PP-455 of 25 December 2024). The exemption has ended, and they file again for the 2026 reporting year.",
-          "From 1 May 2023, businesses whose founders are Uzbek residents may open bank accounts remotely; and utility and telecoms contracts may be executed electronically.",
+          "From 1 May 2023, businesses whose participants are Uzbek residents may open bank accounts remotely; and utility and telecoms contracts may be executed electronically.",
           "From 1 January 2023, nine forms of statistical reporting have been abolished, including forms on exchange activity, labour conditions, wage distribution, commercial bank activity, and insurance organisations.",
           "Private archives providing electronic archiving services no longer require a licence — notification to the competent authority is sufficient.",
         ],
@@ -200,8 +200,8 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul" as const,
         items: [
-          "First offence: fine of 3 to 7 times the base calculation value imposed on officials.",
-          "Repeat offence within one year: fine of 7 to 10 times the base calculation value imposed on officials.",
+          "First offence: fine of 3 to 7 times the base calculation value (about $110–260) imposed on officials.",
+          "Repeat offence within one year: fine of 7 to 10 times the base calculation value (about $260–370) imposed on officials.",
         ],
       },
       { type: "h2" as const, text: "How Advizen can help" },
@@ -225,7 +225,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "What are the penalties for accounting violations in Uzbekistan?",
-        answer: "Failure by the director or accounting officials to fulfil their statutory obligations — including failure to ensure accuracy of accounting data and financial statements, or failure to conduct required inventories — constitutes an administrative offence under Art. 175-1 of the Code of Administrative Responsibility: first offence, a fine of 3 to 7 times the base calculation value on officials; repeat offence within one year, a fine of 7 to 10 times the base calculation value on officials.",
+        answer: "Failure by the director or accounting officials to fulfil their statutory obligations — including failure to ensure accuracy of accounting data and financial statements, or failure to conduct required inventories — constitutes an administrative offence under Art. 175-1 of the Code of Administrative Responsibility: first offence, a fine of 3 to 7 times the base calculation value (about $110–260) on officials; repeat offence within one year, a fine of 7 to 10 times the base calculation value (about $260–370) on officials.",
       },
     ],
   },
@@ -238,7 +238,7 @@ const article: Record<string, LocalizedArticle> = {
         { value: "ЗРУ-404", label: "Закон от 13 апреля 2016 года «О бухгалтерском учёте»" },
         { value: "31 декабря", label: "Отчётная дата; отчётный период — календарный год" },
         { value: "1 марта", label: "Срок сдачи годовой отчётности по национальным стандартам; отчётность по МСФО сдаётся до 1 мая" },
-        { value: "3–7 БРВ", label: "Штраф на должностных лиц за первое нарушение, при повторном в течение года — 7–10 БРВ" },
+        { value: "3–7 БРВ", label: "Штраф на должностных лиц за первое нарушение (около $110–260), при повторном в течение года — 7–10 БРВ (около $260–370)" },
       ],
       points: [
         "Каждое юридическое лицо, зарегистрированное в Узбекистане, обязано вести бухгалтерский учёт, включая дочерние организации, представительства, филиалы и иные структурные подразделения в Узбекистане и за его пределами.",
@@ -269,7 +269,7 @@ const article: Record<string, LocalizedArticle> = {
           "Постановление Президента № ПП-419 от 10 ноября 2022 года «О мерах по оптимизации порядка отчётности и хранения архивных документов»",
           "Постановление Президента № ПП-282 от 15 сентября 2025 года о совершенствовании системы финансового учёта в соответствии с международными требованиями и стандартами",
           "Положение о сроках представления финансовой отчётности, её структуре и содержании (приказ Министра экономики и финансов № 181 от 8 октября 2024 года, рег. № 3567)",
-          "НСБУ № 1, № 19, № 21 (план счетов, приказ № 191 от 14 ноября 2024 года) и № 22",
+          "НСБУ № 19, № 21 (план счетов, приказ № 191 от 14 ноября 2024 года) и № 22; НСБУ № 1 утратил силу с 1 января 2027 года, его заменил НСФО № 1",
           "Национальные стандарты финансовой отчётности (НСФО) № 1 и № 2, действующие с 1 января 2027 года",
         ],
       },
@@ -392,7 +392,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "p" as const,
-        text: "С 17 декабря 2025 года полные МСФО обязательны для организаций общественного интереса (ОЗО): котируемых компаний, банков и других финансовых организаций, инвестиционных фондов, бирж, крупных предприятий с долей государства и крупных частных компаний, внесённых в реестр Министерства экономики и финансов (ПП-282). Акционерные общества вне реестра по-прежнему обязаны публиковать МСФО-отчётность с аудитом по международным стандартам аудита по ст. 102 Закона об акционерных обществах, пока этот закон не изменён. Любая компания может перейти на МСФО добровольно. С 1 января 2027 года остальные компании применяют национальные стандарты финансовой отчётности (НСФО) № 1 и № 2 на основе МСФО для МСП вместе с оставшимися НСБУ. Организации, подлежащие обязательному аудиту, представляют копию аудиторского заключения в налоговый орган не позднее 15 июня (ст. 35 ЗРУ-677).",
+        text: "По ПП-282, действующему с 17 декабря 2025 года, полные МСФО обязательны для общественно значимых организаций (ОЗО). Это субъекты предпринимательства с высоким социальным и экономическим влиянием в силу вида деятельности и (или) размера активов; критерии определяют Министерство экономики и финансов и Центральный банк. Такие организации ежегодно до 1 июля вносятся в реестр: Министерством, а поднадзорные Центральному банку — самим Центральным банком. ОЗО ведёт учёт по МСФО с 1 января года, следующего за включением в реестр, а первую отчётность по МСФО с аудиторским заключением составляет и публикует по итогам второго года, если законодательство не установило для неё более ранний срок перехода. Акционерные общества вне реестра по-прежнему обязаны публиковать МСФО-отчётность с аудитом по международным стандартам аудита по ст. 102 Закона об акционерных обществах, пока этот закон не изменён. Любая компания может перейти на МСФО добровольно. С 1 января 2027 года остальные компании применяют национальные стандарты финансовой отчётности (НСФО) № 1 и № 2 на основе МСФО для МСП вместе с оставшимися НСБУ. Организации, подлежащие обязательному аудиту, представляют копию аудиторского заключения в налоговый орган не позднее 15 июня (ст. 35 ЗРУ-677).",
       },
       { type: "h2" as const, text: "Регулирование" },
       {
@@ -401,7 +401,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "p" as const,
-        text: "Учёт в бюджетных организациях и государственных целевых фондах регулируется бюджетным законодательством под надзором Министерства экономики и финансов. Учёт в банках и иных кредитных организациях регулируется Центральным банком Республики Узбекистан, который устанавливает применимые правила. Коммерческие банки относятся к организациям общественного интереса и обязаны применять МСФО (ПП-282).",
+        text: "Учёт в бюджетных организациях и государственных целевых фондах регулируется бюджетным законодательством под надзором Министерства экономики и финансов. Учёт в банках и иных кредитных организациях регулируется Центральным банком Республики Узбекистан, который устанавливает применимые правила. Поднадзорные Центральному банку организации, соответствующие критериям ОЗО, вносит в реестр сам Центральный банк (ПП-282).",
       },
       { type: "h2" as const, text: "Последняя реформа: сокращение обязательств по отчётности" },
       {
@@ -415,7 +415,7 @@ const article: Record<string, LocalizedArticle> = {
           "Финансовая, налоговая и статистическая отчётность, представленная в электронной форме с 1 января 2022 года, и документы, обработанные электронно через системы налоговых органов, более не подлежат архивному хранению.",
           "С 1 января 2023 года организации не представляют квартальную финансовую отчётность в налоговые и статистические органы. Статья 25 ЗРУ-404 не изменена, но Положение рег. № 3567 устанавливает только годовые сроки.",
           "Плательщики налога с оборота по фиксированной ставке были освобождены от представления годовой финансовой отчётности в налоговые органы с 2023 года до 1 января 2026 года (ПП-419 в редакции ПП-455 от 25 декабря 2024 года). Освобождение закончилось, и за 2026 отчётный год они снова сдают отчётность.",
-          "С 1 мая 2023 года предприятия, учредители которых являются резидентами Узбекистана, могут открывать банковские счета удалённо; договоры на коммунальные услуги и услуги связи могут заключаться в электронной форме.",
+          "С 1 мая 2023 года предприятия, участники которых являются резидентами Узбекистана, могут открывать банковские счета удалённо; договоры на коммунальные услуги и услуги связи могут заключаться в электронной форме.",
           "С 1 января 2023 года отменены девять форм статистической отчётности, в том числе по биржевой деятельности, условиям труда, распределению заработной платы, деятельности коммерческих банков и страховых организаций.",
           "Частные архивы, оказывающие услуги по электронному архивированию, более не нуждаются в лицензии — достаточно уведомления в компетентный орган.",
         ],
@@ -428,8 +428,8 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul" as const,
         items: [
-          "Первое нарушение: штраф в размере от 3 до 7 базовых расчётных величин, налагаемый на должностных лиц.",
-          "Повторное нарушение в течение одного года: штраф в размере от 7 до 10 базовых расчётных величин, налагаемый на должностных лиц.",
+          "Первое нарушение: штраф в размере от 3 до 7 базовых расчётных величин (около $110–260), налагаемый на должностных лиц.",
+          "Повторное нарушение в течение одного года: штраф в размере от 7 до 10 базовых расчётных величин (около $260–370), налагаемый на должностных лиц.",
         ],
       },
       { type: "h2" as const, text: "Чем может помочь Advizen" },
@@ -453,7 +453,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "Какова ответственность за нарушения в области бухгалтерского учёта в Узбекистане?",
-        answer: "Неисполнение руководителем или должностными лицами бухгалтерской службы возложенных обязанностей — включая необеспечение достоверности учётных данных и финансовой отчётности или непроведение инвентаризации — является административным правонарушением по ст. 175-1 Кодекса об административной ответственности: первое нарушение — штраф от 3 до 7 БРВ на должностных лиц; повторное нарушение в течение одного года — штраф от 7 до 10 БРВ на должностных лиц.",
+        answer: "Неисполнение руководителем или должностными лицами бухгалтерской службы возложенных обязанностей — включая необеспечение достоверности учётных данных и финансовой отчётности или непроведение инвентаризации — является административным правонарушением по ст. 175-1 Кодекса об административной ответственности: первое нарушение — штраф от 3 до 7 БРВ (около $110–260) на должностных лиц; повторное нарушение в течение одного года — штраф от 7 до 10 БРВ (около $260–370) на должностных лиц.",
       },
     ],},
   uz: {
@@ -465,7 +465,7 @@ const article: Record<string, LocalizedArticle> = {
         { value: "OʻRQ-404", label: "2016-yil 13-apreldagi «Buxgalteriya hisobi toʻgʻrisida»gi Qonun" },
         { value: "31-dekabr", label: "Hisobot sanasi; hisobot davri — kalendar yil" },
         { value: "1-mart", label: "Milliy standartlar boʻyicha yillik hisobot topshirish muddati; MHXS boʻyicha hisobot 1-maygacha topshiriladi" },
-        { value: "3–7 BHM", label: "Birinchi huquqbuzarlik uchun mansabdor shaxslarga jarima, bir yil ichida takrorlansa — 7–10 BHM" },
+        { value: "3–7 BHM", label: "Birinchi huquqbuzarlik uchun mansabdor shaxslarga jarima (taxminan $110–260), bir yil ichida takrorlansa — 7–10 BHM (taxminan $260–370)" },
       ],
       points: [
         "Oʻzbekistonda roʻyxatdan oʻtgan har bir yuridik shaxs, jumladan uning shoʻba korxonalari, vakolatxonalari, filiallari va Oʻzbekiston ichida yoki tashqarisidagi boshqa tarkibiy boʻlinmalari buxgalteriya hisobini yuritishi shart.",
@@ -496,7 +496,7 @@ const article: Record<string, LocalizedArticle> = {
           "2022-yil 10-noyabrdagi «Hisobot va arxiv hujjatlarini saqlash tartibini optimallashtirish chora-tadbirlari toʻgʻrisida»gi Prezidentning PQ-419-son qarori",
           "2025-yil 15-sentabrdagi «Moliyaviy hisob tizimini xalqaro talab va standartlarga muvofiq takomillashtirish chora-tadbirlari toʻgʻrisida»gi Prezidentning PQ-282-son qarori",
           "Moliyaviy hisobotni taqdim etish muddatlari, uning tuzilishi va mazmuni toʻgʻrisidagi nizom (Iqtisodiyot va moliya vazirining 2024-yil 8-oktabrdagi 181-son buyrugʻi, roʻyxat raqami 3567)",
-          "BHMS № 1, № 19, № 21 (hisobvaraqlar rejasi, 2024-yil 14-noyabrdagi 191-son buyruq) va № 22",
+          "BHMS № 19, № 21 (hisobvaraqlar rejasi, 2024-yil 14-noyabrdagi 191-son buyruq) va № 22; BHMS № 1 2027-yil 1-yanvardan kuchini yoʻqotgan, uning oʻrniga MHMS № 1 qoʻllaniladi",
           "Moliyaviy hisobotning milliy standartlari № 1 va № 2 (2027-yil 1-yanvardan kuchga kiradi)",
         ],
       },
@@ -619,7 +619,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "p" as const,
-        text: "2025-yil 17-dekabrdan toʻliq MHXS jamoat ahamiyatiga molik tashkilotlar uchun majburiy: bular birjada kotirovka qilinadigan kompaniyalar, banklar va boshqa moliya tashkilotlari, investitsiya fondlari, birjalar, davlat ulushi boʻlgan yirik korxonalar va yirik xususiy kompaniyalar boʻlib, ular Iqtisodiyot va moliya vazirligi yuritadigan reyestrga kiritiladi (PQ-282). Reyestrga kirmagan aksiyadorlik jamiyatlari Aksiyadorlik jamiyatlari toʻgʻrisidagi qonunning 102-moddasiga koʻra, ushbu qonun oʻzgartirilmaguncha, xalqaro audit standartlari boʻyicha auditdan oʻtkazilgan MHXS hisobotini eʼlon qilishi shart. Har qanday kompaniya MHXSga ixtiyoriy ravishda oʻtishi mumkin. 2027-yil 1-yanvardan boshqa kompaniyalar kichik va oʻrta biznes uchun MHXS asosidagi moliyaviy hisobotning milliy standartlari № 1 va № 2 ni qolgan BHMSlar bilan birga qoʻllaydi. Majburiy auditga tortiladigan tashkilotlar auditorlik xulosasining nusxasini soliq organiga 15-iyundan kechiktirmay taqdim etadi (OʻRQ-677, 35-modda).",
+        text: "2025-yil 17-dekabrdan kuchga kirgan PQ-282 ga koʻra toʻliq MHXS jamoat ahamiyatiga ega tashkilotlar uchun majburiy. Bular faoliyat turi va (yoki) aktivlari hajmi sababli yuqori ijtimoiy va iqtisodiy taʼsirga ega tadbirkorlik subyektlari; mezonlarni Iqtisodiyot va moliya vazirligi Markaziy bank bilan birgalikda belgilaydi. Bunday tashkilotlar har yili 1-iyulga qadar reyestrga kiritiladi: vazirlik tomonidan, Markaziy bank nazoratidagi tashkilotlar esa Markaziy bank tomonidan. Jamoat ahamiyatiga ega tashkilot reyestrga kiritilgan yildan keyingi yilning 1-yanvaridan buxgalteriya hisobini MHXS asosida yuritadi, ikkinchi yil yakunlari boʻyicha esa MHXS boʻyicha moliyaviy hisobotni auditorlik xulosasi bilan tuzadi va eʼlon qiladi, agar qonunchilikda undan oldingi muddat belgilanmagan boʻlsa. Reyestrga kirmagan aksiyadorlik jamiyatlari Aksiyadorlik jamiyatlari toʻgʻrisidagi qonunning 102-moddasiga koʻra, ushbu qonun oʻzgartirilmaguncha, xalqaro audit standartlari boʻyicha auditdan oʻtkazilgan MHXS hisobotini eʼlon qilishi shart. Har qanday kompaniya MHXSga ixtiyoriy ravishda oʻtishi mumkin. 2027-yil 1-yanvardan boshqa kompaniyalar kichik va oʻrta biznes uchun MHXS asosidagi moliyaviy hisobotning milliy standartlari № 1 va № 2 ni qolgan BHMSlar bilan birga qoʻllaydi. Majburiy auditga tortiladigan tashkilotlar auditorlik xulosasining nusxasini soliq organiga 15-iyundan kechiktirmay taqdim etadi (OʻRQ-677, 35-modda).",
       },
       { type: "h2" as const, text: "Tartibga solish" },
       {
@@ -628,7 +628,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "p" as const,
-        text: "Byudjet tashkilotlari va davlat maqsadli jamgʻarmalaridagi hisob byudjet qonunchiligi bilan tartibga solinadi va Iqtisodiyot va moliya vazirligi nazorati ostida amalga oshiriladi. Banklar va boshqa kredit tashkilotlaridagi hisob Oʻzbekiston Respublikasi Markaziy banki tomonidan tartibga solinadi, u amaldagi qoidalarni belgilaydi. Tijorat banklari jamoat ahamiyatiga molik tashkilotlar hisoblanadi va MHXSni qoʻllashi shart (PQ-282).",
+        text: "Byudjet tashkilotlari va davlat maqsadli jamgʻarmalaridagi hisob byudjet qonunchiligi bilan tartibga solinadi va Iqtisodiyot va moliya vazirligi nazorati ostida amalga oshiriladi. Banklar va boshqa kredit tashkilotlaridagi hisob Oʻzbekiston Respublikasi Markaziy banki tomonidan tartibga solinadi, u amaldagi qoidalarni belgilaydi. Markaziy bank nazoratidagi va jamoat ahamiyatiga ega tashkilot mezonlariga mos tashkilotlarni reyestrga Markaziy bankning oʻzi kiritadi (PQ-282).",
       },
       { type: "h2" as const, text: "Soʻnggi islohot: hisobot majburiyatlarining qisqarishi" },
       {
@@ -642,7 +642,7 @@ const article: Record<string, LocalizedArticle> = {
           "2022-yil 1-yanvardan boshlab elektron shaklda taqdim etilgan moliyaviy, soliq va statistik hisobotlar va soliq organlari tizimlari orqali elektron qayta ishlangan hujjatlar endi arxivlanishi shart emas.",
           "2023-yil 1-yanvardan tashkilotlar soliq va statistika organlariga choraklik moliyaviy hisobot taqdim etmaydi. OʻRQ-404 ning 25-moddasi oʻzgartirilmagan, biroq 3567-son bilan roʻyxatga olingan Nizom faqat yillik muddatlarni belgilaydi.",
           "Qatʼiy belgilangan stavkada aylanma soliq toʻlovchilar 2023-yildan 2026-yil 1-yanvargacha soliq organlariga yillik moliyaviy hisobot taqdim etishdan ozod qilingan edi (2024-yil 25-dekabrdagi PQ-455 tahriridagi PQ-419). Bu imtiyoz tugadi va ular 2026 hisobot yili uchun hisobotni yana taqdim etadi.",
-          "2023-yil 1-maydan taʼsischilari Oʻzbekiston rezidentlari boʻlgan korxonalar bank hisobvaraqlarini masofadan turib ochishlari mumkin; kommunal va aloqa shartnomalari elektron shaklda imzolanishi mumkin.",
+          "2023-yil 1-maydan ishtirokchilari Oʻzbekiston rezidentlari boʻlgan korxonalar bank hisobvaraqlarini masofadan turib ochishlari mumkin; kommunal va aloqa shartnomalari elektron shaklda imzolanishi mumkin.",
           "2023-yil 1-yanvardan toʻqqizta statistik hisobot shakli, jumladan birja faoliyati, mehnat sharoitlari, ish haqini taqsimlash, tijorat banklari va sugʻurta tashkilotlari faoliyati boʻyicha shakllar bekor qilindi.",
           "Elektron arxivlash xizmatlarini koʻrsatuvchi xususiy arxivlar endi litsenziyaga muhtoj emas — vakolatli organga xabarnoma yuborish yetarli.",
         ],
@@ -655,8 +655,8 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul" as const,
         items: [
-          "Birinchi huquqbuzarlik: mansabdor shaxslarga bazaviy hisoblash miqdorining 3 dan 7 baravarigacha jarima.",
-          "Bir yil ichida takroriy huquqbuzarlik: mansabdor shaxslarga bazaviy hisoblash miqdorining 7 dan 10 baravarigacha jarima.",
+          "Birinchi huquqbuzarlik: mansabdor shaxslarga bazaviy hisoblash miqdorining 3 dan 7 baravarigacha (taxminan $110–260) jarima.",
+          "Bir yil ichida takroriy huquqbuzarlik: mansabdor shaxslarga bazaviy hisoblash miqdorining 7 dan 10 baravarigacha (taxminan $260–370) jarima.",
         ],
       },
       { type: "h2" as const, text: "Advizen qanday yordam bera oladi" },
@@ -680,7 +680,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "Oʻzbekistonda buxgalteriya hisobi buzilishlari uchun qanday jarimalar qoʻllaniladi?",
-        answer: "Rahbar yoki buxgalteriya xizmati mansabdor shaxslari tomonidan majburiyatlarning bajarilmasligi — jumladan hisob maʼlumotlari va moliyaviy hisobotning ishonchliligini taʼminlamaslik yoki inventarizatsiyani oʻtkazmaslik — Maʼmuriy javobgarlik toʻgʻrisidagi kodeksning 175-1-moddasiga muvofiq maʼmuriy huquqbuzarlik hisoblanadi: birinchi huquqbuzarlik — mansabdor shaxslarga bazaviy hisoblash miqdorining 3 dan 7 baravarigacha jarima; bir yil ichida takroriy huquqbuzarlik — 7 dan 10 baravarigacha jarima.",
+        answer: "Rahbar yoki buxgalteriya xizmati mansabdor shaxslari tomonidan majburiyatlarning bajarilmasligi — jumladan hisob maʼlumotlari va moliyaviy hisobotning ishonchliligini taʼminlamaslik yoki inventarizatsiyani oʻtkazmaslik — Maʼmuriy javobgarlik toʻgʻrisidagi kodeksning 175-1-moddasiga muvofiq maʼmuriy huquqbuzarlik hisoblanadi: birinchi huquqbuzarlik — mansabdor shaxslarga bazaviy hisoblash miqdorining 3 dan 7 baravarigacha (taxminan $110–260) jarima; bir yil ichida takroriy huquqbuzarlik — 7 dan 10 baravarigacha (taxminan $260–370) jarima.",
       },
     ],
   },
