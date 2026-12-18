@@ -1,0 +1,85 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Закон «О лицензировании, разрешительных и уведомительных процедурах» ЗРУ-701, ст. 5, 13, 16, 28, 28¹, 29, 36, 38, 52, 55, приложения 1 и 3; ГК, ст. 53",
+  "slides": [
+    {
+      "kicker": "Разрешения",
+      "title": "Лицензия или **уведомление**",
+      "text": "Как понять, что нужно вашему бизнесу",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two plain white ceramic trays side by side on a pale oak table, one holding a blank card, the other empty, and one translucent deep burgundy-red glass arrow-shaped paperweight pointing between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Три **режима**",
+      "text": "Лицензия, разрешительный документ и уведомление. Для каждого в законе свой закрытый перечень видов деятельности. Если вашего вида нет ни в одном, этот закон ничего получать не требует",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: three plain light wooden boxes of different heights in a row on a pale stone surface, the middle one made of translucent deep burgundy-red glass. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Когда нужна **лицензия**",
+      "text": "Там, где ошибка может навредить людям или среде: частные школы и вузы, туризм, медицина, аптеки, алкоголь, банки. Орган решает до 20 рабочих дней, если для вида не установлен иной срок",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank certificate in a simple pale wooden frame standing on a light oak desk, with one translucent deep burgundy-red glass seal-shaped paperweight in front of it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Орган **молчит**",
+      "text": "Если в срок нет ни лицензии, ни отказа, можно начинать работу после уплаты пошлины через систему «Лицензия». За работу без лицензии вас не накажут, отвечает орган",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: an open plain white envelope with a blank card on a pale oak table, a small brass desk bell and one translucent deep burgundy-red glass hourglass with the sand fully run out. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Отказ**",
+      "text": "Отказать можно только по основаниям из закона, например неполный пакет документов или несоответствие требованиям. Отказ из «нецелесообразности» запрещён, устранимые недочёты можно исправить",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank document with one corner folded on a pale stone surface and one translucent deep burgundy-red glass eraser lying across it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Уведомление**",
+      "text": "Одобрения не нужно: отправляете уведомление и работаете. Сбор до 50% БРВ (около $18). Так работают, например, курсы, общепит с 23:00 до 06:00, ветклиники, продажа ювелирных изделий",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain white paper airplane gliding above a pale oak desk next to a closed laptop, with one translucent deep burgundy-red glass paper airplane resting on the desk. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Бизнес **без лицензии**",
+      "text": "Новый режим: для видов деятельности, которые определило правительство, можно бесплатно уведомить орган и три месяца работать, пока получаете лицензию",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a partly open plain white door model standing on a pale oak table with soft light coming through the gap, and one translucent deep burgundy-red glass key on the floor in front of it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Штраф **со скидкой**",
+      "text": "За работу без лицензии или уведомления компанию штрафуют, суд может её ликвидировать. Оплатите 50% штрафа за 15 дней или 70% за 30 дней и подайте заявку: остаток спишут",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a small neat stack of dollar banknote bundles with plain paper bands on a pale limestone surface, cut by one translucent deep burgundy-red glass ruler laid across the middle of the stack. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Подберём **режим**",
+      "text": "Определим, нужна ли вам лицензия, разрешение или уведомление, подготовим документы и сопроводим подачу",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a winter afternoon: a pale oak desk by a large window with a soft snowy city view, a neat stack of blank folders, a ceramic cup and one translucent deep burgundy-red glass bookmark lying on a closed notebook. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/09.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Перед запуском нового направления проверьте, что требует закон: лицензию, разрешение или просто уведомление.\n\n1. Три режима, у каждого свой закрытый перечень видов деятельности в приложениях к закону.\n2. Лицензия нужна для рискованных сфер: образование, туризм, медицина, аптеки, алкоголь, банки.\n3. Орган решает до 20 рабочих дней. Промолчал: можно работать после уплаты пошлины.\n4. Отказ только по основаниям из закона, «нецелесообразность» не основание.\n5. Уведомление без одобрения, сбор до 50% БРВ (около $18).\n6. Режим «Вход в бизнес без лицензии»: три месяца работы, пока получаете лицензию, для видов из списка правительства.\n7. Штраф: оплатите 50% за 15 дней или 70% за 30 дней и подайте заявку, остаток спишут.\n\n💾 Сохраните, чтобы не потерять\n\nПодберём режим и подготовим документы.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#лицензия #уведомление #бизнес #Узбекистан #Ташкент",
+    "fb": "Открываете новое направление и не знаете, нужна ли лицензия? В Узбекистане действует единый Закон «О лицензировании, разрешительных и уведомительных процедурах». Разбираем, как он работает.\n\n1. Три режима. Лицензия, документ разрешительного характера и уведомление. Перечень лицензируемых видов деятельности дан в приложении № 1 к закону, разрешительных в приложении № 2, уведомительных в приложении № 3. Вводить новые виды уведомлений, которых нет в законе, запрещено (ст. 13, 19, 36).\n\n2. Лицензия. Вводится там, где деятельность может навредить жизни и здоровью людей, правам граждан и компаний, общественной безопасности или окружающей среде (ст. 5). Примеры из перечня: негосударственное образование, туризм, медицинская и фармацевтическая деятельность, производство и опт алкоголя, банки. Лицензия выдаётся на каждый вид отдельно, передавать её нельзя, по общему правилу она бессрочна (ст. 13, 16).\n\n3. Сроки. Заявление рассматривают не дольше 20 рабочих дней, правительство может установить иной срок для отдельных видов. Если орган в срок не выдал лицензию и не отказал, заявитель вправе работать после уплаты пошлины через систему «Лицензия» и не отвечает за работу без лицензии (ст. 28).\n\n4. Отказ. Основания перечислены в законе: неполный пакет, несоответствие требованиям, запрет суда или закона на год, недостоверные сведения, обоснованное отрицательное заключение обязательной экспертизы. Отказ по мотивам нецелесообразности не допускается. Об устранимых недочётах орган сообщает за один рабочий день и даёт срок на исправление (ст. 29).\n\n5. Уведомление. Решение органа не нужно: компания направляет уведомление через систему «Лицензия» или портал госуслуг, оно принимается автоматически. Сбор до 50% БРВ (около $18), кроме уведомлений о продаже алкоголя. Примеры: дополнительное образование для детей и взрослых, работа общепита с 23:00 до 06:00, ветеринарные клиники, торговля ювелирными изделиями (ст. 38, 40).\n\n6. «Вход в бизнес без лицензии». Новый режим: для видов деятельности, которые определило правительство, можно бесплатно уведомить орган и три месяца работать без лицензии, а за это время получить её или прекратить работу (ст. 28¹).\n\n7. Филиалы и иностранные компании. Филиалу отдельная лицензия не нужна, его адрес вносят в лицензию компании. Иностранная компания подаёт заявления через своё зарегистрированное постоянное учреждение (ст. 10, 10¹).\n\n8. Ответственность. За работу без лицензии, разрешения или уведомления компанию штрафуют, а суд может её ликвидировать (ст. 52 закона, ст. 53 ГК). Если оплатить 50% штрафа за 15 дней или 70% за 30 дней и подать заявку на лицензию или уведомление, остаток штрафа списывается (ст. 55).\n\n💾 Сохраните, чтобы не потерять\n\nОпределим, какой режим нужен вашему бизнесу, подготовим документы и сопроводим подачу.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}

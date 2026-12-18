@@ -1,0 +1,103 @@
+YouTube v5 uploads 14.12.2026 (18:00, same dates; v4 IDs set to Private):
+ru eccl 15.12 8yuiV_YE5-o
+ru shakira 16.12 nGUy0cDlFAc
+ru residency 17.12 qroEhS1DDu0
+ru messi 18.12 79Gj7dz9cB8
+ru kik 19.12 vfgiR2ZAIRU
+ru apple 20.12 -Yrwm10-GB0
+ru pe 21.12 YhiwnftWToc
+ru winklevoss 22.12 vzXs0lUaUTc
+ru audit 23.12 3io3wuVXvbo
+ru saverin 24.12 dBc4QjSwEEs
+ru jordan 25.12 c7PGgUsvuMY
+ru royalty 26.12 ISBI6wOdVg8
+ru ronaldo 27.12 wV50fbXChWU
+ru dividends 28.12 FG0OAatm-Os
+ru address 29.12 2tAVkl2QKLk
+ru berez 30.12 JeXz6ztqys8
+ru ancelotti 31.12 Fc_NfdVcPTc
+ru snap 04.01 91926NjK8JM
+ru dd 05.01 59KAw7Jny3g
+ru corp 06.01 TZrtIWjO6s4
+ru escrow 07.01 FhK6Z6HOf30
+ru bigmac 08.01 6EIH7EXW6Dg
+ru license 09.01 YqXpRCyRa6s
+ru tm 11.01 C9QvYh_Q5Cw
+ru liquidation 12.01 KjZDcJrVyOY
+ru pepsico 13.01 kIwkNvszkwo
+ru outsourcing 14.01 foqfbqm7JDU
+ru offer 15.01 tMdTd420PEE
+ru rostelecom 16.01 qHCopzPdBkI
+ru jobs 18.01 O7BPSK1E62g
+ru novartis 19.01 P2q2Y6kCOfs
+ru director 20.01 z4QW1L4asKY
+ru uzenergo 21.01 J8lM9XCsKuA
+ru tinder 22.01 TxgEy05k0PI
+ru exit 25.01 2ZGMY4p5aZ4
+ru vydelenie 26.01 l2uKQEHB9j4
+ru twitter 27.01 qiptfUo3eys
+ru preobrazovanie 28.01 qt5R3RNbpWY
+ru penalty 29.01 KOuVB2xYsB0
+
+RU status 14.12.2026: all 39 v5 scheduled with covers (Dec 17 + Jan 22).
+All 39 RU v4 (v4-upload-log.txt + 2027-01-upload-log.txt) set to Private.
+Studio check: RU channel has exactly 39 Scheduled videos, all v5.
+
+EN status 14.12.2026: the EN channel hit "Daily upload limit reached" on the first v5 (eccl).
+No EN v5 uploaded yet. EN v4 still Scheduled. Next step: phone verification or a 24 h wait.
+EN files: advizen-reels/out/v5/<id>-en-v5.mp4. Titles and descriptions come from manifest-v4-en.json and manifest-2027-01-en.json.
+en eccl 15.12 dkW2Oq1PjFU
+en shakira 16.12 Ir9NAzJeYug
+en residency 17.12 NRSbxnSab1k
+en messi 18.12 vYl8YpDMJIs
+en kik 19.12 dAOTCPrFcaA
+en apple 20.12 31r2cd-2OUY
+en pe 21.12 eprt3YsR7zY
+en winklevoss 22.12 eftdwZruHDA
+en audit 23.12 1Il9W8C4xoc
+en saverin 24.12 SYhQBN5-kV4
+
+EN status 15.12.2026: limit lifted. Batch 1 (10) uploaded 02:50–03:30: eccl … saverin, all scheduled 18:00.
+Matching EN v4 (eccl, shakira, residency, messi, kik, apple, pe, winklevoss, audit, saverin) set to Private.
+Next batch: jordan … corp, on 16.12 after 03:02.
+en jordan 25.12 K1dZmz-76Rw
+en royalty 26.12 SBuqavh66t0
+en ronaldo 27.12 d9m6oc8E9Sc
+en dividends 28.12 oAjyCvSUiC8
+en address 29.12 NaVNETft9CI
+en berez 30.12 OXeyw0XiJJM
+en ancelotti 31.12 JZ7nN5NxxkY
+en snap 04.01 8nOfGLJ04aw
+en dd 05.01 JE7cN3udDJs
+en corp 06.01 uTVzidiq4BQ
+
+EN status 16.12.2026: batch 2 (10) uploaded 03:03–03:40: jordan … corp, all scheduled 18:00 (snap, dd, corp on 04–06.01).
+Matching EN v4 (jordan, royalty, ronaldo, dividends, address, berez, ancelotti, snap, dd, corp) set to Private.
+EN v4 does not exist from escrow on (2027-01 log has RU only), so no more Private steps. 20 of 39 done.
+Next batch: escrow … jobs, on 17.12 after 03:15; then novartis … penalty (9).
+en escrow 07.01 KY8l1A2gX6c
+en bigmac 08.01 P8lJggPx1zw
+en license 09.01 7lDdo0vEfZI
+en tm 11.01 R4VriCIyDoo
+en liquidation 12.01 qNBwDFvHH6A
+en pepsico 13.01 zC9adnv5wgA
+en outsourcing 14.01 M0ZV5mNn2l4
+en offer 15.01 kj4oaF-_8nA
+en rostelecom 16.01 oCGmpT0UkyI
+en jobs 18.01 f6E5NBamdf8
+
+EN status 17.12.2026: batch 3 (10) uploaded 03:17–03:24: escrow … jobs, all scheduled 18:00 (07–18.01).
+Scratchpad had been wiped; helpers, yten.json and chunks were rebuilt before the batch. 30 of 39 done.
+Next batch: novartis … penalty (9), on 18.12 after 03:30.
+en novartis 19.01 NyeuLrvqmJk
+en director 20.01 fDz9aWMPvJM
+en uzenergo 21.01 Ll6iKBJDbKk
+en tinder 22.01 L5286sBLZv0
+en exit 25.01 gajFEhLNW20
+en vydelenie 26.01 m1MaZF3K7CQ
+en twitter 27.01 sTRkpEmYhU8
+en preobrazovanie 28.01 df1204rgvUE
+en penalty 29.01 ePKR7hcGHZ8
+en status 18.12.2026: batch 4 (9) uploaded 03:32–03:50: novartis … penalty, all scheduled 18:00 (19–29.01). 39 of 39 done.
+Check 18.12: EN Shorts = 36 Scheduled, all IDs from this log; eccl, shakira and residency already Public on their dates (15–17.12). No other Scheduled. EN chunks deleted.
+en nvidia 01.02 qb7AbWtoMzA

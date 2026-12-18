@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Закон «О бухгалтерском учёте» ЗРУ-404, ст. 11, 12, 13; Налоговый кодекс, ст. 81, 82",
+  "slides": [
+    {
+      "kicker": "Аутсорсинг",
+      "title": "Что можно **отдать** и кто отвечает",
+      "text": "Бухгалтерия, налоги и отчётность по договору",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a pale oak desk with two neat stacks of blank white folders, one stack slightly pushed toward the other side of the desk, and one translucent deep burgundy-red glass key lying between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Учёт **можно передать**",
+      "text": "Закон прямо разрешает отдать ведение бухучёта по договору: привлечённому бухгалтеру или организации, у которой эта услуга есть в уставе, например аудиторской",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two hands in light grey sleeves passing a plain white ring binder across a pale stone table, a translucent deep burgundy-red glass ring on the binder spine catching the light. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Учёт **за руководителем**",
+      "text": "Организацию учёта закон оставляет за руководителем: учётная политика, внутренний контроль, достоверный учёт, сохранность документов и налоговая отчётность",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: an empty leather executive chair behind a pale oak desk, on the desk a closed plain white folder and one translucent deep burgundy-red glass desk nameplate with a blank face. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Налоговая спросит **с компании**",
+      "text": "За достоверность налоговой отчётности отвечает налогоплательщик. Ошибся подрядчик, а штраф и пени начислят компании",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank white report sheet on a pale limestone surface under one translucent deep burgundy-red glass magnifying lens, a simple pen beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Отчёты **через консультанта**",
+      "text": "Организация налоговых консультантов может сдавать отчётность за компанию через её персональный кабинет. Подписывает руководитель или представитель с подтверждёнными полномочиями",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: an open slim laptop with a blank light screen on a pale oak desk, next to it one translucent deep burgundy-red glass USB security key standing upright. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Если нужен **аудит**",
+      "text": "Компаниям с обязательным аудитом: специалист подрядчика, ведущий их учёт, должен иметь высшее образование, стаж от 3 лет из 5 (или от 7 из 10 без экономического диплома) и учиться каждый год",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small stack of plain hardcover books with blank spines on a pale stone shelf, topped by one translucent deep burgundy-red glass graduation cap figurine. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что прописать **в договоре**",
+      "text": "Подрядчик отвечает перед компанией по договору. Пропишите объём работ, сроки, доступ к документам, конфиденциальность, возмещение убытков и передачу базы при расторжении",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak table: a blank two-page contract with a fountain pen and one translucent deep burgundy-red glass paperclip holding the pages. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Возьмём **учёт** на себя",
+      "text": "Ведём бухгалтерию, кадры и налоговую отчётность по договору, сдаём отчёты в срок",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a late winter afternoon: a pale oak desk by a large window with a soft city view, a closed laptop, a ceramic cup and one translucent deep burgundy-red glass fountain pen lying on a blank notebook. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Бухгалтерию, налоги и кадры можно отдать на аутсорсинг. А ответственность?\n\n🔹 закон разрешает передать ведение бухучёта по договору бухгалтеру или специализированной организации;\n🔹 организацию учёта, учётную политику и налоговую отчётность обеспечивает руководитель;\n🔹 за достоверность налоговой отчётности отвечает компания, штрафы начисляют ей;\n🔹 организация налоговых консультантов может сдавать отчёты через персональный кабинет компании;\n🔹 при обязательном аудите к специалисту подрядчика есть требования по образованию и стажу;\n🔹 подрядчик отвечает перед компанией по договору.\n\n💾 Сохраните, чтобы не потерять\n\nВедём учёт и отчётность по договору.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#аутсорсинг #бухгалтерия #налоги #Узбекистан #Ташкент",
+    "fb": "Аутсорсинг бухгалтерии, налогов и кадров экономит на штате. Но что именно можно отдать подрядчику и кто отвечает, если он ошибся? Разбираем по закону.\n\n1. Что можно передать. Закон «О бухгалтерском учёте» (ст. 11) даёт руководителю три варианта: создать свою бухгалтерию или пользоваться услугами бухгалтера по договору; делегировать ведение учёта по договору специализированной организации (аудиторской, организации налоговых консультантов или другой, в уставе которой есть услуга по ведению бухучёта); вести учёт самому.\n\n2. Что остаётся за руководителем. Организацию учёта и отчётности закон возлагает на руководителя. Он обязан обеспечить разработку учётной политики, внутренний контроль, полный и достоверный учёт, сохранность документов, подготовку и публикацию финансовой отчётности, подготовку налоговой отчётности и своевременность расчётов (ст. 11). Перечни лиц с правом подписи документов и отчётности тоже утверждает руководитель (ст. 13).\n\n3. Кто отвечает перед налоговой. Ответственность за достоверность данных налоговой отчётности несёт налогоплательщик или налоговый агент (Налоговый кодекс, ст. 81). Поэтому штраф и пени за ошибку подрядчика начисляют компании, а уже она может требовать возмещения по договору.\n\n4. Сдача отчётов. Организация налоговых консультантов вправе представлять налоговую отчётность в виде электронного документа от имени налогоплательщика через его персональный кабинет. Отчётность подписывает налогоплательщик или уполномоченный представитель; во втором случае прилагается копия документа о полномочиях (ст. 82 НК).\n\n5. Если у компании обязательный аудит. Работник подрядчика, которому делегировано ведение учёта, должен соответствовать тем же требованиям, что и главный бухгалтер: высшее образование и стаж в учёте, отчётности или аудите не менее 3 лет из последних 5 при экономическом образовании или не менее 7 из 10 при неэкономическом. Руководитель обязан обеспечить ему ежегодное повышение квалификации (ст. 12). Для банков требования устанавливает Центральный банк.\n\n6. Договор. Подрядчик отвечает перед компанией по договору. Пропишите объём работ, сроки, порядок передачи первичных документов, доступ к программам и кабинету, конфиденциальность, возмещение убытков (в том числе штрафов по вине подрядчика) и передачу базы при расторжении.\n\n💾 Сохраните, чтобы не потерять\n\nВедём бухгалтерию, кадры и налоговую отчётность по договору.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}

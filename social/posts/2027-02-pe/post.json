@@ -1,0 +1,85 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс, ст. 36, 130, 337, 347, 348, 350, 353",
+  "slides": [
+    {
+      "kicker": "Международный налог",
+      "title": "Постоянное **учреждение**",
+      "text": "Когда иностранная компания платит налог в Узбекистане",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small light grey globe on a pale oak table and one translucent deep burgundy-red glass house-shaped figure standing beside it, as if the house has landed on the map. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что это **такое**",
+      "text": "Постоянное место, через которое иностранная компания ведёт бизнес в Узбекистане: офис, филиал, мастерская, склад, работающий как магазин, место добычи ресурсов",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small architectural model of a plain white office building on a pale stone surface and one translucent deep burgundy-red glass door key lying in front of it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Проекты **и услуги**",
+      "text": "Стройка или монтаж дольше 183 дней за любые 12 месяцев подряд. Услуги, в том числе консультации, через своих сотрудников или нанятый персонал не менее 183 дней за 12 месяцев",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small white construction crane model and a stack of plain light wooden blocks on a pale oak table, with one translucent deep burgundy-red glass hard hat beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Агент **в стране**",
+      "text": "Если человек в Узбекистане обычно заключает контракты от имени компании или играет главную роль в их заключении, у компании возникает постоянное учреждение",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two plain white chairs facing each other across a small pale oak table, a blank folded contract on the table and one translucent deep burgundy-red glass fountain pen resting on it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что **не создаёт**",
+      "text": "Склад только для хранения или показа своих товаров, закупки, сбор информации и другая подготовительная работа для самой компании, если это не часть основного бизнеса",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: neat plain cardboard boxes stacked on a light wooden shelf against a soft wall, with one translucent deep burgundy-red glass magnifying glass leaning against the boxes. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Предоставление **персонала**",
+      "text": "Не создаёт постоянного учреждения, если люди работают в интересах принимающей компании, вы не отвечаете за результат их работы, а ваш доход не выше 10% затрат на персонал",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: three small plain white wooden figurines on a pale stone surface, one of them made of translucent deep burgundy-red glass, standing slightly apart as if handed over to another group. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Налоговый **учёт**",
+      "text": "Компания обязана поставить постоянное учреждение на налоговый учёт. Пока его нет, налог с выплат удерживает тот, кто платит. После постановки удержанную сумму засчитывают",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak desk: a blank registration form on a clipboard, a closed laptop and one translucent deep burgundy-red glass rubber stamp beside the form. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Какие **налоги**",
+      "text": "Прибыль облагается налогом на прибыль по общим правилам, базовая ставка 15%. Остаток прибыли приравнен к дивидендам: ещё 10%, соглашение об избежании двойного налогообложения может её снизить",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: two neat stacks of dollar banknote bundles with plain paper bands on a pale limestone surface, one stack slightly lower than the other, and one translucent deep burgundy-red glass scale weight between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Проверим **риск**",
+      "text": "Оценим, создаёт ли ваша работа в Узбекистане постоянное учреждение, поставим его на учёт и рассчитаем налоги",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a winter afternoon: a pale oak desk by a large window with a soft snowy city view, a small light grey globe, a closed laptop and one translucent deep burgundy-red glass compass lying on a blank notebook. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/09.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Иностранная компания работает с Узбекистаном без своей фирмы здесь? Проверьте, не возникло ли у неё постоянное учреждение.\n\n1. Постоянное место деятельности: офис, филиал, мастерская, склад-магазин.\n2. Стройка или монтаж дольше 183 дней за 12 месяцев, услуги через своих людей от 183 дней за 12 месяцев.\n3. Агент, который обычно заключает контракты от имени компании.\n4. Не создают: хранение и показ своих товаров, закупки, сбор информации, если это только подготовительная работа.\n5. Персонал, переданный другой компании, не создаёт ПУ при трёх условиях, одно из них: доход не выше 10% затрат.\n6. ПУ встаёт на налоговый учёт, платит налог на прибыль, а с остатка прибыли ещё 10% как с дивидендов.\n\n💾 Сохраните, чтобы не потерять\n\nОценим риск и поставим ПУ на учёт.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#постоянноеучреждение #международныеналоги #налоги #Узбекистан #Ташкент",
+    "fb": "Иностранная компания может платить налоги в Узбекистане, даже если не открывала здесь ни фирму, ни филиал. Всё решает, возникло ли у неё постоянное учреждение (ПУ). Разбираем по Налоговому кодексу.\n\n1. Постоянное место деятельности. ПУ признаётся постоянное место, через которое иностранная компания полностью или частично ведёт бизнес в Узбекистане: место управления, филиал, бюро, офис, фабрика, мастерская, лаборатория, место производства или фасовки, склад, который работает как торговая точка, место добычи природных ресурсов (ст. 36 НК).\n\n2. Проекты и услуги. ПУ возникает, если строительная площадка, монтажный или сборочный объект существует дольше 183 дней в течение любых 12 месяцев подряд. То же для услуг, включая консультационные, которые компания оказывает через своих служащих или нанятый персонал не менее 183 дней за 12 месяцев по одному или связанным проектам. Периоды работы взаимосвязанных компаний на одном объекте суммируются.\n\n3. Зависимый агент. Если лицо в Узбекистане обычно заключает контракты или играет главную роль в их заключении от имени иностранной компании, возникает ПУ. Независимый агент по договору комиссии без права подписи ПУ не создаёт, если не работает преимущественно на одну группу компаний. Иностранный страховщик, собирающий премии в Узбекистане, тоже имеет ПУ.\n\n4. Что ПУ не создаёт. Хранение и демонстрация своих товаров, запасы для переработки другим лицом, закупки и сбор информации для самой компании, другая подготовительная или вспомогательная работа. Исключение не работает, если такая деятельность вместе с работой связанных лиц образует часть общего бизнеса.\n\n5. Персонал. Предоставление иностранного персонала другой компании не создаёт ПУ при трёх условиях одновременно: персонал действует от имени и в интересах принимающей компании, вы не отвечаете за результат его работы, ваш доход не превышает 10% затрат на предоставление персонала за налоговый период.\n\n6. Дата начала. ПУ считается возникшим с даты начала деятельности: заключения контракта на услуги в Узбекистане, первого трудового договора, прибытия персонала для исполнения контракта.\n\n7. Учёт и налоги. Компания обязана поставить ПУ на налоговый учёт (ст. 130 НК). До постановки налог с доходов удерживает налоговый агент, после постановки удержанную сумму засчитывают (ст. 350). Прибыль ПУ облагается налогом на прибыль по общим правилам, базовая ставка 15%. Роялти, плата за услуги и проценты головному офису не вычитаются (ст. 348). Чистая прибыль после налога приравнена к дивидендам и облагается по ставке 10%, соглашение об избежании двойного налогообложения может её снизить (ст. 347, 353).\n\n💾 Сохраните, чтобы не потерять\n\nОценим, создаёт ли ваша работа в Узбекистане ПУ, поставим его на учёт и рассчитаем налоги.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}

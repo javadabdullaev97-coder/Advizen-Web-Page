@@ -1,0 +1,85 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "ГК, ст. 53–56; Закон об ООО ЗРУ-1137, ст. 31, 66; Положение о добровольной ликвидации (ПКМ № 704), п. 16–38",
+  "slides": [
+    {
+      "kicker": "Ликвидация",
+      "title": "Как закрыть **ООО**",
+      "text": "Добровольная ликвидация по шагам",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain white cardboard archive box with its lid half closed on a pale oak table and one translucent deep burgundy-red glass padlock resting on the lid. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Решение** участников",
+      "text": "Общее собрание участников решает о ликвидации и назначает ликвидатора. Сколько голосов нужно, смотрите в законе и уставе. К ликвидатору переходит всё управление компанией",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a round pale oak table with three plain white chairs around it, a blank sheet in the centre and one translucent deep burgundy-red glass gavel lying on the sheet. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Объявление**",
+      "text": "Ликвидатор сразу подаёт решение в Центр госуслуг. Центр отмечает ликвидацию в реестре, сам уведомляет налоговую и другие органы и публикует объявление. Кредиторам дают не меньше двух месяцев",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain white notice board leaning against a soft wall with one blank card pinned to it by a translucent deep burgundy-red glass push pin, on a pale oak floor. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что **замирает**",
+      "text": "Деятельность приостанавливается, пени не начисляются, как и налоги на землю, имущество и воду. Дивиденды и изменения устава запрещены",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small plain white desk clock with a blank face on a pale stone surface, and one translucent deep burgundy-red glass snowflake-shaped sculpture leaning against it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Налоговая **проверка**",
+      "text": "До 30 дней и не больше трёх лет назад. Проверки нет, если компания не работала и не имеет долгов или если доход за три года не выше 10 млрд сум, долгов нет, риск низкий",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Top-down view at 60 degrees of a pale oak desk: a neat stack of blank folders, a magnifying glass and one translucent deep burgundy-red glass checkmark-shaped sculpture on the top folder. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Кредиторы**",
+      "text": "Сначала работники, алименты, авторские выплаты и вред здоровью, затем бюджет, затем остальные. Денег не хватает: ликвидатор обязан подать в суд заявление о несостоятельности",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: three neat stacks of dollar banknote bundles with plain paper bands of decreasing height on a pale limestone surface, with one translucent deep burgundy-red glass three-step podium beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Финал**",
+      "text": "Ликвидационный баланс, справка налоговой об отсутствии долгов, подтверждение Бюро принудительного исполнения, закрытие счёта, архив. После записи в реестре компании больше нет",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a closed plain white folder tied with a simple linen ribbon on a pale oak desk, and one translucent deep burgundy-red glass rubber stamp standing beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Срок **6 месяцев**",
+      "text": "Вся процедура не дольше шести месяцев. Не успели: ликвидацию прекращают, а налоги и пени за период заморозки взыскивают полностью",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain white desk calendar with blank pages on a pale oak table and one translucent deep burgundy-red glass hourglass beside it, the sand half run through. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Закроем **компанию**",
+      "text": "Подготовим решение участников, проведём ликвидацию и сопроводим её в налоговой, банке и Центре госуслуг",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a winter afternoon: a pale oak desk by a large window with a soft snowy city view, a closed archive box, a ceramic cup and one translucent deep burgundy-red glass key lying on a blank notebook. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/09.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Решили закрыть ООО? Добровольная ликвидация проходит по понятной схеме.\n\n1. Общее собрание участников решает о ликвидации и назначает ликвидатора.\n2. Решение сразу подают в Центр госуслуг, он публикует объявление. Кредиторам не меньше двух месяцев.\n3. Деятельность и пени замирают, дивиденды и изменения устава запрещены.\n4. Налоговая проверяет до 30 дней и не больше трёх лет назад, иногда проверки нет вовсе.\n5. Кредиторы получают деньги по очереди, при нехватке денег ликвидатор обязан подать заявление о несостоятельности.\n6. Справка об отсутствии долгов, закрытие счёта, архив, запись в реестре.\n7. Всё не дольше шести месяцев.\n\n💾 Сохраните, чтобы не потерять\n\nПроведём ликвидацию под ключ.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#ликвидация #ООО #закрытиебизнеса #Узбекистан #Ташкент",
+    "fb": "Как закрыть ООО в Узбекистане без долгов и сюрпризов? Добровольную ликвидацию регулируют Гражданский кодекс, новый Закон об ООО и Положение о порядке добровольной ликвидации субъектов предпринимательства. Разбираем по шагам.\n\n1. Решение. Ликвидация и назначение ликвидатора входят в исключительную компетенцию общего собрания участников, по предложению наблюдательного совета, исполнительного органа или любого участника. Сколько голосов нужно, определяют закон и устав. С момента назначения к ликвидатору переходят все полномочия по управлению, органы управления передают ему документы, печати и имущество по описи (Закон об ООО, ст. 31, 66; ГК, ст. 54).\n\n2. Регистрирующий орган. Ликвидатор сразу подаёт решение в Центр государственных услуг, в том числе онлайн. Центр вносит в реестр отметку о ликвидации, через систему уведомляет налоговую, статистику, Бюро принудительного исполнения и другие органы, публикует объявление на своём сайте. Срок для требований кредиторов не меньше двух месяцев (ГК, ст. 55). Банкам ликвидатор передаёт решение и карточки с образцами подписей, второстепенные счета закрывают.\n\n3. Что меняется. С даты уведомления деятельность приостанавливается, перестают начисляться налог на землю, на имущество, за воду и пени по всем налогам. Начислять дивиденды и менять устав нельзя, все обязательства считаются наступившими.\n\n4. Проверка. Налоговая начинает проверку в течение трёх рабочих дней, длится она до 30 календарных дней и охватывает не больше трёх лет. Проверки нет, если компания не вела деятельность с регистрации и не имеет налоговых долгов, или если её доход за последние три года не выше 10 млрд сум, долгов перед бюджетом и кредиторами нет, отчётность сдаётся регулярно и риск низкий. При среднем риске проверку заменяет заключение налогового консультанта или аудитора.\n\n5. Кредиторы. После срока для требований ликвидатор составляет промежуточный баланс, его утверждают участники. Очередь: требования работников, по алиментам, авторским договорам и вреду жизни и здоровью; затем бюджет и государственные фонды; затем остальные. Залоговых кредиторов удовлетворяют из продажи предмета залога. Если денег на всех не хватает, ликвидатор обязан подать в суд заявление о несостоятельности.\n\n6. Завершение. После расчётов участники утверждают ликвидационный баланс, налоговая выдаёт заключение об отсутствии долгов, Бюро подтверждает, что исполнительных документов нет. Затем закрывают основной счёт, документы сдают в архив, Центр госуслуг вносит запись о ликвидации (ГК, ст. 55).\n\n7. Срок. Вся процедура не дольше шести месяцев с даты уведомления Центра. Если не уложиться, ликвидацию прекращают, а налоги и пени за период заморозки взыскивают полностью. Участники вправе на любом этапе решить возобновить деятельность.\n\n💾 Сохраните, чтобы не потерять\n\nПодготовим решение участников, проведём ликвидацию и сопроводим её в налоговой, банке и Центре госуслуг.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}

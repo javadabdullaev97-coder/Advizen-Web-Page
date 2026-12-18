@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Трудовой кодекс, ст. 188, 189, 190, 209, 210, 212, 262, 263, 264, 396, 417, 428, 479; Закон ЗРУ-1095 от 11.11.2025",
+  "slides": [
+    {
+      "kicker": "Трудовой кодекс",
+      "title": "**Сверхурочные** и выходные",
+      "text": "Сколько можно работать и как платить",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a simple round wall-style clock with a blank face and no numbers lying on a pale oak desk, and one translucent deep burgundy-red glass hourglass standing beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Только **с согласия**",
+      "text": "Нужно письменное согласие работника. Без согласия только в исключительных случаях, например при аварии, катастрофе или неявке сменщика на непрерывной работе",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank white sheet of paper with a fountain pen resting on it on a pale limestone surface, and one translucent deep burgundy-red glass check-mark shaped paperweight. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Лимит **часов**",
+      "text": "Не больше 4 часов за два дня подряд. Годовой лимит в 120 часов отменён с 12 ноября 2025 года. В неблагоприятных условиях труда: до 2 часов в день и 120 в год",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a vintage brass stopwatch with a blank dial on a pale stone surface, next to it one translucent deep burgundy-red glass cube. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Кого **нельзя**",
+      "text": "Работников до 18 лет нельзя совсем. Нельзя при 12-часовой смене и на особо вредных работах. Беременных, родителей детей до 14 лет и работников с инвалидностью: только с их согласия",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small plain wooden barrier gate model on a pale oak table, its bar made of translucent deep burgundy-red glass, with soft shadow. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Оплата **сверхурочных**",
+      "text": "Первые 2 часа в день: минимум в 1,5 раза, дальше минимум вдвое. В неблагоприятных условиях вдвое за каждый час. Или отгул по желанию работника, тогда часы платят в одинарном размере",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: two neat stacks of dollar banknote bundles with plain paper bands of different heights on a pale stone surface and one translucent deep burgundy-red glass sphere between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Работа **в выходной**",
+      "text": "Нужны письменное согласие и приказ. Оплата минимум вдвое, на окладе: дневная или часовая ставка сверх оклада. Либо по желанию работника другой день отдыха и одинарная оплата",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain desk calendar with blank pages on a pale oak desk, a folded light linen shirt beside it and one translucent deep burgundy-red glass coffee cup. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Ночная **смена**",
+      "text": "Ночь длится с 22:00 до 6:00. Ночные часы оплачивают минимум в 1,5 раза. Если на ночь приходится половина смены и больше, смена, как правило, короче на час без отработки",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life at dusk light: a small brass desk lamp glowing softly on a pale oak desk, a closed blank notebook and one translucent deep burgundy-red glass crescent moon figurine. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Проверим **оплату**",
+      "text": "Сверим табели, приказы и расчёт доплат с Трудовым кодексом",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a late winter afternoon: a pale oak desk by a large window, a closed laptop, a neat stack of blank time sheets and one translucent deep burgundy-red glass fountain pen lying across them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Сотрудники задерживаются или выходят в субботу? Что говорит Трудовой кодекс.\n\n🔹 сверхурочные только с письменного согласия, кроме аварий и других исключительных случаев;\n🔹 не больше 4 часов за два дня подряд, годовой лимит 120 часов отменён с 12.11.2025;\n🔹 нельзя привлекать работников до 18 лет, при 12-часовой смене и на особо вредных работах;\n🔹 первые 2 часа в день оплачивают минимум в 1,5 раза, дальше минимум вдвое;\n🔹 выходной или праздник: согласие, приказ и минимум двойная оплата или другой день отдыха;\n🔹 ночные часы с 22:00 до 6:00 оплачивают минимум в 1,5 раза.\n\n💾 Сохраните, чтобы не потерять\n\nПроверим табели, приказы и расчёт доплат.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#трудовоеправо #сверхурочные #зарплата #Узбекистан #Ташкент",
+    "fb": "Сотрудники задерживаются после работы или выходят в выходной? Разбираем, что разрешает Трудовой кодекс и как платить.\n\n1. Согласие. Сверхурочной считается работа сверх установленного работнику времени: за день, неделю или учётный период, смотря какой учёт ведёт компания (ст. 189). Привлекать к ней можно только с письменного согласия работника. Без согласия допускается лишь при авариях, катастрофах, пожарах, эпидемиях, устранении сбоев водо-, газо-, теплоснабжения, транспорта и связи, а также при неявке сменщика, если работа не допускает перерыва (ст. 189).\n\n2. Лимит. Сверхурочные не должны превышать 4 часов за два дня подряд (ст. 190). Годовой лимит в 120 часов исключён Законом ЗРУ-1095 от 11.11.2025, он действует с 12.11.2025. Для работ с неблагоприятными условиями труда сохраняется отдельное правило: не больше 2 часов в день и 120 часов в год (ст. 479). Работодатель обязан точно учитывать сверхурочные часы.\n\n3. Кого нельзя привлекать. Работников до 18 лет (ст. 417, кроме творческих профессий по перечню). Сверхурочные запрещены при 12-часовой смене и на работах с особо вредными и особо опасными условиями (ст. 189). Беременных, одного из родителей ребёнка до 14 лет (ребёнка с инвалидностью до 16 лет) можно привлекать только с письменного согласия, предупредив о праве отказаться (ст. 396). Работников с инвалидностью: только с их согласия и если это не запрещает медико-социальная экспертная комиссия (ст. 428).\n\n4. Оплата сверхурочных. Первые два часа в день оплачиваются минимум в полуторном размере, следующие часы минимум в двойном. В неблагоприятных условиях каждый час минимум вдвое (ст. 262 в редакции ЗРУ-1095). Договор может установить больше. По желанию работника вместо повышенной оплаты дают дополнительное время отдыха; тогда сверхурочные оплачиваются в одинарном размере.\n\n5. Выходные и праздники. Работа в эти дни запрещена, кроме случаев из Кодекса: нужны письменное согласие работника и приказ (ст. 209, 212). Оплата минимум двойная; работнику на окладе платят минимум одинарную дневную или часовую ставку сверх оклада. По желанию работника вместо этого дают другой день отдыха и оплату в одинарном размере. Если по графику выходные у работника в другие дни, работа в субботу или воскресенье оплачивается в одинарном размере (ст. 263).\n\n6. Ночь. Ночным считается время с 22:00 до 6:00. Ночные часы оплачиваются минимум в 1,5 раза (ст. 264). Если не меньше половины смены приходится на ночь, смена сокращается на час без отработки, за исключениями из ст. 188.\n\n💾 Сохраните, чтобы не потерять\n\nСверим табели, приказы и расчёт доплат с Трудовым кодексом.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}

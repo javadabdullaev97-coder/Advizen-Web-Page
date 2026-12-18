@@ -1,0 +1,65 @@
+{
+ "status": "draft",
+ "lang": "ru",
+ "note": "Публиковать в течение 1–2 дней после подписания закона президентом. Перед сборкой сверить каждый слайд с опубликованным текстом закона на lex.uz (номер, дата, вступление в силу, 3 рабочих дня, отказ без суда). Факты: social/research_notes/verify-2026-12-escrow-shared-construction.md",
+ "source": "Закон «О строительстве многоквартирных домов и других объектов недвижимости на основе долевого участия» (номер и дата — после подписания)",
+ "slides": [
+  {
+   "kicker": "Новости закона",
+   "title": "Новостройки **через эскроу**",
+   "text": "Что меняет закон о долевом строительстве для покупателей квартир",
+   "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small white architectural model of a residential tower under construction with a tiny crane on a pale oak table, and one translucent deep burgundy-red glass house-shaped key fob beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+   "type": "photo",
+   "img": "img/01.jpg",
+   "pos": "50% 50%"
+  },
+  {
+   "title": "Деньги **в банке**",
+   "text": "Покупатель платит не застройщику, а на эскроу-счёт в уполномоченном банке. Пока дом строится, деньги нельзя арестовать или взыскать, даже если застройщик обанкротится",
+   "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a neat stack of dollar banknote bundles with plain paper bands inside an open translucent deep burgundy-red glass box on a pale stone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+   "type": "photo",
+   "img": "img/02.jpg",
+   "pos": "50% 50%"
+  },
+  {
+   "title": "Застройщик **после сдачи**",
+   "text": "Деньги уходят застройщику, когда квартиру передали по акту. Сначала из них гасится банковский кредит на стройку, остаток получает застройщик",
+   "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a brass door key on a blank signed sheet of paper on a pale oak table, and one translucent deep burgundy-red glass bowl beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+   "type": "photo",
+   "img": "img/03.jpg",
+   "pos": "50% 50%"
+  },
+  {
+   "title": "Сдачу **сорвали**",
+   "text": "Если квартиру не передали в срок, покупатель отказывается от договора без суда. Банк возвращает деньги за 3 рабочих дня",
+   "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a simple desk calendar with blank pages and a translucent deep burgundy-red glass hourglass on a pale limestone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+   "type": "photo",
+   "img": "img/04.jpg",
+   "pos": "50% 50%"
+  },
+  {
+   "title": "Квартира **сразу ваша**",
+   "text": "Договор заверяет нотариус и регистрирует кадастр. После сдачи подписывают акт, и квартира оформляется на покупателя без регистрации на застройщика",
+   "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank document folder, a fountain pen and one translucent deep burgundy-red glass seal-shaped paperweight on a pale oak desk. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+   "type": "photo",
+   "img": "img/05.jpg",
+   "pos": "50% 50%"
+  },
+  {
+   "title": "Кого **касается**",
+   "text": "Только новых объектов: тех, у кого разрешение на строительство выдадут после вступления закона в силу. Закон начнёт действовать через три месяца после подписания",
+   "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a rolled blank architectural blueprint tied with string on a pale oak table and one translucent deep burgundy-red glass compass beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+   "type": "photo",
+   "img": "img/06.jpg",
+   "pos": "50% 50%"
+  },
+  {
+   "title": "А **цены**?",
+   "text": "В ЦБ не исключают, что жильё подорожает: стройку будут больше финансировать банки. Зато деньги покупателя защищены",
+   "prompt": "Photorealistic 3D render, vertical 4:5. Minimal studio still life: a small white house model on one pan of a simple brass balance scale and a stack of dollar banknote bundles on the other, one translucent deep burgundy-red glass sphere nearby, pale stone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+   "type": "photo",
+   "img": "img/07.jpg",
+   "pos": "50% 50%"
+  }
+ ]
+}

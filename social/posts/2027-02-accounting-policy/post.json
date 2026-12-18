@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс, ст. 76, 77, 306; Закон «О бухгалтерском учёте», ст. 11; НСФО № 2 (рег. 3810), п. 15, 16, 19; приказ МЭФ № 392 (рег. 3923), п. 2",
+  "slides": [
+    {
+      "kicker": "Учёт в 2027",
+      "title": "Учётная политика: **что проверить**",
+      "text": "Новые стандарты бухучёта и правила Налогового кодекса",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a closed plain white document folder on a pale travertine block and one translucent deep burgundy-red glass bookmark ribbon weight resting on top of it, gentle late winter light. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**НСФО** вместо НСБУ № 1",
+      "text": "С 1 января 2027 года бухгалтерскую учётную политику регулирует НСФО № 2, а НСБУ № 1 утратил силу. Организации общественного значения и бюджетные НСФО не применяют",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: an old worn plain grey binder and a new crisp plain white binder side by side on a pale oak shelf, a translucent deep burgundy-red glass bookend holding the new one. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Когда менять **бухгалтерскую**",
+      "text": "Только если этого требует стандарт или так отчётность станет точнее и полезнее. Добровольное изменение применяют ретроспективно, как будто новая политика действовала всегда",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a set of plain light wooden gears on a pale stone surface, one gear made of translucent deep burgundy-red glass meshing with the others. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Налоговая: **раз в год**",
+      "text": "В течение года налоговую учётную политику не меняют. Исключение: изменился налоговый закон или условия налогообложения, и только в этой части (ст. 77 НК)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain desk calendar with blank pages on a pale limestone surface and one translucent deep burgundy-red glass padlock lying in front of it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Обязательный **минимум**",
+      "text": "Налоговые регистры, ответственные лица, раздельный учёт, методы по расходам и зачёту НДС, хеджирование, нормы амортизации по группам активов (ст. 77 НК)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life, high angle: a pale oak desktop file organizer with several blank white card dividers and one translucent deep burgundy-red glass divider among them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Где учёты **расходятся**",
+      "text": "Налоговый учёт ведут по данным бухучёта, если НК не требует иного. Пример: для налога амортизацию считают линейно и не выше норм ст. 306 НК, даже если по НСФО срок другой",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two plain light wooden rulers lying side by side on a pale stone surface, slightly diverging at one end, with one translucent deep burgundy-red glass triangle set placed where they part. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Учёт **на аутсорсинге**?",
+      "text": "Разработку учётной политики закон всё равно возлагает на руководителя. Подрядчик может подготовить проект, а решения о способах учёта принимает компания",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank document on a pale oak desk with a hand-held translucent deep burgundy-red glass stamp standing beside it, unstamped, and a simple pen. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Обновим **политику**",
+      "text": "Сверим учётную политику с НСФО и Налоговым кодексом и подготовим изменения",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. A bright office on a late winter afternoon: a pale oak desk by a large window with a soft city view, a closed laptop, a ceramic cup and one translucent deep burgundy-red glass fountain pen lying on a closed white folder. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "2027 год изменил правила бухгалтерской учётной политики. Что проверить.\n\n🔹 с 01.01.2027 действует НСФО № 2, НСБУ № 1 утратил силу;\n🔹 бухгалтерскую политику меняют, только если этого требует стандарт или отчётность станет точнее;\n🔹 налоговую политику в течение года не меняют, кроме изменений налогового закона и только в этой части;\n🔹 обязательный минимум налоговой политики задаёт ст. 77 НК;\n🔹 налоговый учёт ведут по данным бухучёта, но нормы амортизации берут из ст. 306 НК;\n🔹 за учётную политику отвечает руководитель, даже если учёт на аутсорсинге.\n\n💾 Сохраните, чтобы не потерять\n\nСверим политику с НСФО и НК.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#учётнаяполитика #НСФО #бухучёт #Узбекистан #Ташкент",
+    "fb": "С 2027 года бухгалтерская учётная политика живёт по новым правилам, а налоговая по прежним. Разбираем, что проверить в своём документе.\n\n1. Новые стандарты. С 1 января 2027 года действует НСФО № 2 «Основы подготовки финансовой отчётности: учётная политика и учётные оценки» (приказ МЭФ № 345, рег. 3810). Тем же днём утратил силу НСБУ № 1 «Представление финансовой отчётности и учётная политика» (приказ МЭФ № 392, рег. 3923, п. 2). НСФО № 2 применяют юрлица любой формы собственности, кроме организаций общественного значения и бюджетных организаций. Переход поэтапный: часть НСБУ пока действует, и при выборе политики НСФО № 2 велит учитывать и их требования (п. 13).\n\n2. Когда менять бухгалтерскую политику. По НСФО № 2 политику меняют, только если этого требует стандарт или изменение даёт более уместную и надёжную информацию (п. 15). В остальных случаях политика одна и та же в каждом периоде и между периодами (п. 16). Добровольное изменение и переход на новый стандарт без переходных правил применяются ретроспективно (п. 19).\n\n3. Налоговая политика. Здесь Налоговый кодекс правила не менял. В течение календарного года учётную политику в целях налогообложения не изменяют, кроме случаев изменения налогового законодательства или условий налогообложения, и только в части, обусловленной ими. Выбранные способы учёта применяются с 1 января года, следующего за годом утверждения (ст. 77). Новая компания или постоянное учреждение решает о способах налогового учёта в течение первого отчётного периода.\n\n4. Обязательное содержание (ст. 77 НК): формы собственных налоговых регистров, ответственные должностные лица, раздельный учёт, методы отнесения затрат на расходы и отнесения НДС в зачёт, политика хеджирования, нормы или методы амортизации по группам и подгруппам активов, а также другие пункты статьи.\n\n5. Где учёты расходятся. Налоговый учёт основывается на данных бухгалтерского учёта, если Кодекс не устанавливает иное (ст. 76). Пример: для налога на прибыль амортизация (кроме нематериальных активов) начисляется линейным методом в пределах норм ст. 306 НК; нормы ниже предельных допустимы. Если по НСФО срок полезного использования другой, разницу видно в налоговых регистрах.\n\n6. Кто отвечает. Руководитель обязан обеспечить разработку учётной политики, даже если учёт ведёт бухгалтер по договору или специализированная организация (Закон «О бухгалтерском учёте», ст. 11).\n\n💾 Сохраните, чтобы не потерять\n\nСверим учётную политику с НСФО и Налоговым кодексом и подготовим изменения.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}
