@@ -1,0 +1,22 @@
+Meta scheduled carousels 19–31.12.2026: images replaced 18.12.2026
+Reason: old renders had white pill plates behind the logo and source in the footer.
+New renders: commit 87a036c (public/social/<slug>/). Captions, dates and times unchanged.
+Method: edit each scheduled post, upload new slides, remove old ones, save.
+
+19.12 09:00 ig2-company-setup   IG + FB  7 slides
+20.12 09:00 ig2-pit-education   IG + FB  7
+21.12 09:00 ig2-self-employment IG + FB  7
+22.12 09:00 2026-12-year-end    IG + FB  7
+23.12 09:00 ig2-it-park-status  IG + FB  8
+24.12 09:00 ig2-eor             IG + FB  7
+25.12 09:00 2026-12-foreign-staff IG + FB 7
+26.12 09:00 ig2-sez             IG + FB  7
+27.12 09:00 ig2-creative-park   IG + FB  7
+28.12 09:00 ig2-crypto          IG + FB  7
+29.12 09:00 ig2-franchising     IG + FB  7 (FB caption starts «Франшиза помогает…»)
+30.12 09:00 ig2-tifc            IG + FB  8
+31.12 10:00 2026-12-new-year    IG + FB  1 (IG uploaded twice: first try showed a broken thumbnail)
+
+Note: thumbnails served from CDN host scontent.ftas2-2 hang in the browser here;
+the same files load fine from ftas2-1. A blank thumbnail in the planner is that host,
+not a broken upload — check the image URL host before re-uploading.
