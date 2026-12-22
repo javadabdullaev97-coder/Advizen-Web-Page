@@ -20,6 +20,7 @@ import islamicFinance from "./articles/islamic-finance-uzbekistan";
 import tashkentFinancialCentre from "./articles/tashkent-international-financial-centre";
 import hybridFuel from "./articles/hybrid-fuel-electricity-accounting";
 import llcUzbekistan from "./articles/llc-uzbekistan";
+import productSafetyMarketSurveillanceUzbekistan from "./articles/product-safety-market-surveillance-uzbekistan";
 
 type LocalizedArticleMap = Record<string, LocalizedArticle>;
 type ArticleSource = LocalizedArticleMap | LocalizedArticle;
@@ -45,6 +46,7 @@ const articleSources: Record<string, ArticleSource> = {
   "islamic-finance-uzbekistan": islamicFinance,
   "tashkent-international-financial-centre": tashkentFinancialCentre,
   "hybrid-fuel-electricity-accounting": hybridFuel,
+  "product-safety-market-surveillance-uzbekistan": productSafetyMarketSurveillanceUzbekistan,
   "llc-uzbekistan": llcUzbekistan,
 };
 

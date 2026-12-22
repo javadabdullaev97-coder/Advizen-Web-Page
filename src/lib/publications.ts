@@ -143,6 +143,19 @@ export interface PublicationArticle extends Publication {
 
 export const publications: Publication[] = [
   {
+    slug: "product-safety-market-surveillance-uzbekistan",
+    tag: "Legal Briefing",
+    category: "Legal",
+    title: "Product safety and market surveillance in Uzbekistan: the 2027 laws",
+    description:
+      "What Laws No. ZRU-1207 and ZRU-1208 require from manufacturers, importers and marketplaces: documents, labels in Uzbek, online listings, recalls, deadlines and fines.",
+    year: "2026",
+    date: "2026-12-22",
+    pages: 9,
+    image: "/Articles Image/Product Safety.webp",
+    hasRead: true,
+  },
+  {
     slug: "llc-uzbekistan",
     tag: "Legal Briefing",
     category: "Legal",
