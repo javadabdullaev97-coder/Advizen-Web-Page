@@ -1,0 +1,20 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "advizenco.com",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%",
+      "kicker": null,
+      "title": "С 8 **Марта**",
+      "text": "Весны, сил и времени для себя. Спасибо, что работаете с нами",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a loose bunch of fresh spring tulips in soft pink, white and pale coral standing in one translucent deep burgundy-red glass vase on a pale oak desk, a few fallen petals and a single tulip lying beside the vase. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "С 8 Марта!\n\nПоздравляем клиенток, партнёров, коллег и всех, кто нас читает. Вы руководите компаниями, ведёте учёт, подписываете договоры и принимаете решения, от которых зависит работа многих людей. Спасибо за доверие и за совместную работу.\n\nПусть весна даст больше времени для себя и близких, а дела идут спокойно и с хорошими результатами.\n\nКоманда Advizen Consulting\n+998 33 488 48 88 · Telegram @advizen · Сайт и почта в шапке профиля\n\n#8марта #Узбекистан #Ташкент",
+    "fb": "С 8 Марта!\n\nПоздравляем клиенток, партнёров, коллег и всех, кто нас читает. Вы руководите компаниями, ведёте учёт, подписываете договоры и принимаете решения, от которых зависит работа многих людей. Спасибо за доверие и за совместную работу.\n\nПусть весна даст больше времени для себя и близких, а дела идут спокойно и с хорошими результатами.\n\nКоманда Advizen Consulting\n+998 33 488 48 88 · Telegram @advizen · Сайт и почта в шапке профиля"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Закон «О государственном социальном страховании» ЗРУ-1101; постановления Кабинета Министров № 796 от 17.12.2025 (приложение 4, п. 4, 7, 9, 18–21) и № 314 от 31.05.2024 (приложение 1, п. 3, 22, 24); Трудовой кодекс, ст. 163, 229, 281; Налоговый кодекс, ст. 369",
+  "slides": [
+    {
+      "kicker": "Кадры и зарплата",
+      "title": "Кто платит **больничный**",
+      "text": "Новые правила с 1 июля 2026 года",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a neatly folded soft grey wool blanket and a white ceramic mug of tea on a pale oak desk, and one translucent deep burgundy-red glass thermometer-shaped object lying beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Только **электронный**",
+      "text": "Листок нетрудоспособности оформляет поликлиника в Единой медицинской информационной системе. Оттуда он сам попадает в систему соцстрахования",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a slim tablet with a blank glowing screen lying on a pale limestone surface next to a doctor's stethoscope, and one translucent deep burgundy-red glass capsule-shaped pill lying beside the tablet. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Первые **5 дней**",
+      "text": "Первые 5 дней болезни за календарный год оплачивает работодатель из своих средств. С 6-го дня платит Государственный фонд социального страхования",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: five small plain light wooden blocks in a row on a pale oak desk, followed by a longer row of identical blocks made of translucent deep burgundy-red glass, all casting soft shadows. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Сколько** платят",
+      "text": "60% среднего заработка, при стаже от 8 лет 80%. Отдельным категориям больше. Фонд платит, если страховой стаж не меньше 6 месяцев",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two neat stacks of US dollar banknote bundles with plain paper bands, one noticeably taller than the other, on a pale stone surface, and one translucent deep burgundy-red glass sphere resting between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Лимит **182 дня**",
+      "text": "Фонд платит не больше 182 дней в году. После 77 дней больничных за год ставка ниже на 10 пунктов. При уходе за больным ребёнком до 14 лет лимит больше на 20 дней",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain desk calendar with blank pages standing on a pale oak desk, with a small brass bell beside it and one translucent deep burgundy-red glass hourglass. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Пособие и **НДФЛ**",
+      "text": "Пособие по временной нетрудоспособности облагается НДФЛ: Налоговый кодекс прямо исключает его из списка необлагаемых пособий",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a vintage brass desk calculator with blank keys and a closed blank ledger on a pale limestone surface, and one translucent deep burgundy-red glass disc-shaped paperweight. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Увольнять **нельзя**",
+      "text": "Пока работник на больничном, уволить его по инициативе работодателя нельзя, кроме ликвидации компании. Если заболел в отпуске, отпуск продлевают или переносят",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small closed padlock made of translucent deep burgundy-red glass resting on a neat closed blank folder on a pale oak desk, with a sprig of green eucalyptus beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Посчитаем **пособие**",
+      "text": "Проверим расчёт больничных и кадровые документы",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a bright office on an early spring morning: a pale oak desk by a large window, a closed laptop, a neat stack of blank documents and one translucent deep burgundy-red glass fountain pen lying across them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Работник заболел. Кто платит больничный и сколько: правила, которые действуют с 1 июля 2026 года.\n\n🔹 листок нетрудоспособности только электронный, его оформляет поликлиника;\n🔹 первые 5 дней болезни за календарный год оплачивает работодатель, с 6-го дня Фонд социального страхования;\n🔹 пособие 60% среднего заработка, при стаже от 8 лет 80%;\n🔹 Фонд платит при страховом стаже от 6 месяцев и не больше 182 дней в году;\n🔹 пособие облагается НДФЛ;\n🔹 уволить работника на больничном по инициативе работодателя нельзя, кроме ликвидации компании.\n\n💾 Сохраните, чтобы не потерять\n\nПроверим расчёт больничных и кадровые документы.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#больничный #трудовоеправо #зарплата #кадры #Узбекистан #Ташкент",
+    "fb": "Работник принёс больничный. Кто теперь платит, сколько и что меняется для бухгалтерии? С 1 июля 2026 года больничные идут по новой схеме государственного социального страхования.\n\n1. Основа. С 1 января 2026 года действует Закон «О государственном социальном страховании» (ЗРУ-1101). Порядок выплат утвердил Кабинет Министров постановлением № 796 от 17.12.2025. Для больничных он применяется к случаям, которые начались с 1 июля 2026 года.\n\n2. Электронный листок. Листок нетрудоспособности оформляет поликлиника, роддом или другое уполномоченное медучреждение в электронном виде в Единой медицинской информационной системе Минздрава. Оттуда он автоматически уходит в систему социального страхования. Пособие Фонда назначают без заявления работника после закрытия листка. Работник получает SMS, работодатель — уведомление в личном кабинете.\n\n3. Кто платит. Первые 5 дней нетрудоспособности в календарном году оплачивает работодатель из собственных средств, бюджетные организации — из бюджета. С 6-го дня пособие платит Государственный фонд социального страхования через банк. Пять дней считаются за год, а не за каждый больничный: например, если работник уже болел 3 дня в марте, в мае работодатель оплатит 2 дня, остальное — Фонд.\n\n4. Размер. Обычно 60% среднего заработка, при стаже 8 лет и больше — 80%. Для части работодателя считается общий трудовой стаж, для части Фонда — страховой: 60% при 6–96 месяцах, 80% от 97 месяцев. Некоторым категориям платят больше. Например, работодатель платит 100% работникам, у которых на иждивении трое и больше детей до 16 лет. Фонд добавляет 20 пунктов работникам с инвалидностью I и II группы и родителям четырёх и больше детей до 18 лет.\n\n5. Ограничения. Фонд платит, если страховой стаж не меньше 6 месяцев, и не больше 182 календарных дней в году. При уходе за больным ребёнком до 14 лет — на 20 дней больше, за ребёнком с инвалидностью до 16 лет — на 40. Если за год набралось больше 77 дней больничных, дальше ставка ниже на 10 пунктов. Пособие не платят, если болезнь пришлась на отпуск без сохранения зарплаты, отпуск по уходу за ребёнком или учебный отпуск.\n\n6. Налоги. Пособие по временной нетрудоспособности облагается НДФЛ. Налоговый кодекс освобождает государственные пособия, но больничные прямо исключает из этого списка (ст. 369).\n\n7. Гарантии. Уволить работника по инициативе работодателя в период нетрудоспособности нельзя, исключение — ликвидация организации (ст. 163 Трудового кодекса). Если работник заболел в ежегодном отпуске, отпуск продлевают или по договорённости переносят (ст. 229). Работник должен письменно сообщить об этом работодателю.\n\n💾 Сохраните, чтобы не потерять\n\nПроверим расчёт больничных и кадровые документы.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}

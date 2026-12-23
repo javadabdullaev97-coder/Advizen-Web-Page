@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс, ст. 241, 255, 258, 266, 278, 279, 282, 351, 353, 357 (редакция с учётом ЗРУ-1173 и ЗРУ-1205)",
+  "slides": [
+    {
+      "kicker": "Налоговый кодекс",
+      "title": "НДС с **иностранных** услуг",
+      "text": "Когда налог платит покупатель в Узбекистане",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small matte white desk globe on a pale oak desk next to a closed blank notebook, and one translucent deep burgundy-red glass paper airplane resting in front of the globe. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Место **реализации**",
+      "text": "Общее правило: услуга облагается там, где покупатель. Если заказчик работает в Узбекистане, НДС с услуги иностранца платят здесь. Свои правила для недвижимости, транспорта и др.",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a single plain brass map pin standing upright on a smooth pale limestone surface beside a folded blank paper map, and one translucent deep burgundy-red glass compass lying next to it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Платит **покупатель**",
+      "text": "Если иностранец не стоит на учёте, НДС 12% исчисляет и платит в бюджет покупатель как налоговый агент. Даже если сам он не плательщик НДС",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a plain light wooden box with an open lid on a pale oak desk, a small bundle of US dollar banknotes being placed inside, and one translucent deep burgundy-red glass square tile beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Как **считать**",
+      "text": "Цена с НДС: налог уже внутри суммы контракта. Цена без НДС: агент начисляет 12% сверху за свой счёт. Налог считают по каждой операции отдельно",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a vintage brass desk calculator with blank keys on a pale limestone surface, a sharpened pencil beside it and one translucent deep burgundy-red glass ruler lying in front. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Когда **к зачёту**",
+      "text": "НДС, уплаченный агентом, можно зачесть, если компания плательщик НДС, услуга нужна для облагаемой деятельности и налог реально перечислен в бюджет",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two identical plain glass jars on a pale oak desk, one empty and clear, the other made of translucent deep burgundy-red glass, with a small curved arrow of light wood lying between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Электронные **услуги**",
+      "text": "Софт, облачные сервисы, реклама в интернете. Если покупает компания из Узбекистана, НДС платит она как агент. Если физлицо, иностранец сам встаёт на учёт в течение 30 дней",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a slim open laptop with a blank glowing screen on a pale limestone surface, a pair of wireless earbuds in a white case beside it, and one translucent deep burgundy-red glass cloud-shaped figurine. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Налог **у источника**",
+      "text": "Отдельно от НДС: с роялти и платы за управленческие, технические и консультационные услуги удерживают налог на прибыль 20%. Ставку может снизить налоговое соглашение",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small plain brass water tap fixed to a pale stone block on a pale oak desk, with one translucent deep burgundy-red glass droplet-shaped object resting below the spout. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Проверим **контракты**",
+      "text": "Разберём договоры с иностранцами и посчитаем НДС налогового агента",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a bright office in early spring: a pale oak desk by a large window, a closed laptop, a neat stack of blank contracts with a white envelope bearing no stamps, and one translucent deep burgundy-red glass fountain pen lying across them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Платите иностранной компании за консалтинг, софт или рекламу? С этих услуг в Узбекистане может быть НДС, и платить его будете вы.\n\n🔹 общее правило: услуга облагается там, где работает покупатель;\n🔹 если иностранец не на учёте, НДС 12% платит покупатель как налоговый агент, даже не будучи плательщиком НДС;\n🔹 цена с НДС: налог внутри суммы; без НДС: агент начисляет 12% сверху;\n🔹 зачесть агентский НДС может только плательщик НДС и только после уплаты в бюджет;\n🔹 электронные услуги физлицам: иностранная компания встаёт на учёт сама;\n🔹 отдельно от НДС: налог на прибыль у источника 20% с роялти и технических услуг.\n\n💾 Сохраните, чтобы не потерять\n\nРазберём договоры и посчитаем налоги.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#НДС #налоги #бухгалтерия #Узбекистан #Ташкент",
+    "fb": "Компания в Узбекистане покупает услуги у иностранной фирмы, у которой здесь нет постоянного учреждения: консалтинг, разработку, софт, рекламу. Кто платит НДС и можно ли его вернуть через зачёт? Разбираем по Налоговому кодексу в редакции 2027 года.\n\n1. Место реализации. Общее правило ст. 241: услуга считается оказанной в Узбекистане, если покупатель здесь работает или находится. Для компании это государственная регистрация в Узбекистане. Свои правила есть для услуг, связанных с недвижимостью, ремонтом и обслуживанием имущества на месте, перевозками, обучением и мероприятиями, которые проходят здесь, арендой транспорта, рекламой и электронными услугами.\n\n2. Налоговый агент. Если иностранец не стоит на учёте в налоговых органах, НДС за него исчисляет и перечисляет в бюджет покупатель: юрлицо, ИП или постоянное учреждение нерезидента (ст. 255). Делать это нужно, даже если сам покупатель не плательщик НДС и работает на налоге с оборота. Если в расчётах участвует посредник по договору поручения или комиссии, агентом становится он. Ставка — 12%. Правило не применяется к услугам, освобождённым от НДС (ст. 243–245).\n\n3. Расчёт. Если цена в контракте включает НДС, налог выделяют из суммы (12/112). Если цена без НДС, агент начисляет 12% сверху и платит налог за свой счёт. Налоговую базу определяют по каждой операции отдельно.\n\n4. Зачёт. Платёжка об уплате агентского НДС даёт право на зачёт (ст. 255). Условия ст. 266: компания — плательщик НДС, услуга используется в облагаемой деятельности, налог уже уплачен в бюджет. Компания на налоге с оборота агентский НДС платит, но зачесть его не может.\n\n5. Электронные услуги. Это услуги, оказанные через интернет автоматически: программы и облачные сервисы, хостинг, реклама в сети, онлайн-площадки (ст. 282). Если их покупает юрлицо Узбекистана или постоянное учреждение нерезидента, НДС платит покупатель как налоговый агент. ИП в этом случае агентом не является. Если покупатель — физлицо, плательщиком становится сама иностранная компания: она встаёт на учёт в налоговом органе не позднее 30 календарных дней с начала продаж (ст. 278, 279). Если оплату с физлиц собирает посредник или узбекская площадка, агентом становится он.\n\n6. Налог у источника. Это отдельный налог, не НДС. С доходов нерезидента от источников в Узбекистане, например роялти и платы за управленческие, технические и консультационные услуги, покупатель удерживает налог на прибыль при каждой выплате (ст. 351). Ставка для таких доходов — 20% (ст. 353). Соглашение об избежании двойного налогообложения может снизить ставку или освободить от налога, если иностранец до выплаты передал сертификат налогового резидентства (ст. 357).\n\n💾 Сохраните, чтобы не потерять\n\nРазберём договоры с иностранцами и посчитаем НДС налогового агента.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}

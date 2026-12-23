@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс, ст. 410–417",
+  "slides": [
+    {
+      "kicker": "Налоговый кодекс",
+      "title": "Налог **на имущество**",
+      "text": "Сколько компания платит за свои здания и как считать базу",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a minimalist white architectural model of a small office building on a pale oak desk, and one translucent deep burgundy-red glass cube standing beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что **облагается**",
+      "text": "Недвижимость: здания и сооружения, недострой сверх нормативного срока, непроданное жильё застройщика через 6 месяцев после сдачи. Земля облагается отдельно",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: three white architectural block models of different heights on a pale limestone surface, one of them wrapped in thin plain wooden scaffolding, and one translucent deep burgundy-red glass tile lying in front. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Остаточная **стоимость**",
+      "text": "База: среднегодовая остаточная стоимость, то есть первоначальная стоимость минус амортизация, в среднем за год по концу каждого месяца. Каждый объект считают отдельно",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a white architectural model with a thin brass measuring tape partly unrolled beside it on a pale oak desk, and one translucent deep burgundy-red glass ruler. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Минимум **за 1 м²**",
+      "text": "База здания не ниже минимума за 1 м²: в Ташкенте 3,53 млн сум (≈ $290), в Нукусе и областных центрах 2,35 млн (≈ $193), в остальных местах 1,39 млн (≈ $114)",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a single square sample tile of pale travertine on a pale oak desk, with one translucent deep burgundy-red glass square tile of the same size placed next to it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Ставка **1,5%**",
+      "text": "Общая ставка 1,5%. Недострой сверх нормативного срока 3%. Железные дороги общего пользования, трубопроводы, ЛЭП и законсервированные объекты 0,7%",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small neat stack of US dollar banknote bundles with plain paper bands next to a white building model on a pale limestone surface, and one translucent deep burgundy-red glass sphere. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Льготы** по налогу",
+      "text": "Из базы исключают объекты образования, медицины, культуры, спорта, соцобеспечения и сельхозимущество. Площадь под высокотехнологичным оборудованием: 3 года без налога",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a white architectural model of a low school-like building with a small green model tree beside it on a pale oak desk, and one translucent deep burgundy-red glass leaf. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Авансы и **отчёт**",
+      "text": "Справка о сумме налога до 20 января. Авансы: плательщики налога с оборота раз в квартал, остальные каждый месяц до 10 числа. Годовой отчёт и доплата до 1 марта",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a light wooden letter rack holding a row of plain blank envelopes on a pale oak desk, and one translucent deep burgundy-red glass letter opener lying in front. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Проверим **расчёт**",
+      "text": "Сверим базу, минимальную стоимость и авансы с Налоговым кодексом",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. a bright office in early spring: a pale oak desk by a large window, rolled blank architectural drawings, a closed laptop and one translucent deep burgundy-red glass desk lamp. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Налог на имущество юрлиц: что облагается и как считать.\n\n🔹 объект: здания и сооружения компании, недострой сверх нормативного срока, земля облагается отдельно;\n🔹 база: среднегодовая остаточная стоимость, отдельно по каждому объекту;\n🔹 у зданий база не ниже минимума за 1 м², в Ташкенте 3,53 млн сум (≈ $290);\n🔹 ставка 1,5%, для недостроя сверх нормативного срока 3%;\n🔹 льготы для объектов образования, медицины, культуры, спорта и сельхозимущества;\n🔹 авансы в течение года, годовой отчёт и доплата до 1 марта.\n\n💾 Сохраните, чтобы не потерять\n\nПроверим базу, минимальную стоимость и авансы.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#налоги #налогнаимущество #бухгалтерия #бизнес #Узбекистан #Ташкент",
+    "fb": "Офис, склад или цех на балансе компании облагаются налогом на имущество юридических лиц. Разбираем правила по Налоговому кодексу и показываем расчёт на примере.\n\n1. Кто платит. Юрлица Узбекистана, у которых есть облагаемая недвижимость, и иностранные компании с недвижимостью в Узбекистане. Если имущество взято в финансовую аренду (лизинг), налог платит лизингополучатель, кроме случаев из ст. 480⁶ (ст. 410). Плательщики налога с оборота тоже платят этот налог.\n\n2. Объект (ст. 411). Здания и сооружения, права на которые регистрируются. Объекты незавершённого строительства: не законченные в нормативный срок по проекту, а если срок не установлен, то за 24 месяца с разрешения на строительство. Железные дороги, магистральные трубопроводы, линии связи и электропередачи. Жильё на балансе застройщика, не проданное через 6 месяцев после ввода. Земля объектом не является: за неё платят земельный налог. Не облагаются объекты некоммерческих организаций в некоммерческой деятельности и ряд инфраструктурных объектов.\n\n3. База (ст. 412, 413). Среднегодовая остаточная стоимость: первоначальная стоимость минус амортизация по учётной политике. Остаточные стоимости на конец каждого месяца складывают и делят на 12. Базу определяют отдельно по каждому объекту.\n\n4. Минимальная стоимость. Для зданий и сооружений база не может быть ниже минимума за 1 м²: Ташкент 3 530 000 сум (≈ $290), Нукус и областные центры 2 350 000 сум (≈ $193), другие города и сельская местность 1 390 000 сум (≈ $114). Областные кенгаши могут ввести в районах понижающий коэффициент до 0,5. Если стоимость 1 м² ниже минимума, можно заказать независимую оценку, и её результат станет базой (ст. 412).\n\nПример: офис 200 м² в Ташкенте, среднегодовая остаточная стоимость 500 млн сум. Минимум: 200 × 3 530 000 = 706 млн сум. База 706 млн, налог за год: 706 000 000 × 1,5% = 10 590 000 сум (≈ $870).\n\n5. Ставки (ст. 415). Общая ставка 1,5%. Объекты, не достроенные в нормативный срок, 3%. Железные дороги общего пользования, магистральные трубопроводы, линии связи и электропередачи, а также объекты, законсервированные по решению Кабмина, 0,7%.\n\n6. Льготы (ст. 414). Базу уменьшают на стоимость объектов культуры и искусства, образования, здравоохранения (кроме санаториев в туристических зонах), физкультуры и спорта, социального обеспечения. Также на имущество сельхозпредприятий для производства и хранения сельхозпродукции. Часть объекта, занятая высокотехнологичным оборудованием по перечню Президента, не облагается 3 года с ввода оборудования. Освобождены установки возобновляемой энергетики на 3 или 10 лет в зависимости от мощности и компании общественных объединений лиц с инвалидностью при условиях ст. 414.\n\n7. Сроки (ст. 417). Налоговый период — календарный год. До 20 января компания сдаёт справку о сумме налога на текущий год, новая компания в течение 30 дней после регистрации. Авансы: плательщики налога с оборота платят 1/4 годовой суммы до 20 числа третьего месяца квартала, остальные 1/12 до 10 числа каждого месяца, за январь до 20 января. Годовой отчёт и окончательный платёж до 1 марта следующего года. Если авансы занижены больше чем на 10%, налоговая пересчитает их и начислит пеню. Если здание стоит не там, где компания на учёте, отчёт сдают по месту нахождения здания.\n\n💾 Сохраните, чтобы не потерять\n\nСверим базу, минимальную стоимость и авансы с Налоговым кодексом.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в профиле страницы\n\n#налоги #налогнаимущество"
+  }
+}

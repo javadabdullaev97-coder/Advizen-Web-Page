@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Трудовой кодекс, ст. 129–132, 496",
+  "slides": [
+    {
+      "kicker": "Трудовой кодекс",
+      "title": "**Испытательный** срок",
+      "text": "Сколько длится, кому его не назначают и как расстаться до конца срока",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a young green seedling growing in a small clear glass pot of soil on a pale oak desk, and one translucent deep burgundy-red glass magnifying glass lying beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Только **в договоре**",
+      "text": "Испытание действует, только если оно записано в трудовом договоре. Нет такого условия, значит работник принят без испытания. Назначают его только при приёме, не при переводе",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a blank contract sheet on a pale limestone surface with a fountain pen resting across it, and one translucent deep burgundy-red glass bookmark clip holding the corner. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Не больше **3 месяцев**",
+      "text": "Для руководителя, его заместителей, главного бухгалтера и руководителя филиала до 6 месяцев. Больничный и другие дни отсутствия в срок не входят",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: three plain blank desk calendar pages fanned out on a pale oak desk, and one translucent deep burgundy-red glass metronome standing beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Кому **нельзя**",
+      "text": "Беременным и мамам детей до 3 лет. Работникам до 18 лет. По договору на срок до 6 месяцев. Выпускникам, которые впервые устраиваются по специальности в течение года после учёбы",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a row of five plain light wooden chess pawns on a pale oak desk, with one pawn made of translucent deep burgundy-red glass standing slightly apart from the row. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Права **те же**",
+      "text": "На испытании действует весь Трудовой кодекс. Срок испытания входит в трудовой стаж, в том числе в стаж для отпуска",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small open umbrella made of translucent deep burgundy-red glass standing over a brass key on a pale limestone surface. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Как **расстаться**",
+      "text": "До конца срока каждая сторона может расторгнуть договор, письменно предупредив за 3 дня. Работодатель указывает причины плохого результата, работнику причину называть не нужно",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two halves of a plain light wooden puzzle piece lying slightly apart on a pale oak desk, and one translucent deep burgundy-red glass compass beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Срок **истёк**",
+      "text": "Если срок закончился или до конца меньше 3 дней, а стороны не договорились сократить предупреждение, договор продолжается. Уволить можно только на общих основаниях",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a miniature light wooden garden gate standing open on a pale oak desk, and one translucent deep burgundy-red glass sphere resting just beyond it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Проверим **договоры**",
+      "text": "Сверим трудовые договоры и приказы об испытании с Трудовым кодексом",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. a bright office in early spring: a pale oak desk by a large window, a closed laptop, a neat stack of blank employment contracts and one translucent deep burgundy-red glass stapler. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Испытательный срок: что разрешает Трудовой кодекс.\n\n🔹 испытание действует, только если записано в трудовом договоре;\n🔹 срок не больше 3 месяцев, для руководителя, его заместителей и главбуха до 6;\n🔹 нельзя назначать беременным, мамам детей до 3 лет, работникам до 18 лет и по договору до 6 месяцев;\n🔹 на испытании действует весь Трудовой кодекс, срок идёт в стаж;\n🔹 расстаться можно до конца срока, письменно предупредив за 3 дня;\n🔹 срок истёк, а договор не расторгли: дальше только общие основания.\n\n💾 Сохраните, чтобы не потерять\n\nПроверим трудовые договоры и приказы.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#трудовоеправо #испытательныйсрок #кадры #HR #Узбекистан #Ташкент",
+    "fb": "Испытательный срок часто понимают как время, когда работника можно уволить в любой день и без причин. Трудовой кодекс устроен иначе. Разбираем правила.\n\n1. Только в договоре. Испытание нужно, чтобы проверить, подходит ли работник, и чтобы сам работник решил, остаётся ли он. Условие об испытании записывают в трудовой договор. Если его там нет, работник принят без испытания (ст. 129). Испытание назначают только при приёме. При переводе на другую работу или прикомандировании к другому работодателю его не устанавливают.\n\n2. Срок. Не больше 3 месяцев. Для руководителей организаций, их заместителей, главных бухгалтеров и руководителей обособленных подразделений до 6 месяцев (ст. 130). Период болезни и другие периоды, когда работник фактически отсутствовал, в срок не засчитываются.\n\n3. Кому испытание не устанавливают (ст. 129):\n• беременной женщине, женщине с ребёнком до 3 лет и отцу, который один воспитывает ребёнка до 3 лет;\n• работникам до 18 лет;\n• работникам по трудовому договору на срок до 6 месяцев;\n• выпускникам школ, колледжей, техникумов и вузов, которые впервые устраиваются по специальности в течение года после учёбы, и выпускникам-грантникам, которые выходят на работу по направлению в течение 3 месяцев;\n• социально уязвимым лицам, направленным на резервируемые места;\n• бывшим ученикам, прошедшим у этого работодателя производственное обучение;\n• другим работникам, если это предусмотрено коллективным договором или локальными актами.\nВременным работникам испытание тоже не устанавливают (ст. 496).\n\n4. Права. В период испытания на работника полностью распространяется трудовое законодательство. Испытательный срок входит в трудовой стаж, в том числе в стаж для ежегодного отпуска (ст. 131).\n\n5. Расторжение до конца срока. Каждая сторона вправе прекратить договор, письменно предупредив другую не позднее чем за 3 дня. Сократить этот срок можно только по соглашению сторон (ст. 132). Работодатель прекращает договор при неудовлетворительном результате испытания и указывает причины, по которым работник признан не прошедшим испытание. Работник подаёт письменное заявление, причины значения не имеют. Пока идут 3 дня предупреждения, работник вправе отозвать заявление, а по их окончании может не выходить на работу.\n\n6. Если срок истёк. Если срок испытания закончился или до его конца осталось меньше 3 дней, а одна из сторон не согласна сократить предупреждение, договор продолжает действовать. Дальше расторгнуть его можно только на общих основаниях (ст. 132).\n\n7. Что проверить в документах. В договоре должен быть указан срок испытания. Срок не превышает лимит для должности. Работник не входит в категории, которым испытание запрещено. Причины неудовлетворительного результата указаны в письменном предупреждении. Полный расчёт выдают в день увольнения, включая компенсацию за неиспользованный отпуск (ст. 172).\n\n💾 Сохраните, чтобы не потерять\n\nСверим трудовые договоры и приказы об испытании с Трудовым кодексом.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в профиле страницы\n\n#трудовоеправо #кадры"
+  }
+}

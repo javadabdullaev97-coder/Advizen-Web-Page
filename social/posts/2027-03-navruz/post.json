@@ -1,0 +1,20 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "advizenco.com",
+  "slides": [
+    {
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%",
+      "kicker": null,
+      "title": "С праздником **Навруз**",
+      "text": "Пусть весна принесёт в дом тепло и достаток, а в работу новые силы",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Festive spring still life on a pale oak table: a small hammered copper kazan filled with sumalak, a wooden spoon beside it, a ceramic dish of fresh green wheat sprouts, a sprig of pale pink apricot blossom, and one translucent deep burgundy-red glass bowl of dried apricots. Natural soft morning daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. No people. No text, no logos, no numbers. Vertical 4:5."
+    }
+  ],
+  "caption": {
+    "ru": "21 марта — Навруз, праздник весеннего равноденствия и обновления. В этот день варят сумаляк, накрывают дастархан и навещают близких.\n\nПоздравляем клиентов, партнёров и подписчиков! Пусть весна принесёт в дом тепло и достаток, а в работу новые силы и удачные решения.\n\nС праздником Навруз!\nКоманда Advizen Consulting\n+998 33 488 48 88 · Telegram @advizen · Сайт и почта в шапке профиля\n\n#Навруз #Navruz #Узбекистан #Ташкент",
+    "fb": "21 марта — Навруз, праздник весеннего равноденствия и обновления. В этот день варят сумаляк, накрывают дастархан и навещают близких.\n\nПоздравляем клиентов, партнёров и подписчиков! Пусть весна принесёт в дом тепло и достаток, а в работу новые силы и удачные решения.\n\nС праздником Навруз!\nКоманда Advizen Consulting\n+998 33 488 48 88 · Telegram @advizen · Сайт и почта в шапке профиля"
+  }
+}

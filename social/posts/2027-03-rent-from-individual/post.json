@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Налоговый кодекс, ст. 237, 305, 375, 381, 386–388, 393, 397, 398, 403; Закон о Государственном бюджете (минимальные ставки арендной платы)",
+  "slides": [
+    {
+      "kicker": "Налоговый кодекс",
+      "title": "Аренда у **физлица**",
+      "text": "Офис, склад или машина у человека без статуса ИП: кто и какие налоги платит",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a single brass door key with a plain round leather tag on a pale oak desk, a small matte white model car beside it, and one translucent deep burgundy-red glass house-shaped figurine. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Компания **удерживает НДФЛ**",
+      "text": "Арендная плата считается имущественным доходом физлица. Компания как налоговый агент удерживает из платы НДФЛ 12% и перечисляет его в бюджет. Человек получает сумму за вычетом налога",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two neat stacks of US dollar banknote bundles with plain paper bands on a pale limestone surface, one stack slightly lower than the other, and one translucent deep burgundy-red glass funnel standing between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Не удержали? **Платит компания**",
+      "text": "Если НДФЛ не удержали, компания вносит его в бюджет сама, вместе с пеней. Если налог удержан, декларацию по этому доходу человек не подаёт",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a closed plain envelope with a dark red wax seal on a pale oak desk, and one translucent deep burgundy-red glass desk bell beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Социального налога **нет**",
+      "text": "Социальный налог считают с расходов на оплату труда. Арендная плата не зарплата, поэтому соцналог на неё не начисляют",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a miniature mid-century office chair model and a brass key on a pale stone surface, and one translucent deep burgundy-red glass cube beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**НДС** тоже нет",
+      "text": "Физлицо без статуса ИП не плательщик НДС. В аренде нет НДС, значит и зачесть нечего",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a short roll of plain white receipt paper with a blank strip unrolled on a pale oak desk, and one translucent deep burgundy-red glass ring lying on the paper. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Расход **по прибыли**",
+      "text": "Аренду вычитают при расчёте налога на прибыль, если она нужна для бизнеса и подтверждена документами: договором, актами, платёжками",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: an open blank ledger book with a fountain pen on a pale limestone surface, and one translucent deep burgundy-red glass bowl holding a few plain paper clips. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Если арендатор **не агент**",
+      "text": "Если платит другой человек, а не компания или ИП, владелец сам платит НДФЛ 12% каждый месяц, до 15 числа следующего месяца, и сдаёт годовую декларацию",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a smartphone lying face up with a blank dark screen on a pale oak desk, a house key on a simple ring beside it, and one translucent deep burgundy-red glass coffee cup. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Оформим **аренду**",
+      "text": "Проверим договор, расчёт НДФЛ и документы для расходов",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. a bright office in early spring: a pale oak desk by a large window, two blank lease agreements stacked neatly, a brass key on top and one translucent deep burgundy-red glass desk lamp. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Компания арендует офис, склад или машину у человека без статуса ИП. Кто платит налоги?\n\n🔹 арендная плата для физлица — доход, облагаемый НДФЛ 12%;\n🔹 компания удерживает НДФЛ из платы и перечисляет в бюджет как налоговый агент;\n🔹 не удержали: компания платит налог сама, вместе с пеней;\n🔹 социального налога и НДС в такой аренде нет;\n🔹 аренду можно учесть в расходах по налогу на прибыль, если она нужна для бизнеса и подтверждена документами.\n\n💾 Сохраните, чтобы не потерять\n\nПроверим договор аренды и расчёт НДФЛ.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#налоги #аренда #НДФЛ #бухгалтерия #Узбекистан #Ташкент",
+    "fb": "Офис у знакомого, склад у владельца-физлица, машина директора в аренде у компании. Частая схема, и в ней легко ошибиться с налогами. Разбираем по Налоговому кодексу, что происходит, когда арендодатель — человек без статуса ИП.\n\n1. Доход арендодателя. Доходы от сдачи имущества в аренду относятся к имущественным доходам физлица (ст. 375 НК). Ставка НДФЛ для резидента 12% (ст. 381). Правило одинаковое для недвижимости и для машины.\n\n2. Компания — налоговый агент. Юридические лица Узбекистана, которые выплачивают доход физлицу, признаются налоговыми агентами (ст. 386). Имущественные доходы облагаются у налогового агента (ст. 387). Значит, компания при каждой выплате удерживает 12% НДФЛ и перечисляет в бюджет, а арендодатель получает сумму за вычетом налога (ст. 388). Удобно сразу записать в договоре, что арендная плата указана до удержания НДФЛ. Так не будет спора, сколько человек получит на руки.\n\n3. Ответственность. Если налог не удержан, налоговый агент обязан внести в бюджет сумму неудержанного налога и пеню (ст. 386). Платить её придётся из своих денег, а не из денег арендодателя.\n\n4. Декларация физлица. Если НДФЛ удержала компания, по этому доходу декларацию человек не подаёт: декларируются только имущественные доходы, не обложенные у налогового агента (ст. 393).\n\n5. Социальный налог. Его объект — расходы работодателя на оплату труда работников (ст. 403). Арендная плата к оплате труда не относится, поэтому социальный налог на неё не начисляют.\n\n6. НДС. Плательщики НДС перечислены в ст. 237: юрлица, ИП с доходом выше 1 млрд сум или перешедшие на НДС добровольно и некоторые иностранцы. Физлицо без статуса ИП в этот список не входит. В арендной плате НДС нет, и зачесть компании нечего.\n\n7. Налог на прибыль. Из дохода вычитают обоснованные и документально подтверждённые расходы, связанные с получением дохода (ст. 305). Аренда офиса или склада для работы под это подходит. Нужны договор и документы о пользовании и оплате, например акты и платёжные поручения. Для машины важно показать, что она используется в работе компании.\n\n8. Минимальные ставки. Для целей налогообложения закон о Государственном бюджете на каждый год утверждает минимальные ставки арендной платы за имущество, которое сдают физические и юридические лица. Если в договоре сумма заметно ниже рынка, сверьте её с этими ставками до подписания.\n\n9. Если арендатор не налоговый агент. Например, квартиру снимает другой человек. Тогда владелец платит НДФЛ сам: каждый месяц до 15 числа следующего месяца, а по итогам года сдаёт декларацию (ст. 397, 398). Если договор аренды недвижимости поставлен на учёт в налоговых органах, предварительную декларацию не подают (ст. 397).\n\n💾 Сохраните, чтобы не потерять\n\nПроверим договор аренды, расчёт НДФЛ и документы для расходов.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в профиле страницы\n\n#налоги #аренда"
+  }
+}

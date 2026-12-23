@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Трудовой кодекс, ст. 269, 270, 316, 318, 337–347, 488",
+  "slides": [
+    {
+      "kicker": "Трудовой кодекс",
+      "title": "**Материальная** ответственность",
+      "text": "Когда работник платит за ущерб и сколько",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small cracked white porcelain vase lying on its side on a pale oak desk, its pieces neatly arranged, and one translucent deep burgundy-red glass shard-shaped object standing upright beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Только **прямой** ущерб",
+      "text": "Работник возмещает реальную потерю или порчу имущества и лишние расходы компании. Упущенную выгоду с работника не взыскивают",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a slim laptop with a small chip on its corner and a blank screen on a pale limestone surface, and one translucent deep burgundy-red glass magnifying glass lying beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Обычный **предел**",
+      "text": "По общему правилу не больше среднего месячного заработка. Ответственности нет при форс-мажоре, оправданном риске, крайней необходимости или плохих условиях хранения",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a single neat bundle of US dollar banknotes with a plain paper band on a pale oak desk, with a low translucent deep burgundy-red glass bar lying across in front of it like a limit line. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Полная** ответственность",
+      "text": "Только в случаях из закона: недостача по договору о полной ответственности, умысел, опьянение, преступление, разглашение тайны. Руководитель и главбух отвечают полностью",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a heavy closed safe made of light brushed metal on a pale stone surface, its small door handle made of translucent deep burgundy-red glass, with a ring of plain keys beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Договор о **полной** ответственности",
+      "text": "Письменно и только с работниками от 18 лет, которые обслуживают деньги или товары. Перечень должностей: в колдоговоре или с профкомом. С другими договор недействителен",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: neat stacked cardboard boxes of a small warehouse on a pale oak desk as a miniature, a blank clipboard leaning against them, and one translucent deep burgundy-red glass box on top of the stack. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Сначала **проверка**",
+      "text": "До взыскания работодатель проводит служебное расследование и берёт письменное объяснение. Отказ объясниться оформляют актом. Ущерб считают по данным бухучёта",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: an open blank notebook and a pencil on a pale limestone surface, a pair of reading glasses resting on the page, and one translucent deep burgundy-red glass loupe standing beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Как **взыскать**",
+      "text": "До среднего заработка: приказом не позже месяца со дня обнаружения. Больше или срок пропущен: только через суд. Можно возместить добровольно, в том числе в рассрочку",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small wooden judge's gavel lying on a pale oak desk next to several thin bundles of US dollar banknotes arranged in a row like instalments, and one translucent deep burgundy-red glass sound block under the gavel. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Составим **договор**",
+      "text": "Подготовим договор о полной ответственности и порядок служебного расследования",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a bright office in early spring: a pale oak desk by a large window, a closed laptop, a neat stack of blank documents and one translucent deep burgundy-red glass fountain pen lying across them, a small green plant nearby. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Работник разбил ноутбук или в кассе недостача. Сколько можно с него взыскать по Трудовому кодексу?\n\n🔹 работник возмещает только прямой ущерб, упущенную выгоду не взыскивают;\n🔹 по общему правилу не больше среднего месячного заработка;\n🔹 в полном размере только в случаях из закона: недостача по договору, умысел, опьянение, преступление;\n🔹 договор о полной ответственности: только письменно, с работниками от 18 лет, которые обслуживают деньги или товары;\n🔹 до взыскания нужны служебное расследование и письменное объяснение;\n🔹 до среднего заработка приказом в течение месяца, больше — через суд.\n\n💾 Сохраните, чтобы не потерять\n\nПодготовим договор о полной ответственности и порядок расследования.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#трудовоеправо #кадры #работодатель #Узбекистан #Ташкент",
+    "fb": "Сотрудник повредил оборудование, потерял товар или в кассе нашли недостачу. Что и в каком размере можно взыскать по Трудовому кодексу? Разбираем главу 19.\n\n1. Какой ущерб. Работник возмещает прямой действительный ущерб: реальное уменьшение или порчу имущества компании, в том числе чужого имущества, за которое компания отвечает, а также лишние расходы на восстановление имущества или возмещение вреда третьим лицам. Упущенную выгоду с работника не взыскивают (ст. 337). Нужны вина, противоправное действие и причинная связь (ст. 318). Увольнение после причинения вреда от ответственности не освобождает (ст. 316).\n\n2. Когда ответственности нет. Если ущерб возник из-за непреодолимой силы, оправданного хозяйственного риска, крайней необходимости, необходимой обороны или потому что работодатель не обеспечил нормальные условия хранения вверенного имущества (ст. 338).\n\n3. Обычный предел. По общему правилу работник отвечает в пределах своего среднего месячного заработка (ст. 340). Работодатель вправе полностью или частично отказаться от взыскания (ст. 339).\n\n4. Полная ответственность. Только в случаях из закона (ст. 342): недостача ценностей, вверенных по договору о полной материальной ответственности или по разовому документу, умышленный ущерб, ущерб в состоянии опьянения, в результате преступления, установленного судом, или административного правонарушения, разглашение охраняемой законом тайны. Руководитель, его заместители, главный бухгалтер и руководитель обособленного подразделения отвечают полностью за прямой ущерб, а по требованию участников возмещают и убытки (ст. 488). Работники до 18 лет отвечают полностью только за умысел, опьянение, преступление или административное правонарушение (ст. 341).\n\n5. Договор о полной ответственности. Его заключают письменно с работником от 18 лет, который непосредственно обслуживает денежные или товарные ценности. Договор с работником, в обязанности которого это не входит, недействителен. Перечень таких должностей устанавливают в коллективном договоре, а если его нет, работодатель согласует перечень с профкомом. Ответственность бывает индивидуальной и коллективной (бригадной); чтобы освободиться от неё, работник должен доказать, что не виноват (ст. 343).\n\n6. Расследование. До решения о взыскании работодатель обязан провести служебное расследование и запросить письменное объяснение. Отказ дать объяснение оформляют актом при свидетелях (ст. 344). Размер ущерба определяют по данным бухучёта: основные средства — по балансовой стоимости за вычетом износа, при хищении, недостаче или умышленной порче — по рыночным ценам (ст. 345).\n\n7. Взыскание. Сумму в пределах среднего месячного заработка взыскивают приказом работодателя не позднее месяца со дня обнаружения ущерба. Если сумма больше или месяц прошёл — только через суд (ст. 347). Все удержания из одной зарплаты не могут превышать 50% (ст. 270). Работник может возместить ущерб добровольно, в том числе в рассрочку по письменному обязательству, передать равноценное имущество или исправить повреждённое (ст. 346).\n\n💾 Сохраните, чтобы не потерять\n\nПодготовим договор о полной ответственности и порядок служебного расследования.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "status": "approved",
+  "lang": "ru",
+  "source": "Трудовой кодекс, ст. 125, 157, 160, 163, 165, 170–174, 234, 235",
+  "slides": [
+    {
+      "kicker": "Трудовой кодекс",
+      "title": "Увольнение **по соглашению**",
+      "text": "Как расстаться с работником спокойно и по закону",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two plain white ceramic cups standing close together on a pale oak desk, one of them made of translucent deep burgundy-red glass, with a folded blank sheet of paper between them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/01.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "**Когда** можно",
+      "text": "В любой момент, по бессрочному и срочному договору. Дату стороны выбирают сами. Сроков предупреждения, как при уходе по своему желанию или сокращении, нет",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a simple round wall-style clock with a blank face and no numbers lying flat on a pale limestone surface, and one translucent deep burgundy-red glass key resting beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/02.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Только **письменно**",
+      "text": "Оформляют дополнительным соглашением к трудовому договору. Обязательно указать дату увольнения, дату составления соглашения и реквизиты сторон",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: two blank sheets of paper lying side by side on a pale oak desk with two fountain pens placed parallel on them, and one translucent deep burgundy-red glass paperclip-shaped object holding the sheets together. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/03.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Приказ и **запись**",
+      "text": "Затем приказ со ссылкой на ст. 157 Трудового кодекса. Сведения вносят в трудовую книжку и в Единую национальную систему труда. Причину увольнения в книжку не пишут",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small closed booklet with a plain dark blue cover and a slim laptop with a blank screen on a pale limestone surface, and one translucent deep burgundy-red glass rubber-stamp-shaped object standing beside them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/04.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Что **выплатить**",
+      "text": "В последний день: зарплату и компенсацию за все неиспользованные отпуска. И выдать трудовую книжку или выписку из электронной, а также копию приказа",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a neat stack of US dollar banknote bundles with plain paper bands and a white envelope on a pale oak desk, and one translucent deep burgundy-red glass sun-lounger miniature beside them as a hint of vacation. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/05.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Выходное **пособие**",
+      "text": "По закону при соглашении сторон оно не обязательно. Но стороны вправе прописать его в соглашении или трудовом договоре",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: an open plain gift box made of light cardboard on a pale stone surface with a small bundle of US dollar banknotes inside, and one translucent deep burgundy-red glass ribbon bow lying beside it. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/06.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Почему **безопаснее**",
+      "text": "По инициативе работодателя нужны основание из закона, предупреждение до 2 месяцев, нельзя увольнять на больничном и в отпуске. Ошибка: восстановление и оплата прогула",
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a small classic brass balance scale on a pale oak desk with one pan holding a plain white stone and the other holding one translucent deep burgundy-red glass cube, the scale perfectly level. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/07.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "title": "Подготовим **соглашение**",
+      "text": "Составим соглашение, приказ и расчёт при увольнении",
+      "contacts": true,
+      "prompt": "Photorealistic 3D render, vertical 4:5. Minimal still life: a bright office in early spring: a pale oak desk by a large window, a closed laptop, a neat stack of blank contracts and one translucent deep burgundy-red glass fountain pen lying across them. Natural soft daylight, warm and airy, soft shadows. The upper 40% of the frame is calm and empty for a headline; the subject sits in the lower half. Any paper or screen is blank. No text, no logos, no numbers. Vertical 4:5.",
+      "type": "photo",
+      "img": "img/08.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "caption": {
+    "ru": "Хотите расстаться с сотрудником без конфликта? Соглашение сторон по Трудовому кодексу.\n\n🔹 можно в любой момент, дату стороны выбирают сами, сроков предупреждения нет;\n🔹 оформляют письменным дополнительным соглашением: дата увольнения, дата соглашения, реквизиты сторон;\n🔹 приказ со ссылкой на ст. 157, сведения в трудовую книжку и Единую национальную систему труда;\n🔹 в последний день: зарплата, компенсация за неиспользованные отпуска, книжка и копия приказа;\n🔹 выходное пособие по закону не обязательно, но его можно прописать в соглашении;\n🔹 при увольнении по инициативе работодателя рисков больше: основания, предупреждение, запреты, восстановление.\n\n💾 Сохраните, чтобы не потерять\n\nСоставим соглашение, приказ и расчёт.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля\n\n#трудовоеправо #увольнение #кадры #Узбекистан #Ташкент",
+    "fb": "Работник и компания решили расстаться. Самый спокойный путь — соглашение сторон (ст. 157 Трудового кодекса). Разбираем, как его оформить и что выплатить.\n\n1. Когда можно. Бессрочный и срочный трудовой договор можно прекратить по соглашению сторон в любое время. Дату увольнения работник и работодатель определяют сами. Сроков предупреждения здесь нет: 14 дней действуют, когда работник уходит по своей инициативе (ст. 160), а два месяца — при ликвидации или сокращении (ст. 165).\n\n2. Форма. Оформляют дополнительным соглашением к трудовому договору в письменной форме. В нём обязательно указывают дату прекращения договора, дату составления соглашения и реквизиты сторон (ст. 157). Устной договорённости недостаточно.\n\n3. Приказ. Увольнение оформляют приказом работодателя. Основание пишут точно по формулировке Кодекса со ссылкой на статью (ст. 170). Днём увольнения считается последний день работы.\n\n4. Трудовая книжка. Сведения о прекращении договора вносят в трудовую книжку и в Единую национальную систему труда, где формируется электронная книжка. Причину увольнения в трудовую книжку не записывают (ст. 125). В день увольнения работнику выдают книжку или выписку из электронной книжки и копию приказа (ст. 171).\n\n5. Расчёт. В день увольнения работодатель выплачивает недополученную зарплату и компенсацию за все неиспользованные основные и дополнительные отпуска (ст. 172, 234). Воскресенья при расчёте компенсации не учитываются. Если работник в этот день не работал, деньги выплачивают не позднее трёх дней после его требования. По письменному заявлению работника вместо компенсации можно дать неиспользованный отпуск с последующим увольнением (ст. 235).\n\n6. Выходное пособие. При соглашении сторон оно по закону не обязательно: такого основания нет в перечне ст. 173. Но стороны вправе договориться о выплате и прописать её в соглашении или трудовом договоре.\n\n7. Почему это безопаснее. При увольнении по инициативе работодателя нужно основание из Кодекса, предупреждение (при сокращении — не менее чем за два месяца), в ряде случаев согласование с профкомом. Нельзя увольнять во время больничного, отпуска, командировки (ст. 163). Если суд признает увольнение незаконным, работника восстанавливают, оплачивают вынужденный прогул и моральный вред — не меньше среднемесячной зарплаты, а доказывать законность увольнения должен работодатель (ст. 174).\n\n💾 Сохраните, чтобы не потерять\n\nСоставим соглашение, приказ и расчёт при увольнении.\n📞 +998 33 488 48 88\n✈️ Telegram @advizen\n🌐 Сайт и почта в шапке профиля"
+  }
+}
