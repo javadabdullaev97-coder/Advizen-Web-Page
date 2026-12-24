@@ -63,6 +63,11 @@ export const metadata: Metadata = {
   },
   verification: {
     yandex: ["e149c22fd0bc3d72", "5f2ab940e9bd79f4"],
+    // ChatGPT Business Hub (business profile ownership check)
+    other: {
+      "business-profile-verification":
+        "XwivNi0_9W1bBwah8YkErPHYUlJeMBgpUK4Wh0H53ys",
+    },
   },
 };
 
