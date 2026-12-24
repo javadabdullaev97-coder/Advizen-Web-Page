@@ -54,6 +54,9 @@ const nextConfig: NextConfig = {
       { source: "/expertise/funding", destination: "/expertise", permanent: true },
       { source: "/:locale(ru|uz)/expertise/funding", destination: "/:locale/expertise", permanent: true },
       { source: "/:locale(ru|uz)/terms-of-sale", destination: "/:locale/terms", permanent: true },
+      // An address from the old site that ChatGPT still cites for HR services.
+      { source: "/hr-services", destination: "/expertise/hr", permanent: true },
+      { source: "/:locale(ru|uz)/hr-services", destination: "/:locale/expertise/hr", permanent: true },
     ];
   },
 };
