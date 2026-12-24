@@ -36,7 +36,8 @@
       "on": "{service} orqali ulashish",
       "copy": "Havolani nusxalash",
       "copied": "Havola nusxalandi"
-    }
+    },
+    "coverAlt": "«{title}» maqolasiga illyustratsiya"
   },
   "Publications": {
     "tags": {

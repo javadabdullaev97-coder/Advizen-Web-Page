@@ -36,7 +36,8 @@
       "on": "Share on {service}",
       "copy": "Copy link",
       "copied": "Link copied"
-    }
+    },
+    "coverAlt": "Illustration for the article: {title}"
   },
   "Publications": {
     "tags": {

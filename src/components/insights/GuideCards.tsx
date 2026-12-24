@@ -35,7 +35,7 @@ export default function GuideCards({ heading = true }: { heading?: boolean }) {
             >
               <Image
                 src={g.photo}
-                alt=""
+                alt={t(`items.${g.slug}.coverAlt`)}
                 fill
                 sizes={single || wide ? "100vw" : GUIDES.length % 3 === 0 ? "(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" : "(max-width: 639px) 100vw, 50vw"}
                 className="object-cover object-[50%_22%] transition-transform duration-700 ease-[cubic-bezier(.2,.7,.2,1)] motion-safe:group-hover:scale-[1.03]"

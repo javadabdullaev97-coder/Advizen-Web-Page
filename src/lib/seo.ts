@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { getArticleBySlug } from "./articles";
+import { ARTICLE_META } from "./article-meta";
 import { servicesData, getServiceBySlug } from "./services";
 import { routing, type Locale } from "@/i18n/routing";
 
@@ -64,8 +65,8 @@ export const organizationJsonLd = {
     "https://t.me/advizen",
     "https://uz.linkedin.com/company/advizen-consulting",
     "https://www.instagram.com/advizen_consulting/",
-    "https://x.com/advizen_consult",
     "https://www.youtube.com/@AdvizenConsulting",
+    "https://www.youtube.com/@AdvizenConsultingRU",
     "https://www.facebook.com/people/Advizen-Consulting/61577742804426/",
   ],
 };
@@ -101,9 +102,12 @@ export async function articleMetadata(slug: string, locale: string): Promise<Met
   const url = articleUrl(slug, safe);
   const image = articleImage(article.image);
   const heading = await articleTitle(slug, safe);
-  // Long headlines are cut off in results, so the firm name is added only when it fits.
-  const title = heading.length + ORG_NAME.length + 3 <= 60 ? `${heading} | ${ORG_NAME}` : heading;
-  const description = article.subtitle || article.description;
+  // A headline or subtitle too long for search results has a shorter version in ARTICLE_META.
+  const meta = ARTICLE_META[slug]?.[safe];
+  const short = meta?.title ?? heading;
+  // The firm name is added only when it fits.
+  const title = short.length + ORG_NAME.length + 3 <= 60 ? `${short} | ${ORG_NAME}` : short;
+  const description = meta?.description ?? (article.subtitle || article.description);
 
   const languages = Object.fromEntries(
     routing.locales.map((l: Locale) => [l, articleUrl(slug, l)]),
@@ -377,7 +381,9 @@ export async function servicePageMetadata(slug: string, locale: string): Promise
   const safe = safeLocale(locale);
   const copy = await serviceCopy(slug, safe);
   const canonical = `${homeUrl(safe)}/expertise/${slug}`;
-  const title = SERVICE_TITLE[safe](copy.title);
+  // The full firm name pushes long service titles past what results show, so those get the short name.
+  const full = SERVICE_TITLE[safe](copy.title);
+  const title = full.length > 65 ? full.replace(` | ${ORG_NAME}`, " | Advizen") : full;
   const description = serviceDescription(safe, copy.title, copy.capabilities);
   const languages = Object.fromEntries(
     routing.locales.map((l: Locale) => [l, `${homeUrl(l)}/expertise/${slug}`]),
@@ -415,19 +421,19 @@ const PAGE_CONTENT: Record<PageKey, Record<Locale, { title: string; description:
         "13 services for companies in Uzbekistan: tax, legal, accounting, HR, M&A and due diligence, plus entity management, EOR, payroll and work permits.",
     },
     ru: {
-      title: "Налоговые, юридические, бухгалтерские и HR-услуги в Узбекистане | Advizen",
+      title: "Услуги в Узбекистане: налоги, право, бухучёт, HR | Advizen",
       description:
         "13 услуг для компаний в Узбекистане: налоги, право, бухгалтерия, HR, M&A, due diligence, управление компанией, EOR, зарплата и разрешения.",
     },
     uz: {
-      title: "Oʻzbekistonda soliq, yuridik, buxgalteriya va HR xizmatlari | Advizen",
+      title: "Oʻzbekistonda soliq, huquq, buxgalteriya, HR | Advizen",
       description:
         "Oʻzbekistondagi kompaniyalar uchun 13 xizmat: soliq, huquq, buxgalteriya, HR, M&A, due diligence, EOR, ish haqi va ish ruxsatnomalari.",
     },
   },
   contact: {
     en: {
-      title: "Contact Advizen Consulting | Business Advisory in Tashkent, Uzbekistan",
+      title: "Contact Advizen Consulting | Advisory in Tashkent, Uzbekistan",
       description:
         "Get in touch with Advizen Consulting in Tashkent. Discuss tax, legal, finance, HR, and corporate advisory needs in Uzbekistan and Central Asia.",
     },
@@ -437,7 +443,7 @@ const PAGE_CONTENT: Record<PageKey, Record<Locale, { title: string; description:
         "Свяжитесь с Advizen Consulting в Ташкенте. Обсудите налоговое, правовое, финансовое, HR и корпоративное консультирование в Узбекистане и Центральной Азии.",
     },
     uz: {
-      title: "Advizen Consulting bilan bogʻlanish | Toshkentda biznes konsalting",
+      title: "Advizen Consulting bilan bogʻlanish | Toshkentda konsalting",
       description:
         "Toshkentda Advizen Consulting bilan bogʻlaning. Oʻzbekiston va Markaziy Osiyoda soliq, huquq, moliya, HR va korporativ konsalting masalalarini muhokama qiling.",
     },
@@ -449,31 +455,31 @@ const PAGE_CONTENT: Record<PageKey, Record<Locale, { title: string; description:
         "Expert analysis on tax, legal, finance, HR and regulatory developments in Uzbekistan and Central Asia from the Advizen Consulting advisory team.",
     },
     ru: {
-      title: "Аналитика по бизнесу, налогам и праву Узбекистана | Advizen Consulting",
+      title: "Аналитика по бизнесу, налогам и праву Узбекистана | Advizen",
       description:
         "Экспертная аналитика по налогам, праву, финансам, HR и регуляторным изменениям в Узбекистане и Центральной Азии от команды Advizen Consulting.",
     },
     uz: {
-      title: "Oʻzbekiston biznesi, soliqlari va huquqi boʻyicha tahlillar | Advizen Consulting",
+      title: "Oʻzbekiston biznesi, soliqlari va huquqi tahlili | Advizen",
       description:
         "Oʻzbekiston va Markaziy Osiyoda soliq, huquq, moliya, HR va tartibga solish oʻzgarishlari boʻyicha Advizen Consulting jamoasidan ekspert tahlillari.",
     },
   },
   guides: {
     en: {
-      title: "Guides to Doing Business in Uzbekistan: Tax, Company Setup, Hiring | Advizen",
+      title: "Doing Business in Uzbekistan: Free PDF Guides | Advizen",
       description:
         "Free PDF guides for foreign investors: Doing Business in Uzbekistan 2026 and topic guides on company setup, hiring and migration, tax and IT business.",
     },
     ru: {
-      title: "Гайды по бизнесу в Узбекистане: налоги, открытие компании, найм | Advizen",
+      title: "Гиды по бизнесу в Узбекистане: налоги, найм, учёт | Advizen",
       description:
         "Бесплатные PDF-гайды для иностранных инвесторов: Doing Business in Uzbekistan 2026 и тематические гайды по открытию компании, найму и миграции, налогам и IT.",
     },
     uz: {
-      title: "Oʻzbekistonda biznes boʻyicha qoʻllanmalar: soliqlar, kompaniya ochish, xodim yollash | Advizen",
+      title: "Oʻzbekistonda biznes boʻyicha qoʻllanmalar | Advizen",
       description:
-        "Xorijiy investorlar uchun bepul PDF qoʻllanmalar: Doing Business in Uzbekistan 2026 hamda kompaniya ochish, xodim yollash va migratsiya, soliqlar va IT boʻyicha mavzuli qoʻllanmalar.",
+        "Xorijiy investorlar uchun bepul PDF qoʻllanmalar: Doing Business in Uzbekistan 2026, kompaniya ochish, xodim yollash, soliqlar, buxgalteriya va IT.",
     },
   },
   privacy: {

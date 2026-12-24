@@ -157,6 +157,7 @@ export function HomeServices() {
 export function HomeInsights() {
   const t = useTranslations("HomeModern.insights");
   const tPub = useTranslations("Publications");
+  const tGuide = useTranslations("InsightsModern.guide");
   const locale = useLocale();
   const recent = sortedPublications(publications.filter((p) => p.hasRead)).slice(0, 3);
   const dateFmt = new Intl.DateTimeFormat(locale, { month: "short", year: "numeric" });
@@ -180,7 +181,7 @@ export function HomeInsights() {
         </div>
         <Image
           src="/Articles Image/DBU_cover.webp"
-          alt=""
+          alt={tGuide("coverAlt")}
           width={1000}
           height={1000}
           sizes="(max-width: 639px) 200px, 280px"

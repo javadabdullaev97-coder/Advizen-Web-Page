@@ -200,7 +200,7 @@ export default function ArticleView({ article }: { article: PublicationArticle }
             {article.image && (
               <Image
                 src={article.image}
-                alt=""
+                alt={t("coverAlt", { title })}
                 fill
                 preload
                 sizes="100vw"

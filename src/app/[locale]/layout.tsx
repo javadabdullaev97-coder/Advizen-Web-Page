@@ -23,7 +23,7 @@ const localeMetadata: Record<Locale, { title: string; description: string; ogLoc
     ogLocale: "en_US",
   },
   ru: {
-    title: "Налоговый, юридический и бухгалтерский консалтинг в Узбекистане | Advizen",
+    title: "Консалтинг в Узбекистане: налоги, право, бухучёт | Advizen",
     description:
       "Налоговые, юридические, бухгалтерские и HR-услуги для компаний, которые выходят на рынок Узбекистана и работают в нём. Одна команда и один координирующий партнёр.",
     ogLocale: "ru_RU",

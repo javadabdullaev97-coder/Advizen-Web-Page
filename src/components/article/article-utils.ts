@@ -99,10 +99,15 @@ export function practiceFor(category: string): { key: Practice; href: string } {
   return { key, href: PRACTICE_HREF[key] };
 }
 
-/** Same category first, then the rest; newest first within each; never the current article. */
+/** Up to two from the same category, then others; never the current article. */
 export function relatedArticles(current: Publication, count = 3): Publication[] {
-  const others = sortedPublications(publications.filter((p) => p.hasRead && p.slug !== current.slug));
-  const same = others.filter((p) => p.category === current.category);
-  const rest = others.filter((p) => p.category !== current.category);
+  const all = sortedPublications(publications.filter((p) => p.hasRead));
+  const at = all.findIndex((p) => p.slug === current.slug);
+  // The articles that follow this one in date order, wrapping round to the newest. Picking from that
+  // ring gives every article links from its neighbours; taking the newest each time left older
+  // articles linked from the list page only.
+  const ring = at < 0 ? all : [...all.slice(at + 1), ...all.slice(0, at)];
+  const same = ring.filter((p) => p.category === current.category).slice(0, count - 1);
+  const rest = ring.filter((p) => !same.includes(p));
   return [...same, ...rest].slice(0, count);
 }
