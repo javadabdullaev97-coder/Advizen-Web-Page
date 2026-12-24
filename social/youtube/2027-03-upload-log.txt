@@ -1,0 +1,27 @@
+YouTube March 2027. RU channel UCrnG1DwhaQd1A0bIoTAy5gg, EN channel UCDqj9WguMljmRXiLoIVcdnA. All scheduled 18:00 Tashkent. Upload started 24.12.2026 ~20:50.
+ru tesla 01.03 R2DtK0kT9m0 (cover set at upload)
+ru interest 03.03 V7PMBwq1S6Y (cover set at upload)
+ru coke 05.03 _ozTxTpth3w (cover set at upload)
+ru secret 08.03 W-dnFLWql3Q (cover set at upload)
+en tesla 01.03 9IbXY44YA_U
+ru bratz 10.03 tG9vhzunGTo (cover set at upload)
+en interest 03.03 GlngOve9_zw
+ru workwork 12.03 OzSDNzw7hxQ (cover set at upload)
+en coke 05.03 vK56qwDdDLM
+ru panama 15.03 iDzK6xMKgWc (cover set at upload)
+en secret 08.03 TmaqMaQB9_M
+ru ubo 17.03 r_fvxLAywl8 (cover set at upload)
+en bratz 10.03 ZNHdb1wZtOM
+ru becker 19.03 N6YAj950BBg (cover set at upload)
+en workwork 12.03 dwguLofkzQw
+ru insolvency 22.03 JWBJfP5n1BU (cover set at upload)
+en panama 15.03 Sq8-_CWQY7c
+en ubo 17.03 RNxiuNAevXs
+ru uber 24.03 RbfW-S9wqJk (cover set at upload)
+ru gph 26.03 zQyisYNFa6U (cover set at upload)
+en becker 19.03 X7__cKTCE2w
+ru gsk 29.03 IIEbKjyu1MA (cover set at upload)
+ru tp 31.03 8sj-esSarjQ (cover set at upload)
+ru status 24.12.2026: 14 of 14 uploaded 20:50-21:20, all scheduled 18:00 (01-31.03), covers set.
+en status 24.12.2026: 9 March reels (tesla ... becker) + Feb taxaudit uploaded; insolvency hit "Daily upload limit reached" at ~21:17. Left: insolvency 22.03, uber 24.03, gph 26.03, gsk 29.03, tp 31.03 - after 21:20 on 25.12.
+Check 24.12.2026 (independent, read-only): RU 14/14 and EN 10/10 match manifests - title, description (SHA-256), date, 18:00 Tashkent, Scheduled, processed, no claims; RU custom covers present; no drafts or failed uploads; the 5 pending EN reels are absent from the channel.
