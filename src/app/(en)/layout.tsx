@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     // ChatGPT Business Hub (business profile ownership check)
     other: {
       "business-profile-verification":
-        "XwivNi0_9W1bBwah8YkErPHYUlJeMBgpUK4Wh0H53ys",
+        "tGBBw4pcuxpf9fJ-jEiOe1_GdNoV0ianaXzlGpVo9Ko",
     },
   },
 };
