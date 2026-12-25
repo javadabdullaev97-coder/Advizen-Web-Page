@@ -22,3 +22,4 @@ corp 06.01
 escrow 07.01
 bigmac 08.01
 license 09.01
+fuelvat 26.12.2026 07:30 (extra reel outside the plan: VAT on petrol, captions-2026-12/reel-fuelvat.*), scheduled 26.12

@@ -20,7 +20,7 @@
 | Ср 17.03 | Бенефициарный собственник (ubo) | RU r_fvxLAywl8 / EN RNxiuNAevXs | пачка 21.02 |
 | Пт 19.03 | Кейс: Борис Беккер (becker) | RU N6YAj950BBg / EN X7__cKTCE2w | пачка 21.02 |
 | Пн 22.03 | Несостоятельность (insolvency) | RU JWBJfP5n1BU / EN 75ndEn9XVXk | пачка 07.03 |
-| Ср 24.03 | Кейс: Uber и водители (uber) | RU RbfW-S9wqJk / EN gxiDkZIHvuA | пачка 07.03 |
+| Ср 24.03 | Кейс: Uber и водители (uber) | RU U69TgJm9m0w / EN eIdvLktsTm0 | пачка 07.03 |
 | Пт 26.03 | ГПХ или трудовой договор (gph) | RU zQyisYNFa6U / EN xoGQ2F0qnUE | пачка 07.03 |
 | Пн 29.03 | Кейс: GSK и налоговая США (gsk) | RU IIEbKjyu1MA / EN WPw0B1QCwv8 | пачка 07.03 |
 | Ср 31.03 | Трансфертное ценообразование (tp) | RU 8sj-esSarjQ / EN edEm5P55E3Q | пачка 07.03 |

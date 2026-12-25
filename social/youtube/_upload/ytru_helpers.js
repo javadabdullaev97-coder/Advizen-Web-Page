@@ -7,7 +7,7 @@ const norm = s => s.replace(/[\s  ]+/g,' ').trim();
 const D = () => document.querySelector('ytcp-uploads-dialog');
 window.__sleep=sleep; window.__norm=norm; window.__D=D;
 window.__ytFill = (t, d) => { const b = [...D().querySelectorAll('#textbox[contenteditable="true"]')]; const set = (el, v) => { el.focus(); document.execCommand('selectAll'); document.execCommand('insertText', false, v); el.dispatchEvent(new Event('input', {bubbles:true})); el.blur(); }; set(b[0], t); set(b[1], d); window.getSelection().removeAllRanges(); return [b[0].innerText, b[1].innerText.length, [...D().querySelectorAll('a')].map(a=>a.href).filter(h=>/youtu\.be|shorts/.test(h))[0]]; };
-window.__ytAll = async (date) => {
+window.__ytAll = async (date) => { const TM=window.__TM||'6:00 PM';
   const dlg = D();
   for (let i = 0; i < 3; i++) { dlg.querySelector('#next-button').click(); await sleep(1500); }
   dlg.querySelector('#second-container-expand-button').click(); await sleep(1000);
@@ -17,12 +17,12 @@ window.__ytAll = async (date) => {
   dinp.focus(); s.call(dinp, date); dinp.dispatchEvent(new Event('input',{bubbles:true})); dinp.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,bubbles:true})); await sleep(800);
   document.body.click(); await sleep(300);
   const tinp = [...dlg.querySelectorAll('input')].find(i=>/M$/.test(i.value));
-  const fi = () => [...document.querySelectorAll('tp-yt-paper-item')].find(e => norm(e.innerText) === '6:00 PM' && e.offsetParent);
+  const fi = () => [...document.querySelectorAll('tp-yt-paper-item')].find(e => norm(e.innerText) === TM && e.offsetParent);
   let it = fi(); if (!it) { tinp.click(); await sleep(700); it = fi(); }
   if (!it) return 'no time item';
   it.click(); await sleep(500);
   const pre = [norm(dlg.querySelector('#datepicker-trigger').innerText), norm(tinp.value)];
-  if (pre[0] !== date || pre[1] !== '6:00 PM') return ['mismatch', pre];
+  if (pre[0] !== date || pre[1] !== TM) return ['mismatch', pre];
   dlg.querySelector('#done-button').click(); await sleep(2500);
   const got = [...document.querySelectorAll('ytcp-button, button, tp-yt-paper-button')].find(b => /^Got it$/.test(norm(b.innerText)) && b.offsetParent);
   if (got) got.click();

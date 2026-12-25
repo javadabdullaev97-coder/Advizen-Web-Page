@@ -31,3 +31,7 @@ en gph 26.03 xoGQ2F0qnUE
 en gsk 29.03 WPw0B1QCwv8
 en tp 31.03 edEm5P55E3Q
 en status 25.12.2026: remaining 5 (insolvency, uber, gph, gsk, tp) uploaded 21:40-21:50; March EN 14 of 14 scheduled 18:00 (01-31.03). Checked in the Shorts list: titles, dates, status Scheduled, no drafts or failed uploads.
+ru uber 24.03 U69TgJm9m0w (26.12.2026: new version with the whole car, cover set; replaces RbfW-S9wqJk)
+en uber 24.03 eIdvLktsTm0 (26.12.2026: new version with the whole car; replaces gxiDkZIHvuA)
+ru fuelvat 26.12.2026 07:30 zSwqYnQSTD4 (VAT on petrol, extra reel outside the plan, cover set)
+uber old versions (RbfW-S9wqJk, gxiDkZIHvuA) set to Private 26.12.2026, not deleted.
