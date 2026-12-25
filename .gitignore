@@ -59,3 +59,7 @@ social/reels/**/*.mp4
 # Social: raw generation sources and voice test takes (local only)
 social/posts/*/img/raw/
 social/reels/**/*.wav
+
+# Private channel statistics (this repository is public)
+social/youtube/analytics/
+__pycache__/
