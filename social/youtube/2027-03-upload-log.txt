@@ -25,3 +25,9 @@ ru tp 31.03 8sj-esSarjQ (cover set at upload)
 ru status 24.12.2026: 14 of 14 uploaded 20:50-21:20, all scheduled 18:00 (01-31.03), covers set.
 en status 24.12.2026: 9 March reels (tesla ... becker) + Feb taxaudit uploaded; insolvency hit "Daily upload limit reached" at ~21:17. Left: insolvency 22.03, uber 24.03, gph 26.03, gsk 29.03, tp 31.03 - after 21:20 on 25.12.
 Check 24.12.2026 (independent, read-only): RU 14/14 and EN 10/10 match manifests - title, description (SHA-256), date, 18:00 Tashkent, Scheduled, processed, no claims; RU custom covers present; no drafts or failed uploads; the 5 pending EN reels are absent from the channel.
+en insolvency 22.03 75ndEn9XVXk
+en uber 24.03 gxiDkZIHvuA
+en gph 26.03 xoGQ2F0qnUE
+en gsk 29.03 WPw0B1QCwv8
+en tp 31.03 edEm5P55E3Q
+en status 25.12.2026: remaining 5 (insolvency, uber, gph, gsk, tp) uploaded 21:40-21:50; March EN 14 of 14 scheduled 18:00 (01-31.03). Checked in the Shorts list: titles, dates, status Scheduled, no drafts or failed uploads.
