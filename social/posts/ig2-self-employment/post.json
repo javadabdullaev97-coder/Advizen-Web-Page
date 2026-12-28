@@ -1,7 +1,7 @@
 {
   "status": "draft",
   "lang": "ru",
-  "source": "Налоговый кодекс, ст. 408, 461, 462, 465, 467; Указ УП-50 от 19.03.2025; ПП-4742 от 08.06.2020",
+  "source": "Налоговый кодекс, ст. 408, 461, 462, 465, 467; Указы УП-50 от 19.03.2025, УП-100 от 26.05.2026; ПП-4742 от 08.06.2020",
   "slides": [
     {
       "type": "photo",
@@ -9,7 +9,7 @@
       "pos": "50% 60%",
       "kicker": "Самозанятость",
       "title": "Работать на себя **за 1%**",
-      "text": "Кто может стать самозанятым, какие виды разрешены и что будет при доходе больше 12 000 БРВ",
+      "text": "Кто может стать самозанятым, какие виды разрешены и что будет при доходе больше 12 000 БРВ",
       "prompt": "Photorealistic 3D render, vertical 4:5. A single translucent deep burgundy-red glass carry toolbox with a simple arched handle and a closed lid stands on a low bench of pale warm travertine, beside a neatly folded natural linen work apron and a small coiled cloth measuring tape. Natural soft daylight from a large window on the side, bright and warm, not washed out, a gentle red-tinted glow on the stone. The upper 40% of the frame is calm empty space, a plain warm limestone wall in soft light. Subject in the lower half. No text, no logos. Vertical 4:5."
     },
     {
@@ -25,14 +25,14 @@
       "img": "img/03.jpg",
       "pos": "50% 60%",
       "title": "**1%** с оборота",
-      "text": "С первого сума и до 12 000 БРВ в год (около $430 000). Если платит компания, она удерживает налог сама",
+      "text": "С первого сума и до 12 000 БРВ в год (около $430 000). Если платит компания, она удерживает налог сама",
       "prompt": "Vertical 4:5 photorealistic 3D render of a simple still life: one smooth translucent deep burgundy-red glass coin, plain with no engraving, standing upright on a light warm limestone surface. Natural soft daylight from the side casts a gentle red-tinted glow on the stone. The upper 40% of the frame is an empty pale stone wall in soft light; the coin sits in the lower half. Low camera angle, minimal composition. No text, no logos. Vertical 4:5."
     },
     {
       "type": "photo",
       "img": "img/04.jpg",
       "pos": "50% 60%",
-      "title": "Порог **12 000 БРВ**",
+      "title": "Порог **12 000 БРВ**",
       "text": "Сверх него со дня превышения — НДС и налог на прибыль, а налоги платятся в порядке, как у ИП",
       "prompt": "Vertical 4:5 photorealistic 3D render of a bright home kitchen windowsill in white stone: one translucent deep burgundy-red glass jug without markings, filled with clear water right up to the brim. Beside it a folded linen towel and a small pot of basil. Natural soft daylight pours through the window, sparkling through the glass. The upper 40% of the frame is calm window light and a pale wall; the jug sits in the lower half. Three-quarter side view. No text, no logos. Vertical 4:5."
     },
