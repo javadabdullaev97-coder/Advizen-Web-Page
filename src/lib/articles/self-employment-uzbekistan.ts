@@ -7,14 +7,14 @@ const article: Record<string, LocalizedArticle> = {
     readTime: "6 min read",
     inShort: {
       figures: [
-        { value: "1%", label: "Turnover tax on a self-employed person's income since 1 January 2026, from the first soum up to UZS 1 billion a year" },
-        { value: "UZS 1bn", label: "Annual income above which a self-employed person moves to VAT and profit tax" },
+        { value: "1%", label: "Turnover tax on a self-employed person's income since 1 January 2026, from the first soum up to 12,000 BCV a year" },
+        { value: "12,000 BCV", label: "Annual income (UZS 5.28bn, about $430,000) above which a self-employed person moves to VAT and profit tax" },
         { value: "1 BCV", label: "Minimum voluntary annual social tax, paid to the Pension Fund by 31 December" },
         { value: "72", label: "Permitted activities on the list in force since 1 January 2026, down from 104" },
       ],
       points: [
         "Since 1 July 2020, registering as self-employed in Uzbekistan is a notification through the Soliq mobile app or the taxpayer's personal cabinet, with no state fee and a QR code as proof of status.",
-        "Since 1 January 2026 the former exemption for income up to UZS 100 million no longer applies: self-employed income is subject to 1% turnover tax up to UZS 1 billion a year.",
+        "Since 1 January 2026 the former exemption for income up to UZS 100 million no longer applies: self-employed income is subject to 1% turnover tax. Since 1 June 2026 the regime applies up to 12,000 BCV a year (UZS 5.28 billion, about $430,000), instead of the former UZS 1 billion limit (Presidential Decree UP-100).",
         "A company that pays a self-employed person withholds the 1% tax at source once the tax authority notifies it.",
         "Self-employed individuals do not need to keep full accounting records.",
         "Since 1 January 2026 the list of permitted activities has 72 items, down from 104, under Presidential Decree UP-50 of 19 March 2025.",
@@ -34,8 +34,8 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul",
         items: [
-          "Since 1 January 2026, income from sales of goods and services up to UZS 1 billion a year is subject to 1% turnover tax; the former exemption for income up to UZS 100 million has been abolished",
-          "Above UZS 1 billion a year, VAT and profit tax apply from the day the threshold is reached, and taxes other than social tax are paid as by an individual entrepreneur",
+          "Since 1 January 2026, income from sales of goods and services is subject to 1% turnover tax; since 1 June 2026 the regime applies up to 12,000 BCV a year (UZS 5.28 billion, about $430,000) under Presidential Decree UP-100; the former exemption for income up to UZS 100 million has been abolished",
+          "Above 12,000 BCV a year, VAT and profit tax apply from the day the threshold is reached, and taxes other than social tax are paid as by an individual entrepreneur",
           "A company paying a self-employed person withholds the 1% tax at source once the tax authority notifies it",
           "No need to maintain full accounting records",
           "Registration takes minutes via the Soliq mobile app with no state fee",
@@ -64,7 +64,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "blockquote",
-        text: "Self-employment in Uzbekistan remains one of the most accessible tax regimes in the region — since 1 January 2026, a 1% turnover tax on income up to UZS 1 billion a year combined with minimal administrative burden makes it an attractive starting point for freelancers and small service providers whose activity is on the permitted list.",
+        text: "Self-employment in Uzbekistan remains one of the most accessible tax regimes in the region — since 1 January 2026, a 1% turnover tax, available since 1 June 2026 on income up to 12,000 BCV a year, combined with minimal administrative burden makes it an attractive starting point for freelancers and small service providers whose activity is on the permitted list.",
       },
     ],
     faq: [
@@ -74,7 +74,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "What taxes do self-employed individuals pay in Uzbekistan?",
-        answer: "Since 1 January 2026, self-employed individuals in Uzbekistan pay 1% turnover tax on income from sales of goods and services up to UZS 1 billion a year; the former exemption for income up to UZS 100 million has been abolished. Once income exceeds UZS 1 billion, VAT and profit tax apply from the day the threshold is reached. Social tax is voluntary. No full accounting records are required.",
+        answer: "Since 1 January 2026, self-employed individuals in Uzbekistan pay 1% turnover tax on income from sales of goods and services; since 1 June 2026 the regime applies up to 12,000 BCV a year (UZS 5.28 billion, about $430,000). The former exemption for income up to UZS 100 million has been abolished. VAT and profit tax apply from the day income exceeds this threshold. Social tax is voluntary. No full accounting records are required.",
       },
       {
         question: "Does a company have to withhold tax when it pays a self-employed person?",
@@ -96,14 +96,14 @@ const article: Record<string, LocalizedArticle> = {
     readTime: "6 мин чтения",
     inShort: {
       figures: [
-        { value: "1%", label: "Налог с оборота на доход самозанятого с 1 января 2026 года — с первого сума и до 1 млрд сумов в год" },
-        { value: "1 млрд сум", label: "Годовой доход, при превышении которого самозанятый переходит на НДС и налог на прибыль" },
+        { value: "1%", label: "Налог с оборота на доход самозанятого с 1 января 2026 года — с первого сума и до 12 000 БРВ в год" },
+        { value: "12 000 БРВ", label: "Годовой доход (5,28 млрд сумов, около $430 000), при превышении которого самозанятый переходит на НДС и налог на прибыль" },
         { value: "1 БРВ", label: "Минимальный добровольный годовой социальный налог в Пенсионный фонд, уплачивается до 31 декабря" },
         { value: "72", label: "Число разрешённых видов деятельности в перечне, действующем с 1 января 2026 года (было 104)" },
       ],
       points: [
         "С 1 июля 2020 года регистрация самозанятого в Узбекистане — уведомление через приложение Soliq или личный кабинет налогоплательщика, без госпошлины, с QR-кодом в подтверждение статуса.",
-        "С 1 января 2026 года прежнее освобождение для доходов до 100 млн сумов не действует: доход самозанятого облагается налогом с оборота по ставке 1% до 1 млрд сумов в год.",
+        "С 1 января 2026 года прежнее освобождение для доходов до 100 млн сумов не действует: доход самозанятого облагается налогом с оборота по ставке 1%. С 1 июня 2026 года режим действует до 12 000 БРВ в год (5,28 млрд сумов, около $430 000) вместо прежнего 1 млрд сумов (Указ УП-100).",
         "Компания, которая платит самозанятому, удерживает налог 1% у источника выплаты на основании уведомления налоговых органов.",
         "Самозанятым не нужно вести полный бухгалтерский учёт.",
         "С 1 января 2026 года перечень разрешённых видов деятельности сокращён со 104 до 72 пунктов Указом Президента № УП-50 от 19 марта 2025 года.",
@@ -123,8 +123,8 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul",
         items: [
-          "С 1 января 2026 года доход от реализации товаров и услуг до 1 млрд сумов в год облагается налогом с оборота по ставке 1%; прежнее освобождение для доходов до 100 млн сумов отменено",
-          "При доходе свыше 1 млрд сумов в год со дня достижения порога применяются НДС и налог на прибыль, а налоги (кроме социального) уплачиваются в порядке, установленном для индивидуальных предпринимателей",
+          "С 1 января 2026 года доход от реализации товаров и услуг облагается налогом с оборота по ставке 1%; с 1 июня 2026 года режим действует до 12 000 БРВ в год (5,28 млрд сумов, около $430 000) по Указу УП-100; прежнее освобождение для доходов до 100 млн сумов отменено",
+          "При доходе свыше 12 000 БРВ в год со дня достижения порога применяются НДС и налог на прибыль, а налоги (кроме социального) уплачиваются в порядке, установленном для индивидуальных предпринимателей",
           "Компания, которая платит самозанятому, удерживает налог 1% у источника выплаты на основании уведомления налоговых органов",
           "Полный бухгалтерский учёт не требуется",
           "Регистрация занимает несколько минут через приложение Soliq без госпошлины",
@@ -153,7 +153,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "blockquote",
-        text: "Самозанятость в Узбекистане остаётся одним из самых доступных налоговых режимов в регионе — с 1 января 2026 года налог с оборота 1% на доход до 1 млрд сумов в год в сочетании с минимальной административной нагрузкой делает её привлекательной отправной точкой для фрилансеров и небольших поставщиков услуг, чей вид деятельности есть в разрешённом перечне.",
+        text: "Самозанятость в Узбекистане остаётся одним из самых доступных налоговых режимов в регионе — с 1 января 2026 года налог с оборота 1% на доход, который с 1 июня 2026 года не превышает 12 000 БРВ в год, в сочетании с минимальной административной нагрузкой делает её привлекательной отправной точкой для фрилансеров и небольших поставщиков услуг, чей вид деятельности есть в разрешённом перечне.",
       },
     ],
     faq: [
@@ -163,7 +163,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "Какие налоги платят самозанятые в Узбекистане?",
-        answer: "С 1 января 2026 года самозанятые в Узбекистане уплачивают налог с оборота по ставке 1% с дохода от реализации товаров и услуг до 1 млрд сумов в год; прежнее освобождение для доходов до 100 млн сумов отменено. При превышении 1 млрд сумов со дня достижения порога применяются НДС и налог на прибыль. Социальный налог уплачивается добровольно. Вести полный бухгалтерский учёт не требуется.",
+        answer: "С 1 января 2026 года самозанятые в Узбекистане уплачивают налог с оборота по ставке 1% с дохода от реализации товаров и услуг; с 1 июня 2026 года режим действует до 12 000 БРВ в год (5,28 млрд сумов, около $430 000). Прежнее освобождение для доходов до 100 млн сумов отменено. Со дня превышения этого порога применяются НДС и налог на прибыль. Социальный налог уплачивается добровольно. Вести полный бухгалтерский учёт не требуется.",
       },
       {
         question: "Должна ли компания удерживать налог при оплате услуг самозанятого?",
@@ -185,14 +185,14 @@ const article: Record<string, LocalizedArticle> = {
     readTime: "6 daqiqa oʻqish",
     inShort: {
       figures: [
-        { value: "1%", label: "2026-yil 1-yanvardan oʻzini-oʻzi band qiluvchining birinchi soʻmdan yiliga 1 mlrd soʻmgacha boʻlgan daromadiga aylanma soliq" },
-        { value: "1 mlrd soʻm", label: "Yillik daromad chegarasi: undan oshganda oʻzini-oʻzi band qiluvchi QQS va foyda soligʻiga oʻtadi" },
+        { value: "1%", label: "2026-yil 1-yanvardan oʻzini-oʻzi band qiluvchining birinchi soʻmdan yiliga 12 000 BHMgacha boʻlgan daromadiga aylanma soliq" },
+        { value: "12 000 BHM", label: "Yillik daromad chegarasi (5,28 mlrd soʻm, taxminan $430 000): undan oshganda oʻzini-oʻzi band qiluvchi QQS va foyda soligʻiga oʻtadi" },
         { value: "1 BHM", label: "Pensiya jamgʻarmasiga 31-dekabrgacha toʻlanadigan ixtiyoriy yillik ijtimoiy soliqning eng kam miqdori" },
         { value: "72", label: "2026-yil 1-yanvardan amal qilayotgan roʻyxatdagi ruxsat etilgan faoliyat turlari soni (avval 104 ta edi)" },
       ],
       points: [
         "2020-yil 1-iyuldan boshlab Oʻzbekistonda oʻzini-oʻzi band qiluvchi sifatida roʻyxatga olish Soliq mobil ilovasi yoki soliq toʻlovchining shaxsiy kabineti orqali xabardor qilish tartibida, davlat bojisiz amalga oshiriladi va maqom dalili sifatida QR-kod beriladi.",
-        "2026-yil 1-yanvardan 100 mln soʻmgacha boʻlgan daromad uchun avvalgi ozod qilish amal qilmaydi: oʻzini-oʻzi band qiluvchining yiliga 1 mlrd soʻmgacha boʻlgan daromadi 1% aylanma soliqqa tortiladi.",
+        "2026-yil 1-yanvardan 100 mln soʻmgacha boʻlgan daromad uchun avvalgi ozod qilish amal qilmaydi: oʻzini-oʻzi band qiluvchining daromadi 1% aylanma soliqqa tortiladi. 2026-yil 1-iyundan bu tartib avvalgi 1 mlrd soʻm oʻrniga yiliga 12 000 BHM (5,28 mlrd soʻm, taxminan $430 000)gacha boʻlgan daromadga qoʻllanadi (PF-100-son Farmon).",
         "Oʻzini-oʻzi band qiluvchiga haq toʻlaydigan kompaniya soliq organlarining xabarnomasi asosida 1% soliqni toʻlov manbaida ushlab qoladi.",
         "Oʻzini-oʻzi band qiluvchilar toʻliq buxgalteriya hisobini yuritishi shart emas.",
         "2026-yil 1-yanvardan Prezidentning 2025-yil 19-martdagi PF-50-son Farmoni bilan ruxsat etilgan faoliyatlar roʻyxati 104 tadan 72 taga qisqartirildi.",
@@ -212,8 +212,8 @@ const article: Record<string, LocalizedArticle> = {
       {
         type: "ul",
         items: [
-          "2026-yil 1-yanvardan tovarlar va xizmatlarni sotishdan olingan yiliga 1 mlrd soʻmgacha boʻlgan daromad 1% aylanma soliqqa tortiladi; 100 mln soʻmgacha boʻlgan daromad uchun avvalgi ozod qilish bekor qilingan",
-          "Yillik daromad 1 mlrd soʻmdan oshsa, chegaraga yetgan kundan boshlab QQS va foyda soligʻi qoʻllaniladi, soliqlar (ijtimoiy soliqdan tashqari) yakka tartibdagi tadbirkorlar uchun belgilangan tartibda toʻlanadi",
+          "2026-yil 1-yanvardan tovarlar va xizmatlarni sotishdan olingan daromad 1% aylanma soliqqa tortiladi; PF-100-son Farmonga koʻra 2026-yil 1-iyundan bu tartib yiliga 12 000 BHM (5,28 mlrd soʻm, taxminan $430 000)gacha boʻlgan daromadga qoʻllanadi; 100 mln soʻmgacha boʻlgan daromad uchun avvalgi ozod qilish bekor qilingan",
+          "Yillik daromad 12 000 BHMdan oshsa, chegaraga yetgan kundan boshlab QQS va foyda soligʻi qoʻllaniladi, soliqlar (ijtimoiy soliqdan tashqari) yakka tartibdagi tadbirkorlar uchun belgilangan tartibda toʻlanadi",
           "Oʻzini-oʻzi band qiluvchiga haq toʻlaydigan kompaniya soliq organlarining xabarnomasi asosida 1% soliqni toʻlov manbaida ushlab qoladi",
           "Toʻliq buxgalteriya yuritish talab qilinmaydi",
           "Roʻyxatga olish Soliq mobil ilovasi orqali bir necha daqiqada va davlat bojisiz amalga oshiriladi",
@@ -242,7 +242,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         type: "blockquote",
-        text: "Oʻzbekistonda oʻzini-oʻzi band qilish mintaqadagi eng qulay soliq rejimlaridan biri boʻlib qolmoqda — 2026-yil 1-yanvardan yiliga 1 mlrd soʻmgacha boʻlgan daromadga 1% aylanma soliq va minimal maʼmuriy yuk bilan birgalikda u faoliyati ruxsat etilgan roʻyxatda boʻlgan frilanserlar va kichik xizmat koʻrsatuvchilar uchun jozibali boshlanish nuqtasiga aylanadi.",
+        text: "Oʻzbekistonda oʻzini-oʻzi band qilish mintaqadagi eng qulay soliq rejimlaridan biri boʻlib qolmoqda — 2026-yil 1-iyundan yiliga 12 000 BHMgacha boʻlgan daromadga qoʻllanadigan 1% aylanma soliq va minimal maʼmuriy yuk bilan birgalikda u faoliyati ruxsat etilgan roʻyxatda boʻlgan frilanserlar va kichik xizmat koʻrsatuvchilar uchun jozibali boshlanish nuqtasiga aylanadi.",
       },
     ],
     faq: [
@@ -252,7 +252,7 @@ const article: Record<string, LocalizedArticle> = {
       },
       {
         question: "Oʻzbekistonda oʻzini-oʻzi band qiluvchilar qanday soliqlar toʻlaydi?",
-        answer: "2026-yil 1-yanvardan Oʻzbekistonda oʻzini-oʻzi band qiluvchilar tovarlar va xizmatlarni sotishdan olingan yiliga 1 mlrd soʻmgacha boʻlgan daromaddan 1% aylanma soliq toʻlaydi; 100 mln soʻmgacha boʻlgan daromad uchun avvalgi ozod qilish bekor qilingan. Daromad 1 mlrd soʻmdan oshsa, chegaraga yetgan kundan boshlab QQS va foyda soligʻi qoʻllaniladi. Ijtimoiy soliq ixtiyoriy toʻlanadi. Toʻliq buxgalteriya hisobi yuritish shart emas.",
+        answer: "2026-yil 1-yanvardan Oʻzbekistonda oʻzini-oʻzi band qiluvchilar tovarlar va xizmatlarni sotishdan olingan daromaddan 1% aylanma soliq toʻlaydi; 2026-yil 1-iyundan bu tartib yiliga 12 000 BHM (5,28 mlrd soʻm, taxminan $430 000)gacha boʻlgan daromadga qoʻllanadi. 100 mln soʻmgacha boʻlgan daromad uchun avvalgi ozod qilish bekor qilingan. Daromad bu chegaradan oshsa, chegaraga yetgan kundan boshlab QQS va foyda soligʻi qoʻllaniladi. Ijtimoiy soliq ixtiyoriy toʻlanadi. Toʻliq buxgalteriya hisobi yuritish shart emas.",
       },
       {
         question: "Kompaniya oʻzini-oʻzi band qiluvchiga haq toʻlaganda soliqni ushlab qolishi shartmi?",
